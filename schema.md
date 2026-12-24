@@ -166,3 +166,7 @@ Texte, die nur die Android-App braucht, liegen unter dem eigenen Namespace
 `android.localeTag` enthält je Sprache ihr Kürzel (`en`/`de`) – die App
 liest daran ab, welche Sprache Android tatsächlich gewählt hat, und formatiert
 Datumsangaben passend dazu.
+
+Stimmt ein geteilter Text nur für iOS, steht der Android-Wortlaut unter
+`android.override.<voller Key>`. Er ersetzt im Android-Export den geteilten
+Wert, der Ressourcen-Name bleibt gleich.

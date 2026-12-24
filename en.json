@@ -139,10 +139,10 @@
   },
   "articleReader": {
     "labels": {
-      "author": "By",
-      "readingTime": "Reading time",
-      "published": "Published",
-      "saved": "Saved"
+      "author": "BY",
+      "readingTime": "READING TIME",
+      "published": "PUBLISHED",
+      "saved": "SAVED"
     },
     "supportBox": {
       "title": "Enjoying this article from {site}?",
@@ -434,7 +434,7 @@
       "waitingForBrowser": "Waiting for browser login…",
       "loggedInSuccess": "Logged in successfully!",
       "logoutDialogTitle": "Logout?",
-      "logoutDialogMessage": "Your Nextcloud credentials will be removed from this device. Cached articles and reading positions are kept.",
+      "logoutDialogMessage": "Your login credentials will be removed from this device, together with cached articles, images, highlights, reading positions, reminders and changes not yet synced.",
       "backendStandalone": "Standalone server"
     },
     "testConnection": {
@@ -562,6 +562,14 @@
       "subtitle": "Rate limited"
     }
   },
+  "readInMerlin": {
+    "menuTitle": "Read in Merlin",
+    "errorNoUrl": "No link was found in this content.",
+    "errorOpenApp": "Merlin could not be opened. Open Merlin and add the link there.",
+    "tapToClose": "Tap to close.",
+    "errorNotLoggedIn": "Please sign in to Merlin first, then try the link again.",
+    "errorSave": "The article could not be saved: {error}"
+  },
   "onboarding": {
     "step1": {
       "title": "Welcome to Merlin!",
@@ -569,11 +577,11 @@
     },
     "step2": {
       "title": "Add Articles",
-      "body": "Tap + to save any URL, or share links from your browser, messenger app, and other apps via the Share dialog."
+      "body": "Tap + to save any URL, or share links from your browser, messenger app, and other apps via the Share dialog. With Nextcloud, this also works for photos, PDFs, and other files."
     },
     "step3": {
       "title": "Navigation Menu",
-      "body": "Swipe from the left edge to filter articles, browse tags, and open Settings."
+      "body": "Swipe from the left edge to switch between Text, Video, and Audio, filter articles, browse tags, and open Settings. You can also restart this tour from there."
     },
     "step4": {
       "title": "Switch View",
@@ -593,7 +601,7 @@
     },
     "step8": {
       "title": "Appearance",
-      "body": "Customize font, size, theme, and line spacing to match your reading preference."
+      "body": "Customize font, size, theme, paper texture, and line spacing to match your reading preference. Besides the presets, you can pick any installed font."
     },
     "step9": {
       "title": "Tags",
@@ -610,7 +618,7 @@
     },
     "step12": {
       "title": "Highlights",
-      "body": "Select any text while reading to highlight it in one of five colors. Highlights are synced with your account."
+      "body": "Select text while reading: the bar at the edge of the screen highlights it in one of five colors or lets you comment on it. Tap a highlight to change its color or length. Highlights are synced with your account."
     },
     "step13": {
       "title": "Shake to Undo",
@@ -643,8 +651,8 @@
     },
     "accentColor": {
       "title": "Your Accent Color",
-      "body": "Finally, pick your accent color for the progress bar and highlights. You can change it anytime under Appearance in the reader menu.",
-      "custom": "Custom color"
+      "body": "Finally, pick your accent color for the article header, bottom bar, and progress bar. You can change it anytime under Appearance in the reader menu.",
+      "custom": "Accent Color"
     },
     "buttons": {
       "getStarted": "Get Started",
@@ -663,7 +671,7 @@
       "sampleArticle": {
         "title": "Otters could become native to Berlin again",
         "meta": "rbb|24 · 8 min",
-        "byline": "By Julian von Bülow · rbb|24 · 8 min · May 2026",
+        "byline": "BY Julian von Bülow · 8 min · 5/12/26",
         "body": "Poor water quality and densely built riverbanks: otters were long considered extinct in Berlin. Since the 1960s they've been under strict protection, and since the 1990s their numbers have been rising again. In the 18th and 19th centuries they were heavily hunted, seen as competitors for food and prized for their fur. In recent years, thanks to wildlife and nature conservation, their population has recovered and they've increasingly been spotted in eastern Berlin. The modern urban environment, however, still poses many dangers for otters.",
         "tag": "Nature",
         "teaser": "Long thought extinct, they are being spotted again, especially in the east of the city."
@@ -678,6 +686,10 @@
     "bottomBar": {
       "title": "Bottom Bar",
       "body": "At the bottom you'll find Back, Archive, Share, and under “…” all article actions, including hands-free reading: the article scrolls by itself, and the slider sets the speed. In landscape, everything sits in the round button in the bottom-right corner."
+    },
+    "cardControls": {
+      "title": "Controls",
+      "body": "Top left: filter, reminders and settings (switch between list and card view and restart this tour there). Top right: search and add. At the bottom you switch between text, video, audio and files, pick the view and open your tags. The buttons hide while you scroll."
     }
   },
   "webext": {
@@ -1886,6 +1898,43 @@
         "title": "Undo",
         "body": "Archived or deleted something by accident? Tap Undo in the notice at the bottom of the screen."
       }
+    },
+    "override": {
+      "onboarding": {
+        "accentColor": {
+          "body": "Finally, pick your accent color for the progress bar and highlights. You can change it anytime under Appearance in the reader menu."
+        },
+        "demo": {
+          "sampleArticle": {
+            "byline": "By Julian von Bülow · rbb|24 · 8 min · May 2026"
+          }
+        },
+        "step12": {
+          "body": "Select any text while reading to highlight it in one of five colors. Highlights are synced with your account."
+        },
+        "step2": {
+          "body": "Tap + to save any URL, or share links from your browser, messenger app, and other apps via the Share dialog."
+        },
+        "step8": {
+          "body": "Customize font, size, theme, and line spacing to match your reading preference."
+        }
+      },
+      "settings": {
+        "account": {
+          "logoutDialogMessage": "Your Nextcloud credentials will be removed from this device. Cached articles and reading positions are kept."
+        }
+      },
+      "articleReader": {
+        "labels": {
+          "author": "By",
+          "saved": "Saved"
+        }
+      }
+    }
+  },
+  "cardView": {
+    "tags": {
+      "empty": "No tags yet."
     }
   }
 }
