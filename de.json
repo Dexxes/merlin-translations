@@ -371,7 +371,8 @@
       "shareReadingView": "Leseansicht per Link teilen",
       "showComments": "Kommentare anzeigen",
       "showCommentsCount": "Kommentare anzeigen ({count})"
-    }
+    },
+    "searchOnGenios": "Bei Genios suchen"
   },
   "addArticle": {
     "title": "Artikel hinzufügen",
@@ -987,7 +988,8 @@
       "manageSubscriptions": "Abos verwalten",
       "paywallNotice": "Dieser Artikel steht hinter einer Paywall und konnte nicht vollständig abgerufen werden.",
       "subscribe": "Abo abschliessen",
-      "storeSubscriptionLogin": "Abodaten hinterlegen"
+      "storeSubscriptionLogin": "Abodaten hinterlegen",
+      "searchOnGenios": "Bei Genios suchen"
     },
     "settingsPreview": {
       "livePreview": "Live-Vorschau",
