@@ -218,7 +218,7 @@
     "paywallSubscribeBanner": {
       "archiveButton": "Archivieren",
       "message": "Dies ist ein Bezahlartikel. Merlin kann ihn nicht automatisch freischalten.",
-      "subscribeButton": "Abo abschliessen"
+      "subscribeButton": "Abo abschließen"
     },
     "shareLink": {
       "title": "Freigabelink",
@@ -987,7 +987,7 @@
       "paywallLoginNotice": "Dieser Artikel könnte auf {domain} hinter einer Paywall liegen. Der Text unten ist möglicherweise unvollständig — hinterlege deine Zugangsdaten für diese Seite, damit Merlin den vollständigen Artikel abrufen kann.",
       "manageSubscriptions": "Abos verwalten",
       "paywallNotice": "Dieser Artikel steht hinter einer Paywall und konnte nicht vollständig abgerufen werden.",
-      "subscribe": "Abo abschliessen",
+      "subscribe": "Abo abschließen",
       "storeSubscriptionLogin": "Abodaten hinterlegen",
       "searchOnGenios": "Bei Genios suchen"
     },
