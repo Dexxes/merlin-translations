@@ -214,10 +214,20 @@ def ios_placeholder_format(placeholder_name: str) -> str:
     return IOS_PLACEHOLDER_FORMATS.get(placeholder_name, IOS_DEFAULT_PLACEHOLDER_FORMAT)
 
 
-def ios_convert_placeholders(value: str) -> str:
+# Keys, deren Platzhalter in Swift als Ganzzahlen übergeben werden, ohne
+# count/code zu heißen. Sie werden positionell nummeriert (%1$lld, %2$lld).
+IOS_INTEGER_KEYS = {"onboarding.progress"}
+
+
+def ios_convert_placeholders(value: str, key: str = "") -> str:
     """{name} -> %@ bzw. %lld, je nach Konvention in schema.md."""
 
+    names: list[str] = []
+
     def repl(match: "re.Match[str]") -> str:
+        if key in IOS_INTEGER_KEYS:
+            names.append(match.group(1))
+            return f"%{len(names)}$lld"
         return ios_placeholder_format(match.group(1))
 
     return re.sub(r"\{(\w+)\}", repl, value)
@@ -243,7 +253,7 @@ def build_strings_file(flat: dict[str, Any]) -> str:
         value = flat[key]
         if isinstance(value, dict):
             continue  # Pluralform -> gehört ins .stringsdict, nicht hierher
-        converted = ios_convert_placeholders(value)
+        converted = ios_convert_placeholders(value, key)
         lines.append(f'"{strings_escape(key)}" = "{strings_escape(converted)}";')
     return "\n".join(lines) + "\n"
 
@@ -311,7 +321,10 @@ def export_ios(flat_by_lang: dict[str, dict[str, Any]], dry_run: bool) -> None:
     # iOS-Resources).
     flat_by_lang = {
         lang: without_prefix(
-            without_prefix(without_prefix(flat, WEBEXT_PREFIX), NEXTCLOUD_PREFIX), ANDROID_PREFIX
+            without_prefix(
+                without_prefix(without_prefix(flat, WEBEXT_PREFIX), NEXTCLOUD_PREFIX), ANDROID_PREFIX
+            ),
+            MERLIN_SERVER_PREFIX,
         )
         for lang, flat in flat_by_lang.items()
     }
@@ -588,6 +601,10 @@ ANDROID_INTEGER_PLACEHOLDERS = {"count", "code"}
 # NICHT in die iOS-Bundles - siehe "Sonderfall Android" in schema.md.
 ANDROID_PREFIX = "android."
 
+# `android.override.<key>` ersetzt im Android-Export den Wert von `<key>`, wenn
+# der geteilte Text etwas beschreibt, das nur für iOS stimmt.
+ANDROID_OVERRIDE_PREFIX = "android.override."
+
 # Namespaces, die zu anderen Plattformen gehören und nicht in die App-Ressourcen
 # gehören.
 ANDROID_EXCLUDED_PREFIXES = [WEBEXT_PREFIX, NEXTCLOUD_PREFIX, MERLIN_SERVER_PREFIX]
@@ -666,6 +683,8 @@ def export_android(flat_by_lang: dict[str, dict[str, Any]], dry_run: bool) -> No
     for lang, flat in flat_by_lang.items():
         for prefix in ANDROID_EXCLUDED_PREFIXES:
             flat = without_prefix(flat, prefix)
+        overrides = only_prefix(flat, ANDROID_OVERRIDE_PREFIX)
+        flat = without_prefix(flat, ANDROID_OVERRIDE_PREFIX) | overrides
         filtered[lang] = {k: v for k, v in flat.items() if k not in ANDROID_EXCLUDED_KEYS}
     source_flat = filtered[SOURCE_LANGUAGE]
     for lang in SUPPORTED_LANGUAGES:

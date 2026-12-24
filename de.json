@@ -434,7 +434,7 @@
       "waitingForBrowser": "Warte auf Anmeldung im Browser…",
       "loggedInSuccess": "Erfolgreich angemeldet!",
       "logoutDialogTitle": "Abmelden?",
-      "logoutDialogMessage": "Deine Nextcloud-Zugangsdaten werden von diesem Gerät entfernt. Zwischengespeicherte Artikel und Lesepositionen bleiben erhalten.",
+      "logoutDialogMessage": "Deine Zugangsdaten werden von diesem Gerät entfernt, ebenso zwischengespeicherte Artikel, Bilder, Markierungen, Lesepositionen, Erinnerungen und noch nicht übertragene Änderungen.",
       "backendStandalone": "Standalone-Server"
     },
     "testConnection": {
@@ -577,11 +577,11 @@
     },
     "step2": {
       "title": "Artikel hinzufügen",
-      "body": "Tippe auf +, um eine beliebige URL zu speichern, oder teile Links aus deinem Browser, Messenger oder anderen Apps über den Teilen-Dialog."
+      "body": "Tippe auf +, um eine beliebige URL zu speichern, oder teile Links aus deinem Browser, Messenger oder anderen Apps über den Teilen-Dialog. Mit Nextcloud gehen so auch Fotos, PDFs und andere Dateien."
     },
     "step3": {
       "title": "Navigationsmenü",
-      "body": "Wische vom linken Rand, um Artikel zu filtern, Tags zu durchsuchen und die Einstellungen zu öffnen."
+      "body": "Wische vom linken Rand, um zwischen Text, Video und Audio zu wechseln, Artikel zu filtern, Tags zu durchsuchen und die Einstellungen zu öffnen. Dort startest du auch diese Tour erneut."
     },
     "step4": {
       "title": "Ansicht wechseln",
@@ -601,7 +601,7 @@
     },
     "step8": {
       "title": "Darstellung",
-      "body": "Passe Schriftart, -größe, Design und Zeilenabstand an deine Lesevorlieben an."
+      "body": "Passe Schrift, Größe, Design, Papierstruktur und Zeilenabstand an deine Lesevorlieben an. Neben den Voreinstellungen steht dir jede installierte Schrift zur Wahl."
     },
     "step9": {
       "title": "Tags",
@@ -618,7 +618,7 @@
     },
     "step12": {
       "title": "Hervorhebungen",
-      "body": "Markiere beim Lesen Text, um ihn in einer von fünf Farben hervorzuheben. Hervorhebungen werden mit deinem Konto synchronisiert."
+      "body": "Markiere beim Lesen Text: In der Leiste am Bildschirmrand hebst du ihn in einer von fünf Farben hervor oder kommentierst ihn. Tippe eine Hervorhebung an, um Farbe oder Länge zu ändern. Hervorhebungen werden mit deinem Konto synchronisiert."
     },
     "step13": {
       "title": "Schütteln zum Rückgängigmachen",
@@ -651,8 +651,8 @@
     },
     "accentColor": {
       "title": "Deine Akzentfarbe",
-      "body": "Wähle zum Schluss deine Akzentfarbe für Fortschrittsbalken und Hervorhebungen. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung.",
-      "custom": "Eigene Farbe"
+      "body": "Wähle zum Schluss deine Akzentfarbe für Artikelkopf, untere Leiste und Fortschrittsbalken. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung.",
+      "custom": "Akzentfarbe"
     },
     "buttons": {
       "getStarted": "Los geht's",
@@ -671,7 +671,7 @@
       "sampleArticle": {
         "title": "Fischotter könnte in Berlin wieder heimisch werden",
         "meta": "rbb|24 · 8 Min.",
-        "byline": "Von Julian von Bülow · rbb|24 · 8 Min. · Mai 2026",
+        "byline": "Von Julian von Bülow · 8 min · 12.05.26",
         "body": "Schlechte Wasserqualität und dicht bebaute Ufer: Lange galten Fischotter in Berlin als ausgerottet, seit den 60ern stehen sie unter strengem Schutz, in den 90er Jahren nehmen die Bestände wieder zu. Ebenso wurden die Tiere im 18. und 19. Jahrhundert intensiv bejagt, da sie als Nahrungskonkurrent zum Menschen gesehen wurden und ihr Fell begehrt war. In den vergangenen Jahren konnte sich ihre Population dank Tier- und Naturschutz wieder erholen und wurde vor allem im Ostteil Berlins gesichtet. Der moderne urbane Raum birgt allerdings für Fischotter auch viele Gefahren.",
         "tag": "Natur",
         "teaser": "Lange galten sie als ausgerottet, jetzt werden sie vor allem im Osten der Stadt wieder gesichtet."
@@ -686,6 +686,10 @@
     "bottomBar": {
       "title": "Untere Leiste",
       "body": "Unten findest du Zurück, Archivieren, Teilen und unter „…“ alle Artikelaktionen, auch das Freihand-Lesen: Der Artikel scrollt von selbst, das Tempo stellst du mit dem Regler ein. Im Querformat steckt alles im runden Button unten rechts."
+    },
+    "cardControls": {
+      "title": "Bedienung",
+      "body": "Oben links findest du Filter, Erinnerungen und Einstellungen (dort wechselst du auch zwischen Listen- und Kartenansicht und startest diese Tour erneut), oben rechts Suche und Hinzufügen. Unten wechselst du zwischen Text, Video, Audio und Dateien, wählst die Ansicht und öffnest deine Tags. Beim Scrollen blenden sich die Knöpfe aus."
     }
   },
   "webext": {
@@ -1894,6 +1898,43 @@
         "title": "Rückgängig",
         "body": "Versehentlich etwas archiviert oder gelöscht? Tippe in der Meldung unten am Bildschirm auf „Rückgängig“."
       }
+    },
+    "override": {
+      "onboarding": {
+        "accentColor": {
+          "body": "Wähle zum Schluss deine Akzentfarbe für Fortschrittsbalken und Hervorhebungen. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung."
+        },
+        "demo": {
+          "sampleArticle": {
+            "byline": "Von Julian von Bülow · rbb|24 · 8 Min. · Mai 2026"
+          }
+        },
+        "step12": {
+          "body": "Markiere beim Lesen Text, um ihn in einer von fünf Farben hervorzuheben. Hervorhebungen werden mit deinem Konto synchronisiert."
+        },
+        "step2": {
+          "body": "Tippe auf +, um eine beliebige URL zu speichern, oder teile Links aus deinem Browser, Messenger oder anderen Apps über den Teilen-Dialog."
+        },
+        "step8": {
+          "body": "Passe Schriftart, -größe, Design und Zeilenabstand an deine Lesevorlieben an."
+        }
+      },
+      "settings": {
+        "account": {
+          "logoutDialogMessage": "Deine Nextcloud-Zugangsdaten werden von diesem Gerät entfernt. Zwischengespeicherte Artikel und Lesepositionen bleiben erhalten."
+        }
+      },
+      "articleReader": {
+        "labels": {
+          "author": "Von",
+          "saved": "Gespeichert"
+        }
+      }
+    }
+  },
+  "cardView": {
+    "tags": {
+      "empty": "Noch keine Tags."
     }
   }
 }
