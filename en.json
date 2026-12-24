@@ -371,7 +371,8 @@
       "shareReadingView": "Share reading view via link",
       "showComments": "Show comments",
       "showCommentsCount": "Show comments ({count})"
-    }
+    },
+    "searchOnGenios": "Search on Genios"
   },
   "addArticle": {
     "title": "Add Article",
@@ -987,7 +988,8 @@
       "manageSubscriptions": "Manage subscriptions",
       "paywallNotice": "This article is behind a paywall and could not be fetched in full.",
       "subscribe": "Subscribe",
-      "storeSubscriptionLogin": "Store subscription login"
+      "storeSubscriptionLogin": "Store subscription login",
+      "searchOnGenios": "Search on Genios"
     },
     "settingsPreview": {
       "livePreview": "Live preview",
