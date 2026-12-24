@@ -652,7 +652,7 @@
     },
     "accentColor": {
       "title": "Deine Akzentfarbe",
-      "body": "Wähle zum Schluss deine Akzentfarbe für Artikelkopf, untere Leiste und Fortschrittsbalken. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung.",
+      "body": "Wähle deine Akzentfarbe für Artikelkopf, untere Leiste und Fortschrittsbalken. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung.",
       "custom": "Akzentfarbe"
     },
     "buttons": {
@@ -691,6 +691,10 @@
     "cardControls": {
       "title": "Bedienung",
       "body": "Oben links findest du Filter, Erinnerungen und Einstellungen (dort wechselst du auch zwischen Listen- und Kartenansicht und startest diese Tour erneut), oben rechts Suche und Hinzufügen. Unten wechselst du zwischen Text, Video, Audio und Dateien, wählst die Ansicht und öffnest deine Tags. Beim Scrollen blenden sich die Knöpfe aus."
+    },
+    "genios": {
+      "title": "Hast du einen Bibliotheksausweis?",
+      "choose": "Bibliothek auswählen"
     }
   },
   "webext": {
@@ -1385,6 +1389,15 @@
       },
       "keepArticles": "Die Artikel bleiben erhalten, nur die Tags werden von ihnen entfernt.",
       "deleteAll": "Alle löschen"
+    },
+    "genios": {
+      "title": "Bibliotheksausweis (Genios)",
+      "hint": "Bibliotheken ermöglichen mit der Genios-Datenbank Zugriff auf Presseartikel, die sonst durch eine Paywall eingeschränkt sind.",
+      "searchPrompt": "Bibliothek oder Stadt suchen",
+      "noLibraryFound": "Keine Bibliothek gefunden.",
+      "dialogTitle": "Hast du einen Bibliotheksausweis?",
+      "skip": "Überspringen",
+      "save": "Speichern"
     }
   },
   "merlinServer": {
@@ -1938,5 +1951,11 @@
     "tags": {
       "empty": "Noch keine Tags."
     }
+  },
+  "genios": {
+    "title": "Bibliotheksausweis (Genios)",
+    "hint": "Bibliotheken ermöglichen mit der Genios-Datenbank Zugriff auf Presseartikel, die sonst durch eine Paywall eingeschränkt sind.",
+    "searchPrompt": "Bibliothek oder Stadt suchen",
+    "noLibraryFound": "Keine Bibliothek gefunden."
   }
 }
