@@ -157,7 +157,7 @@
       "removeFavorite": "Aus Favoriten entfernen",
       "startReadAloud": "Vorlesen",
       "stopReadAloud": "Vorlesen stoppen",
-      "appearance": "Erscheinungsbild",
+      "appearance": "Darstellung",
       "share": "Teilen…",
       "openInBrowser": "Im Browser öffnen",
       "openViaArchive": "Via archive.ph öffnen",
@@ -362,6 +362,15 @@
       "placeholder": "Im Artikel suchen",
       "position": "{current} von {total}",
       "previous": "Vorheriger Treffer"
+    },
+    "topMenu": {
+      "actions": "Artikelaktionen",
+      "appearance": "Darstellung",
+      "copyOriginalLink": "Originallink kopieren",
+      "favorite": "Favorisieren",
+      "shareReadingView": "Leseansicht per Link teilen",
+      "showComments": "Kommentare anzeigen",
+      "showCommentsCount": "Kommentare anzeigen ({count})"
     }
   },
   "addArticle": {
@@ -580,10 +589,10 @@
     },
     "step7": {
       "title": "Lesemenü",
-      "body": "Wische beim Lesen vom rechten Rand, um zu teilen, Tags zu bearbeiten, Erinnerungen zu setzen und mehr."
+      "body": "Unter „…“ im Dock: favorisieren, im Artikel suchen, vorlesen lassen, freihändig lesen, Tags bearbeiten, Erinnerungen setzen und mehr."
     },
     "step8": {
-      "title": "Erscheinungsbild",
+      "title": "Darstellung",
       "body": "Passe Schriftart, -größe, Design und Zeilenabstand an deine Lesevorlieben an."
     },
     "step9": {
@@ -596,7 +605,8 @@
     },
     "step11": {
       "title": "Artikel melden",
-      "body": "Fehlerhafte Formatierung gefunden? Melde den Artikel, damit wir das beheben können."
+      "body": "Fehlerhafte Formatierung gefunden? Melde den Artikel, damit wir das beheben können.",
+      "bodyShare": "Fehlerhafte Formatierung gefunden? Tippe unten auf Teilen und melde den Artikel, damit wir das beheben können."
     },
     "step12": {
       "title": "Hervorhebungen",
@@ -633,7 +643,7 @@
     },
     "accentColor": {
       "title": "Deine Akzentfarbe",
-      "body": "Wähle zum Schluss deine Akzentfarbe für Fortschrittsbalken und Hervorhebungen. Ändern kannst du sie jederzeit im Lesemenü unter Erscheinungsbild.",
+      "body": "Wähle zum Schluss deine Akzentfarbe für Fortschrittsbalken und Hervorhebungen. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung.",
       "custom": "Eigene Farbe"
     },
     "buttons": {
@@ -667,7 +677,7 @@
     "progress": "Schritt {current} von {total}",
     "bottomBar": {
       "title": "Untere Leiste",
-      "body": "Unten findest du Zurück, Archivieren und Teilen. Die Schriftrolle startet das Freihand-Lesen: Der Artikel scrollt von selbst, das Tempo stellst du mit dem Regler ein. Im Querformat steckt alles im runden Button unten rechts."
+      "body": "Unten findest du Zurück, Archivieren, Teilen und unter „…“ alle Artikelaktionen, auch das Freihand-Lesen: Der Artikel scrollt von selbst, das Tempo stellst du mit dem Regler ein. Im Querformat steckt alles im runden Button unten rechts."
     }
   },
   "webext": {
