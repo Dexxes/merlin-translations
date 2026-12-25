@@ -652,7 +652,7 @@
     },
     "accentColor": {
       "title": "Your Accent Color",
-      "body": "Finally, pick your accent color for the article header, bottom bar, and progress bar. You can change it anytime under Appearance in the reader menu.",
+      "body": "Pick your accent color for the article header, bottom bar, and progress bar. You can change it anytime under Appearance in the reader menu.",
       "custom": "Accent Color"
     },
     "buttons": {
@@ -691,6 +691,10 @@
     "cardControls": {
       "title": "Controls",
       "body": "Top left: filter, reminders and settings (switch between list and card view and restart this tour there). Top right: search and add. At the bottom you switch between text, video, audio and files, pick the view and open your tags. The buttons hide while you scroll."
+    },
+    "genios": {
+      "title": "Do you have a library card?",
+      "choose": "Choose library"
     }
   },
   "webext": {
@@ -1386,6 +1390,15 @@
       },
       "keepArticles": "The articles are kept, only the tags are removed from them.",
       "deleteAll": "Delete all"
+    },
+    "genios": {
+      "title": "Library card (Genios)",
+      "hint": "With the Genios database, libraries give access to press articles that are otherwise restricted by a paywall.",
+      "searchPrompt": "Search library or city",
+      "noLibraryFound": "No library found.",
+      "dialogTitle": "Do you have a library card?",
+      "skip": "Skip",
+      "save": "Save"
     }
   },
   "merlinServer": {
@@ -1939,5 +1952,11 @@
     "tags": {
       "empty": "No tags yet."
     }
+  },
+  "genios": {
+    "title": "Library card (Genios)",
+    "hint": "With the Genios database, libraries give access to press articles that are otherwise restricted by a paywall.",
+    "searchPrompt": "Search library or city",
+    "noLibraryFound": "No library found."
   }
 }
