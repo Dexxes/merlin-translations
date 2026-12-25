@@ -108,6 +108,7 @@ WEBEXT_PREFIX = "webext."
 WEBEXT_LOCALES_DIRS = [
     REPO_ROOT / "merlin-thunderbird" / "_locales",
     REPO_ROOT / "merlin-chrome" / "_locales",
+    REPO_ROOT / "merlin-chromium" / "_locales",
     REPO_ROOT / "merlin-firefox" / "_locales",
 ]
 
@@ -423,6 +424,10 @@ def build_messages_json(flat: dict[str, Any]) -> str:
 
 def export_webext(flat_by_lang: dict[str, dict[str, Any]], dry_run: bool) -> None:
     for locales_dir in WEBEXT_LOCALES_DIRS:
+        # Nur ausgecheckte Erweiterungen beschreiben (merlin-chrome heißt auf
+        # GitHub merlin-chromium).
+        if not locales_dir.parent.is_dir():
+            continue
         for lang in SUPPORTED_LANGUAGES:
             messages_text = build_messages_json(flat_by_lang[lang])
             messages_path = locales_dir / lang / "messages.json"

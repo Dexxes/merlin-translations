@@ -716,6 +716,7 @@
   },
   "webext": {
     "extName": "Merlin",
+    "extNameChromium": "Merlin Reading List",
     "extDescription": "Save any link to your Merlin app with a single right-click.",
     "actionTitle": "Merlin Settings",
     "contextMenu": {
@@ -727,7 +728,9 @@
       "saveMail": "Send email to Merlin",
       "saveMailContent": "Send email content to Merlin",
       "saveMailContentWithTags": "Save email content with tags…",
-      "saveMailWithTags": "Save email with tags…"
+      "saveMailWithTags": "Save email with tags…",
+      "saveLinkAndRemind": "Save link and remind me…",
+      "savePageAndRemind": "Save page and remind me…"
     },
     "notification": {
       "defaultTitle": "Merlin",
@@ -868,6 +871,23 @@
     },
     "command": {
       "saveMail": "Send the displayed or selected email to Merlin"
+    },
+    "reminders": {
+      "label": "Remind me",
+      "off": "Off",
+      "tonight": "This evening",
+      "tomorrow": "Tomorrow",
+      "weekend": "Weekend",
+      "nextWeek": "Next week",
+      "custom": "Pick date & time",
+      "syncHint": "That is less than 30 minutes from now. Your other devices may not sync in time and then will not remind you.",
+      "settingsTitle": "Reminders",
+      "settingsFooter": "Times of the quick choices. They apply on all your devices.",
+      "settingsSaveFailed": "The time could not be saved.",
+      "notificationMessage": "Your saved article is waiting for you.",
+      "saveFailed": "The article is saved, but the reminder could not be set.",
+      "addedWithReminder": "Reminder: {date}",
+      "unsupported": "Your Merlin server does not support reminders yet."
     }
   },
   "nextcloudWeb": {
