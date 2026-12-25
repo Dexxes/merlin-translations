@@ -395,7 +395,10 @@
       "titleEdit": "Edit Reminder"
     },
     "error": {
-      "permissionDenied": "Please allow notifications in Settings to set reminders."
+      "permissionDenied": "Please allow notifications in Settings to set reminders.",
+      "notSynced": "Saved on this device only, the server did not get it:",
+      "syncFailed": "Sync with the server failed:",
+      "unsupported": "The server does not know reminders (404)."
     },
     "notification": {
       "body": "Your saved article is waiting for you."

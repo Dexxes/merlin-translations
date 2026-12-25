@@ -395,7 +395,10 @@
       "titleEdit": "Erinnerung ändern"
     },
     "error": {
-      "permissionDenied": "Bitte erlaube Benachrichtigungen in den Einstellungen, um Erinnerungen zu setzen."
+      "permissionDenied": "Bitte erlaube Benachrichtigungen in den Einstellungen, um Erinnerungen zu setzen.",
+      "notSynced": "Nur auf diesem Gerät gespeichert, beim Server nicht angekommen:",
+      "syncFailed": "Abgleich mit dem Server fehlgeschlagen:",
+      "unsupported": "Der Server kennt keine Erinnerungen (404)."
     },
     "notification": {
       "body": "Dein gespeicherter Artikel wartet auf dich."
