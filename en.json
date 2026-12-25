@@ -1455,13 +1455,13 @@
       "noWebNotification": "Your apps and browser extensions remind you. This web page does not notify you itself.",
       "syncHint": "That is less than 30 minutes from now. Your other devices may not sync in time and then will not remind you.",
       "sectionTitle": "Reminders",
-      "sectionDesc": "Times of the quick choices (on all devices) and upcoming reminders.",
+      "sectionDesc": "Times of the quick choices, used on all devices.",
       "timeTonight": "Time for “This evening”",
       "timeTomorrow": "Time for “Tomorrow”",
       "timeWeekend": "Time for “Weekend” (Saturday)",
       "timeNextWeek": "Time for “Next week” (Monday)",
-      "upcoming": "Upcoming reminders",
-      "none": "No upcoming reminders"
+      "none": "No upcoming reminders",
+      "openFailed": "The article could not be opened"
     }
   },
   "merlinServer": {

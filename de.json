@@ -1455,13 +1455,13 @@
       "noWebNotification": "Deine Apps und Browser-Erweiterungen erinnern dich. Diese Weboberfläche selbst benachrichtigt nicht.",
       "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte gleichen vielleicht nicht rechtzeitig ab und erinnern dann nicht.",
       "sectionTitle": "Erinnerungen",
-      "sectionDesc": "Uhrzeiten der Schnellauswahl (auf allen Geräten) und anstehende Erinnerungen.",
+      "sectionDesc": "Uhrzeiten der Schnellauswahl, gelten auf allen Geräten.",
       "timeTonight": "Uhrzeit für „Heute Abend“",
       "timeTomorrow": "Uhrzeit für „Morgen“",
       "timeWeekend": "Uhrzeit für „Wochenende“ (Samstag)",
       "timeNextWeek": "Uhrzeit für „Nächste Woche“ (Montag)",
-      "upcoming": "Anstehende Erinnerungen",
-      "none": "Keine anstehenden Erinnerungen"
+      "none": "Keine anstehenden Erinnerungen",
+      "openFailed": "Der Artikel konnte nicht geöffnet werden"
     }
   },
   "merlinServer": {
