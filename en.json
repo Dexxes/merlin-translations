@@ -399,6 +399,23 @@
     },
     "notification": {
       "body": "Your saved article is waiting for you."
+    },
+    "quick": {
+      "label": "Remind me",
+      "off": "Off",
+      "tonight": "This evening",
+      "tomorrow": "Tomorrow",
+      "weekend": "Weekend",
+      "nextWeek": "Next week",
+      "custom": "Pick date & time"
+    },
+    "syncHint": "That is less than 30 minutes from now. Your other devices may not sync in time and then will not remind you.",
+    "settings": {
+      "title": "Reminders",
+      "footer": "Times of the quick choices. They apply on all your devices."
+    },
+    "share": {
+      "failed": "The article is saved, but the reminder could not be set."
     }
   },
   "tagFilterSheet": {
@@ -1399,6 +1416,32 @@
       "dialogTitle": "Do you have a library card?",
       "skip": "Skip",
       "save": "Save"
+    },
+    "reminders": {
+      "remind": "Remind me",
+      "dialogTitle": "Reminder",
+      "tonight": "This evening",
+      "tomorrow": "Tomorrow",
+      "weekend": "Weekend",
+      "nextWeek": "Next week",
+      "custom": "Pick date and time",
+      "current": "Reminder on {date}",
+      "save": "Save reminder",
+      "remove": "Remove reminder",
+      "saved": "Reminder saved",
+      "removed": "Reminder removed",
+      "failed": "The reminder could not be saved",
+      "past": "That time has passed",
+      "noWebNotification": "Your apps and browser extensions remind you. This web page does not notify you itself.",
+      "syncHint": "That is less than 30 minutes from now. Your other devices may not sync in time and then will not remind you.",
+      "sectionTitle": "Reminders",
+      "sectionDesc": "Times of the quick choices (on all devices) and upcoming reminders.",
+      "timeTonight": "Time for “This evening”",
+      "timeTomorrow": "Time for “Tomorrow”",
+      "timeWeekend": "Time for “Weekend” (Saturday)",
+      "timeNextWeek": "Time for “Next week” (Monday)",
+      "upcoming": "Upcoming reminders",
+      "none": "No upcoming reminders"
     }
   },
   "merlinServer": {
@@ -1837,6 +1880,12 @@
       "error": {
         "exactAlarmNotPermitted": "Please allow exact alarms in Settings to set reminders.",
         "setFailed": "The reminder could not be set"
+      },
+      "exactAlarm": {
+        "title": "Remind on time",
+        "message": "Without the “Alarms & reminders” permission, a reminder can arrive an hour or more late.",
+        "allow": "Allow",
+        "skip": "Approximate is fine"
       }
     },
     "settings": {

@@ -399,6 +399,23 @@
     },
     "notification": {
       "body": "Dein gespeicherter Artikel wartet auf dich."
+    },
+    "quick": {
+      "label": "Erinnern",
+      "off": "Aus",
+      "tonight": "Heute Abend",
+      "tomorrow": "Morgen",
+      "weekend": "Wochenende",
+      "nextWeek": "Nächste Woche",
+      "custom": "Eigener Zeitpunkt"
+    },
+    "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte gleichen vielleicht nicht rechtzeitig ab und erinnern dann nicht.",
+    "settings": {
+      "title": "Erinnerungen",
+      "footer": "Uhrzeiten der Schnellauswahl. Sie gelten auf allen Geräten."
+    },
+    "share": {
+      "failed": "Der Artikel ist gespeichert, aber die Erinnerung konnte nicht gesetzt werden."
     }
   },
   "tagFilterSheet": {
@@ -1399,6 +1416,32 @@
       "dialogTitle": "Hast du einen Bibliotheksausweis?",
       "skip": "Überspringen",
       "save": "Speichern"
+    },
+    "reminders": {
+      "remind": "Erinnern",
+      "dialogTitle": "Erinnerung",
+      "tonight": "Heute Abend",
+      "tomorrow": "Morgen",
+      "weekend": "Wochenende",
+      "nextWeek": "Nächste Woche",
+      "custom": "Eigener Zeitpunkt",
+      "current": "Erinnerung am {date}",
+      "save": "Erinnerung speichern",
+      "remove": "Erinnerung entfernen",
+      "saved": "Erinnerung gespeichert",
+      "removed": "Erinnerung entfernt",
+      "failed": "Die Erinnerung konnte nicht gespeichert werden",
+      "past": "Dieser Zeitpunkt ist vorbei",
+      "noWebNotification": "Deine Apps und Browser-Erweiterungen erinnern dich. Diese Weboberfläche selbst benachrichtigt nicht.",
+      "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte gleichen vielleicht nicht rechtzeitig ab und erinnern dann nicht.",
+      "sectionTitle": "Erinnerungen",
+      "sectionDesc": "Uhrzeiten der Schnellauswahl (auf allen Geräten) und anstehende Erinnerungen.",
+      "timeTonight": "Uhrzeit für „Heute Abend“",
+      "timeTomorrow": "Uhrzeit für „Morgen“",
+      "timeWeekend": "Uhrzeit für „Wochenende“ (Samstag)",
+      "timeNextWeek": "Uhrzeit für „Nächste Woche“ (Montag)",
+      "upcoming": "Anstehende Erinnerungen",
+      "none": "Keine anstehenden Erinnerungen"
     }
   },
   "merlinServer": {
@@ -1837,6 +1880,12 @@
       "error": {
         "exactAlarmNotPermitted": "Bitte erlaube exakte Alarme in den Einstellungen, um Erinnerungen zu setzen.",
         "setFailed": "Erinnerung konnte nicht gesetzt werden"
+      },
+      "exactAlarm": {
+        "title": "Pünktlich erinnern",
+        "message": "Ohne die Erlaubnis „Wecker & Erinnerungen“ kann eine Erinnerung eine Stunde oder mehr zu spät kommen.",
+        "allow": "Erlauben",
+        "skip": "Ungefähr reicht"
       }
     },
     "settings": {
