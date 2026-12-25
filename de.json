@@ -395,10 +395,30 @@
       "titleEdit": "Erinnerung ändern"
     },
     "error": {
-      "permissionDenied": "Bitte erlaube Benachrichtigungen in den Einstellungen, um Erinnerungen zu setzen."
+      "permissionDenied": "Bitte erlaube Benachrichtigungen in den Einstellungen, um Erinnerungen zu setzen.",
+      "notSynced": "Nur auf diesem Gerät gespeichert, beim Server nicht angekommen:",
+      "syncFailed": "Abgleich mit dem Server fehlgeschlagen:",
+      "unsupported": "Der Server kennt keine Erinnerungen (404)."
     },
     "notification": {
       "body": "Dein gespeicherter Artikel wartet auf dich."
+    },
+    "quick": {
+      "label": "Erinnern",
+      "off": "Aus",
+      "tonight": "Heute Abend",
+      "tomorrow": "Morgen",
+      "weekend": "Wochenende",
+      "nextWeek": "Nächste Woche",
+      "custom": "Eigener Zeitpunkt"
+    },
+    "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte gleichen vielleicht nicht rechtzeitig ab und erinnern dann nicht.",
+    "settings": {
+      "title": "Erinnerungen",
+      "footer": "Uhrzeiten der Schnellauswahl. Sie gelten auf allen Geräten."
+    },
+    "share": {
+      "failed": "Der Artikel ist gespeichert, aber die Erinnerung konnte nicht gesetzt werden."
     }
   },
   "tagFilterSheet": {
@@ -699,9 +719,12 @@
   },
   "webext": {
     "extName": "Merlin",
+    "extNameChromium": "Merlin Leseliste",
     "extDescription": "Speichere jeden Link mit einem einzigen Rechtsklick in deiner Merlin-App.",
     "actionTitle": "Merlin-Einstellungen",
     "contextMenu": {
+      "save": "Speichern",
+      "saveWithOptions": "+ Tags/Erinnerung speichern",
       "saveLink": "Link speichern",
       "saveLinkWithTags": "Link mit Tags speichern…",
       "sendLink": "Link an Merlin senden",
@@ -710,7 +733,9 @@
       "saveMail": "Mail an Merlin senden",
       "saveMailContent": "Mailinhalt an Merlin senden",
       "saveMailContentWithTags": "Mailinhalt mit Tags speichern…",
-      "saveMailWithTags": "Mail mit Tags speichern…"
+      "saveMailWithTags": "Mail mit Tags speichern…",
+      "saveLinkAndRemind": "Link speichern und erinnern…",
+      "savePageAndRemind": "Seite speichern und erinnern…"
     },
     "notification": {
       "defaultTitle": "Merlin",
@@ -851,6 +876,23 @@
     },
     "command": {
       "saveMail": "Angezeigte oder markierte Mail an Merlin senden"
+    },
+    "reminders": {
+      "label": "Erinnern",
+      "off": "Aus",
+      "tonight": "Heute Abend",
+      "tomorrow": "Morgen",
+      "weekend": "Wochenende",
+      "nextWeek": "Nächste Woche",
+      "custom": "Eigener Zeitpunkt",
+      "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte gleichen vielleicht nicht rechtzeitig ab und erinnern dann nicht.",
+      "settingsTitle": "Erinnerungen",
+      "settingsFooter": "Uhrzeiten der Schnellauswahl. Sie gelten auf allen deinen Geräten.",
+      "settingsSaveFailed": "Die Uhrzeit konnte nicht gespeichert werden.",
+      "notificationMessage": "Dein gespeicherter Artikel wartet auf dich.",
+      "saveFailed": "Der Artikel ist gespeichert, die Erinnerung konnte aber nicht angelegt werden.",
+      "addedWithReminder": "Erinnerung: {date}",
+      "unsupported": "Dein Merlin-Server unterstützt noch keine Erinnerungen."
     }
   },
   "nextcloudWeb": {
@@ -1399,6 +1441,32 @@
       "dialogTitle": "Hast du einen Bibliotheksausweis?",
       "skip": "Überspringen",
       "save": "Speichern"
+    },
+    "reminders": {
+      "remind": "Erinnern",
+      "dialogTitle": "Erinnerung",
+      "tonight": "Heute Abend",
+      "tomorrow": "Morgen",
+      "weekend": "Wochenende",
+      "nextWeek": "Nächste Woche",
+      "custom": "Eigener Zeitpunkt",
+      "current": "Erinnerung am {date}",
+      "save": "Erinnerung speichern",
+      "remove": "Erinnerung entfernen",
+      "saved": "Erinnerung gespeichert",
+      "removed": "Erinnerung entfernt",
+      "failed": "Die Erinnerung konnte nicht gespeichert werden",
+      "past": "Dieser Zeitpunkt ist vorbei",
+      "noWebNotification": "Deine Apps und Browser-Erweiterungen erinnern dich. Diese Weboberfläche selbst benachrichtigt nicht.",
+      "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte gleichen vielleicht nicht rechtzeitig ab und erinnern dann nicht.",
+      "sectionTitle": "Erinnerungen",
+      "sectionDesc": "Uhrzeiten der Schnellauswahl, gelten auf allen Geräten.",
+      "timeTonight": "Uhrzeit für „Heute Abend“",
+      "timeTomorrow": "Uhrzeit für „Morgen“",
+      "timeWeekend": "Uhrzeit für „Wochenende“ (Samstag)",
+      "timeNextWeek": "Uhrzeit für „Nächste Woche“ (Montag)",
+      "none": "Keine anstehenden Erinnerungen",
+      "openFailed": "Der Artikel konnte nicht geöffnet werden"
     }
   },
   "merlinServer": {
@@ -1837,6 +1905,12 @@
       "error": {
         "exactAlarmNotPermitted": "Bitte erlaube exakte Alarme in den Einstellungen, um Erinnerungen zu setzen.",
         "setFailed": "Erinnerung konnte nicht gesetzt werden"
+      },
+      "exactAlarm": {
+        "title": "Pünktlich erinnern",
+        "message": "Ohne die Erlaubnis „Wecker & Erinnerungen“ kann eine Erinnerung eine Stunde oder mehr zu spät kommen.",
+        "allow": "Erlauben",
+        "skip": "Ungefähr reicht"
       }
     },
     "settings": {
