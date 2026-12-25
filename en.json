@@ -723,6 +723,8 @@
     "extDescription": "Save any link to your Merlin app with a single right-click.",
     "actionTitle": "Merlin Settings",
     "contextMenu": {
+      "save": "Save",
+      "saveWithOptions": "+ Save with tags/reminder",
       "saveLink": "Save link",
       "saveLinkWithTags": "Save link with tags…",
       "sendLink": "Send link to Merlin",
