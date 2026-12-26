@@ -833,7 +833,8 @@
       "welcomeStandalone": "Welcome! Enter your server URL and click \"Log in\" to get started.",
       "loggedOutWelcomeStandalone": "Logged out. Enter your server URL and click \"Log in\" to get started.",
       "urlSavedStandalone": "URL saved. Use \"Log in\" to authenticate.",
-      "urlChangedLoginAgain": "The URL was changed. Please log in with the new URL first."
+      "urlChangedLoginAgain": "The URL was changed. Please log in with the new URL first.",
+      "noMerlinServer": "No Merlin server answers at this address. Please check the URL."
     },
     "passphrase": {
       "label": "Encryption passphrase",
