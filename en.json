@@ -1479,6 +1479,14 @@
       "open": "Open",
       "dismiss": "Dismiss",
       "due": "Due"
+    },
+    "readAloud": {
+      "start": "Read aloud",
+      "stop": "Stop reading aloud",
+      "preparing": "Preparing audio …",
+      "pause": "Pause",
+      "resume": "Resume",
+      "unavailable": "Reading aloud is not available right now"
     }
   },
   "merlinServer": {
