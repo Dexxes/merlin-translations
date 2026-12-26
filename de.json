@@ -401,7 +401,7 @@
       "unsupported": "Der Server kennt keine Erinnerungen (404)."
     },
     "notification": {
-      "body": "Dein gespeicherter Artikel wartet auf dich."
+      "body": "Du hast mich gebeten, dich hieran zu erinnern:"
     },
     "quick": {
       "label": "Erinnern",
@@ -893,7 +893,7 @@
       "settingsTitle": "Erinnerungen",
       "settingsFooter": "Uhrzeiten der Schnellauswahl. Sie gelten auf allen deinen Geräten.",
       "settingsSaveFailed": "Die Uhrzeit konnte nicht gespeichert werden.",
-      "notificationMessage": "Dein gespeicherter Artikel wartet auf dich.",
+      "notificationMessage": "Du hast mich gebeten, dich hieran zu erinnern:",
       "saveFailed": "Der Artikel ist gespeichert, die Erinnerung konnte aber nicht angelegt werden.",
       "addedWithReminder": "Erinnerung: {date}",
       "unsupported": "Dein Merlin-Server unterstützt noch keine Erinnerungen.",

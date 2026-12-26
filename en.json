@@ -401,7 +401,7 @@
       "unsupported": "The server does not know reminders (404)."
     },
     "notification": {
-      "body": "Your saved article is waiting for you."
+      "body": "You asked me to remind you of this:"
     },
     "quick": {
       "label": "Remind me",
@@ -893,7 +893,7 @@
       "settingsTitle": "Reminders",
       "settingsFooter": "Times of the quick choices. They apply on all your devices.",
       "settingsSaveFailed": "The time could not be saved.",
-      "notificationMessage": "Your saved article is waiting for you.",
+      "notificationMessage": "You asked me to remind you of this:",
       "saveFailed": "The article is saved, but the reminder could not be set.",
       "addedWithReminder": "Reminder: {date}",
       "unsupported": "Your Merlin server does not support reminders yet.",
