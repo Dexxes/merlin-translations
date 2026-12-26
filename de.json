@@ -672,6 +672,8 @@
       "body": "Speichere unterwegs über das Teilen-Menü, am Rechner im Browser und aus E-Mails in Thunderbird. Lies dann auf jedem Gerät weiter, wo du aufgehört hast, mit denselben Markierungen und Schlagworten.",
       "web": "Im Browser: deine Leseliste auf deinem Server, mit Kommentaren und Freigaben",
       "webAction": "Öffnen",
+      "firefox": "Firefox: Seiten und Links speichern",
+      "edge": "Edge: Seiten und Links speichern",
       "thunderbird": "Thunderbird: Links und ganze E-Mails speichern",
       "shareLink": "Link teilen"
     },

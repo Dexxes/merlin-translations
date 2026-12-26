@@ -672,6 +672,8 @@
       "body": "Save from the share menu on the go, in the browser on your computer and from emails in Thunderbird. Then keep reading on any device where you left off, with the same highlights and tags.",
       "web": "In the browser: your reading list on your server, with comments and sharing",
       "webAction": "Open",
+      "firefox": "Firefox: save pages and links",
+      "edge": "Edge: save pages and links",
       "thunderbird": "Thunderbird: save links and entire emails",
       "shareLink": "Share link"
     },
