@@ -67,6 +67,7 @@
   },
   "articleList": {
     "searchPlaceholder": "Search articles",
+    "scrollToTop": "Scroll to top",
     "filter": {
       "unopened": "Not opened",
       "pages": "Pages",
