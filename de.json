@@ -1518,7 +1518,8 @@
       "forgotPassword": "Passwort vergessen?",
       "createAccount": "Konto erstellen",
       "invalidCredentials": "Benutzername oder Passwort ist falsch.",
-      "accountDisabled": "Dieses Konto ist deaktiviert."
+      "accountDisabled": "Dieses Konto ist deaktiviert.",
+      "throttled": "Zu viele Fehlversuche. Bitte in {seconds} Sekunden erneut versuchen."
     },
     "register": {
       "pageTitle": "Registrieren – Merlin",
@@ -1526,13 +1527,20 @@
       "submit": "Konto erstellen",
       "fillAllFields": "Bitte alle Felder ausfüllen (Passwort mindestens 8 Zeichen).",
       "usernameTaken": "Dieser Benutzername ist bereits vergeben.",
-      "emailTaken": "Diese E-Mail-Adresse wird bereits verwendet."
+      "emailTaken": "Diese E-Mail-Adresse wird bereits verwendet.",
+      "checkMail": "Fast geschafft: Wir haben dir eine E-Mail geschickt. Öffne den Link darin, um dein Konto zu bestätigen.",
+      "confirmInvalid": "Dieser Bestätigungslink ist ungültig oder abgelaufen. Bitte registriere dich erneut.",
+      "invalidEmail": "Bitte eine gültige E-Mail-Adresse angeben.",
+      "mailFailed": "Die Bestätigungsmail konnte nicht verschickt werden. Bitte wende dich an den Administrator.",
+      "invitePassword": "Einladungspasswort",
+      "invalidInvite": "Das Einladungspasswort ist falsch."
     },
     "passwordForgot": {
       "pageTitle": "Passwort vergessen – Merlin",
       "heading": "Passwort vergessen",
       "submit": "Link zusenden",
-      "sentIfKnown": "Falls diese E-Mail-Adresse bekannt ist, wurde ein Link zum Zurücksetzen verschickt."
+      "sentIfKnown": "Falls diese E-Mail-Adresse bekannt ist, wurde ein Link zum Zurücksetzen verschickt.",
+      "noMail": "Auf diesem Server ist kein Mailversand eingerichtet. Bitte wende dich an den Admin, um dein Passwort zurückzusetzen."
     },
     "passwordReset": {
       "pageTitle": "Passwort zurücksetzen – Merlin",
@@ -1549,7 +1557,10 @@
       "doneBody": "Merlin ist jetzt mit deinem Konto verbunden. Du kannst dieses Fenster jetzt schließen.",
       "heading": "Bei Merlin anmelden",
       "hint": "Diese Anmeldung verbindet eine App oder Erweiterung mit deinem Merlin-Konto.",
-      "submit": "Verbinden"
+      "submit": "Verbinden",
+      "client": "Zugriff anfordern:",
+      "unknownClient": "unbekannte App",
+      "warning": "Melde dich nur an, wenn du diese Verbindung gerade selbst in einer App oder Erweiterung gestartet hast. Sonst bekommt jemand anderes Zugriff auf dein Konto."
     },
     "account": {
       "pageTitle": "Konto – Merlin",
@@ -1604,7 +1615,9 @@
       "disable": "Deaktivieren",
       "enable": "Aktivieren",
       "delete": "Löschen",
-      "confirmDeleteUser": "Benutzer wirklich löschen? Alle Artikel gehen verloren."
+      "confirmDeleteUser": "Benutzer wirklich löschen? Alle Artikel gehen verloren.",
+      "registrationNeedsMail": "Offene Registrierung braucht einen Mailversand für den Bestätigungslink. Bitte SMTP einrichten (mail.smtp in config.php, im Docker-Image MERLIN_SMTP_HOST).",
+      "registrationInviteOnly": "Einladungspasswörter sind gesetzt: Registrieren kann sich nur, wer eines davon kennt. Dieses Häkchen wirkt dann nicht."
     },
     "contentFilters": {
       "pageTitle": "Content-Filter – Merlin",
@@ -1764,6 +1777,11 @@
       "adminSettings": "Verwaltung",
       "notBuilt": "Die Weboberfläche ist noch nicht gebaut. Im Projektordner ausführen:",
       "personalSettings": "Meine Content-Filter"
+    },
+    "logout": {
+      "heading": "Abmelden",
+      "pageTitle": "Abmelden – Merlin",
+      "submit": "Abmelden"
     }
   },
   "siteCredentials": {

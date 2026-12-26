@@ -1518,7 +1518,8 @@
       "forgotPassword": "Forgot password?",
       "createAccount": "Create account",
       "invalidCredentials": "Username or password is incorrect.",
-      "accountDisabled": "This account is disabled."
+      "accountDisabled": "This account is disabled.",
+      "throttled": "Too many failed attempts. Please try again in {seconds} seconds."
     },
     "register": {
       "pageTitle": "Register – Merlin",
@@ -1526,13 +1527,20 @@
       "submit": "Create account",
       "fillAllFields": "Please fill in all fields (password at least 8 characters).",
       "usernameTaken": "This username is already taken.",
-      "emailTaken": "This email address is already in use."
+      "emailTaken": "This email address is already in use.",
+      "checkMail": "Almost done: we sent you an email. Open the link in it to confirm your account.",
+      "confirmInvalid": "This confirmation link is invalid or has expired. Please register again.",
+      "invalidEmail": "Please enter a valid email address.",
+      "mailFailed": "The confirmation email could not be sent. Please contact the administrator.",
+      "invitePassword": "Invitation password",
+      "invalidInvite": "The invitation password is wrong."
     },
     "passwordForgot": {
       "pageTitle": "Forgot password – Merlin",
       "heading": "Forgot password",
       "submit": "Send link",
-      "sentIfKnown": "If this email address is known to us, a reset link has been sent."
+      "sentIfKnown": "If this email address is known to us, a reset link has been sent.",
+      "noMail": "This server cannot send e-mail. Please ask the admin to reset your password."
     },
     "passwordReset": {
       "pageTitle": "Reset password – Merlin",
@@ -1549,7 +1557,10 @@
       "doneBody": "Merlin is now connected to your account. You can close this window now.",
       "heading": "Log in to Merlin",
       "hint": "This login connects an app or extension to your Merlin account.",
-      "submit": "Connect"
+      "submit": "Connect",
+      "client": "Requesting access:",
+      "unknownClient": "unknown app",
+      "warning": "Only log in if you just started this connection yourself in an app or extension. Otherwise someone else gets access to your account."
     },
     "account": {
       "pageTitle": "Account – Merlin",
@@ -1604,7 +1615,9 @@
       "disable": "Disable",
       "enable": "Enable",
       "delete": "Delete",
-      "confirmDeleteUser": "Really delete this user? All their articles will be lost."
+      "confirmDeleteUser": "Really delete this user? All their articles will be lost.",
+      "registrationNeedsMail": "Open registration needs outgoing mail for the confirmation link. Please set up SMTP (mail.smtp in config.php, MERLIN_SMTP_HOST in the Docker image).",
+      "registrationInviteOnly": "Invitation passwords are set: only people who know one of them can register. This checkbox then has no effect."
     },
     "contentFilters": {
       "pageTitle": "Content filters – Merlin",
@@ -1764,6 +1777,11 @@
       "adminSettings": "Administration",
       "notBuilt": "The web interface has not been built yet. Run in the project folder:",
       "personalSettings": "My content filters"
+    },
+    "logout": {
+      "heading": "Log out",
+      "pageTitle": "Log out – Merlin",
+      "submit": "Log out"
     }
   },
   "siteCredentials": {
