@@ -1991,10 +1991,10 @@
     },
     "onboarding": {
       "navigationMenu": {
-        "body": "Tap the menu button at the top left to filter articles, browse tags, and open Settings."
+        "body": "Use the dock at the bottom to switch between text, video, audio and files, choose a view and open your tags. Filters, reminders, settings and search are at the top."
       },
       "readerMenu": {
-        "body": "While reading, tap the menu button in the bottom bar to share, edit article tags, set reminders, and more."
+        "body": "Under “…” in the dock: add to favorites, find in the article, read hands-free, edit tags, set reminders, and more. Next to it are back, archive and share."
       },
       "undo": {
         "title": "Undo",
@@ -2019,6 +2019,15 @@
         },
         "step8": {
           "body": "Customize font, size, theme, and line spacing to match your reading preference."
+        },
+        "step3": {
+          "title": "Navigation"
+        },
+        "step4": {
+          "body": "Do you prefer a compact list or cards? Switch any time with the gear at the top."
+        },
+        "step10": {
+          "body": "Set a reminder so you don’t forget to read an article. You’ll find all reminders under the bell at the top."
         }
       },
       "settings": {
