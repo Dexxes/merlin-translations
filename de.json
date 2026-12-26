@@ -1991,10 +1991,10 @@
     },
     "onboarding": {
       "navigationMenu": {
-        "body": "Tippe oben links auf den Menü-Button, um Artikel zu filtern, Tags zu durchsuchen und die Einstellungen zu öffnen."
+        "body": "Im Dock unten wechselst du zwischen Text, Video, Audio und Dateien, wählst die Ansicht und öffnest deine Tags. Oben findest du Filter, Erinnerungen, Einstellungen und die Suche."
       },
       "readerMenu": {
-        "body": "Tippe beim Lesen auf den Menü-Button in der unteren Leiste, um zu teilen, Tags zu bearbeiten, Erinnerungen zu setzen und mehr."
+        "body": "Unter „…“ im Dock: favorisieren, im Artikel suchen, freihändig lesen, Tags bearbeiten, Erinnerungen setzen und mehr. Daneben liegen Zurück, Archivieren und Teilen."
       },
       "undo": {
         "title": "Rückgängig",
@@ -2019,6 +2019,15 @@
         },
         "step8": {
           "body": "Passe Schriftart, -größe, Design und Zeilenabstand an deine Lesevorlieben an."
+        },
+        "step3": {
+          "title": "Navigation"
+        },
+        "step4": {
+          "body": "Bevorzugst du eine kompakte Liste oder Karten? Wechsle jederzeit über das Zahnrad oben."
+        },
+        "step10": {
+          "body": "Setze eine Erinnerung, damit du nicht vergisst, einen Artikel zu lesen. Alle Erinnerungen findest du oben unter der Glocke."
         }
       },
       "settings": {
