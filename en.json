@@ -419,6 +419,10 @@
     },
     "share": {
       "failed": "The article is saved, but the reminder could not be set."
+    },
+    "action": {
+      "open": "Open",
+      "dismiss": "Dismiss"
     }
   },
   "tagFilterSheet": {
@@ -892,7 +896,9 @@
       "notificationMessage": "Your saved article is waiting for you.",
       "saveFailed": "The article is saved, but the reminder could not be set.",
       "addedWithReminder": "Reminder: {date}",
-      "unsupported": "Your Merlin server does not support reminders yet."
+      "unsupported": "Your Merlin server does not support reminders yet.",
+      "open": "Open",
+      "dismiss": "Dismiss"
     }
   },
   "nextcloudWeb": {
@@ -1466,7 +1472,10 @@
       "timeWeekend": "Time for “Weekend” (Saturday)",
       "timeNextWeek": "Time for “Next week” (Monday)",
       "none": "No upcoming reminders",
-      "openFailed": "The article could not be opened"
+      "openFailed": "The article could not be opened",
+      "open": "Open",
+      "dismiss": "Dismiss",
+      "due": "Due"
     }
   },
   "merlinServer": {
