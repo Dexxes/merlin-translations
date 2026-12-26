@@ -63,7 +63,12 @@
       "title": "Delete tag?"
     },
     "expandSubTags": "Expand sub-tags",
-    "moveTag": "Move to…"
+    "moveTag": "Move to…",
+    "renameTagAction": "Rename…",
+    "renameTag": {
+      "title": "Rename tag",
+      "nameExists": "A tag with this name already exists."
+    }
   },
   "articleList": {
     "searchPlaceholder": "Search articles",
@@ -119,7 +124,8 @@
     "archivedBadge": "Archived",
     "loadMore": {
       "retryButton": "Load older articles"
-    }
+    },
+    "hideArchived": "Hide archived"
   },
   "articleActions": {
     "share": "Share",
@@ -1865,12 +1871,10 @@
       "closeSearch": "Close search",
       "favoriteAdded": "Added to favorites",
       "favoriteRemoved": "Removed from favorites",
-      "hideArchived": "Hide archive",
       "noThumbnail": "No preview image",
       "offlineBanner": "Offline – showing cached articles",
       "paywall": "Paywall",
       "readingTimeMinutes": "{count} min",
-      "showArchived": "Show archive",
       "unsupportedSite": "Site not supported"
     },
     "articleReader": {
@@ -1981,13 +1985,10 @@
       "add": "Add tag",
       "error": {
         "deleteOffline": "No connection – tag not deleted.",
-        "moveOffline": "No connection – tag not moved.",
-        "nameExists": "A tag with this name already exists."
+        "moveOffline": "No connection – tag not moved."
       },
       "noneYet": "No tags yet.",
-      "removeNamed": "Remove “{name}”",
-      "renameMenu": "Rename…",
-      "renameTitle": "Rename tag"
+      "removeNamed": "Remove “{name}”"
     },
     "onboarding": {
       "navigationMenu": {
