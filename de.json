@@ -1480,6 +1480,14 @@
       "open": "Öffnen",
       "dismiss": "Ignorieren",
       "due": "Fällig"
+    },
+    "readAloud": {
+      "start": "Vorlesen",
+      "stop": "Vorlesen stoppen",
+      "preparing": "Audio wird vorbereitet …",
+      "pause": "Pause",
+      "resume": "Fortsetzen",
+      "unavailable": "Vorlesen ist gerade nicht verfügbar"
     }
   },
   "merlinServer": {
