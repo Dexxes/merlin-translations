@@ -833,7 +833,8 @@
       "welcomeStandalone": "Willkommen! Gib deine Server-URL ein und klicke auf „Anmelden“, um loszulegen.",
       "loggedOutWelcomeStandalone": "Abgemeldet. Gib deine Server-URL ein und klicke auf „Anmelden“, um loszulegen.",
       "urlSavedStandalone": "URL gespeichert. Nutze „Anmelden“, um dich zu authentifizieren.",
-      "urlChangedLoginAgain": "Die URL wurde geändert. Bitte erst mit der neuen URL anmelden."
+      "urlChangedLoginAgain": "Die URL wurde geändert. Bitte erst mit der neuen URL anmelden.",
+      "noMerlinServer": "Unter dieser Adresse antwortet kein Merlin-Server. Bitte die URL prüfen."
     },
     "passphrase": {
       "label": "Verschlüsselungs-Passphrase",
