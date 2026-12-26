@@ -63,7 +63,12 @@
       "title": "Tag löschen?"
     },
     "expandSubTags": "Unter-Tags ausklappen",
-    "moveTag": "Verschieben nach…"
+    "moveTag": "Verschieben nach…",
+    "renameTagAction": "Umbenennen…",
+    "renameTag": {
+      "title": "Tag umbenennen",
+      "nameExists": "Es gibt schon einen Tag mit diesem Namen."
+    }
   },
   "articleList": {
     "searchPlaceholder": "Artikel suchen",
@@ -119,7 +124,8 @@
     "archivedBadge": "Archiviert",
     "loadMore": {
       "retryButton": "Ältere Artikel laden"
-    }
+    },
+    "hideArchived": "Archivierte ausblenden"
   },
   "articleActions": {
     "share": "Teilen",
@@ -1865,12 +1871,10 @@
       "closeSearch": "Suche schließen",
       "favoriteAdded": "Zu Favoriten hinzugefügt",
       "favoriteRemoved": "Favorit entfernt",
-      "hideArchived": "Archiv ausblenden",
       "noThumbnail": "Kein Vorschaubild",
       "offlineBanner": "Offline – zeige zwischengespeicherte Artikel",
       "paywall": "Paywall",
       "readingTimeMinutes": "{count} Min.",
-      "showArchived": "Archiv einblenden",
       "unsupportedSite": "Seite nicht unterstützt"
     },
     "articleReader": {
@@ -1981,13 +1985,10 @@
       "add": "Tag hinzufügen",
       "error": {
         "deleteOffline": "Keine Verbindung – Tag nicht gelöscht.",
-        "moveOffline": "Keine Verbindung – Tag nicht verschoben.",
-        "nameExists": "Es gibt schon einen Tag mit diesem Namen."
+        "moveOffline": "Keine Verbindung – Tag nicht verschoben."
       },
       "noneYet": "Noch keine Tags vorhanden.",
-      "removeNamed": "„{name}“ entfernen",
-      "renameMenu": "Umbenennen…",
-      "renameTitle": "Tag umbenennen"
+      "removeNamed": "„{name}“ entfernen"
     },
     "onboarding": {
       "navigationMenu": {
