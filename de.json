@@ -419,6 +419,10 @@
     },
     "share": {
       "failed": "Der Artikel ist gespeichert, aber die Erinnerung konnte nicht gesetzt werden."
+    },
+    "action": {
+      "open": "Öffnen",
+      "dismiss": "Ignorieren"
     }
   },
   "tagFilterSheet": {
@@ -892,7 +896,9 @@
       "notificationMessage": "Dein gespeicherter Artikel wartet auf dich.",
       "saveFailed": "Der Artikel ist gespeichert, die Erinnerung konnte aber nicht angelegt werden.",
       "addedWithReminder": "Erinnerung: {date}",
-      "unsupported": "Dein Merlin-Server unterstützt noch keine Erinnerungen."
+      "unsupported": "Dein Merlin-Server unterstützt noch keine Erinnerungen.",
+      "open": "Öffnen",
+      "dismiss": "Ignorieren"
     }
   },
   "nextcloudWeb": {
@@ -1466,7 +1472,10 @@
       "timeWeekend": "Uhrzeit für „Wochenende“ (Samstag)",
       "timeNextWeek": "Uhrzeit für „Nächste Woche“ (Montag)",
       "none": "Keine anstehenden Erinnerungen",
-      "openFailed": "Der Artikel konnte nicht geöffnet werden"
+      "openFailed": "Der Artikel konnte nicht geöffnet werden",
+      "open": "Öffnen",
+      "dismiss": "Ignorieren",
+      "due": "Fällig"
     }
   },
   "merlinServer": {
