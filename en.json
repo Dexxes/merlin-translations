@@ -451,10 +451,9 @@
     "successMessage": "Thanks – the article has been reported.",
     "submitButton": "Report",
     "error": {
-      "backendNotConfigured": "No report backend configured. Please set the URL under Settings → Reporting.",
-      "backendURLInvalid": "Invalid backend URL: {url}",
       "serverRejected": "The server rejected the report."
-    }
+    },
+    "publicNotice": "Your report is anonymous. The address and your comment are publicly visible on GitHub."
   },
   "settings": {
     "account": {
@@ -1009,10 +1008,8 @@
       "notSupported": "Page unavailable",
       "open": "Open",
       "whatIsWrongPlaceholder": "What is wrong? (optional)",
-      "noReportBackendConfigured": "No report backend configured. An administrator can set it in Administration.",
       "reported": "Article reported",
       "couldNotSendReport": "Could not send report — please try again.",
-      "reportBackendLoginRejected": "The report backend rejected the login. The URL is set in Administration.",
       "minutesShort": "{minutes} min",
       "paywallBadge": "Paywall"
     },
@@ -1103,22 +1100,8 @@
       "excludedTags": "Excluded tags",
       "excludedTagsHint": "Articles with an excluded tag are hidden everywhere except when filtering by that tag directly.",
       "reportingSectionTitle": "Reporting",
-      "reportingSectionDesc": "Where reported articles are sent. Applies to all users.",
-      "reportBackendUrl": "Report backend URL",
-      "reportBackendUrlHint": "URL of your merlin-reports installation, e.g. https://cloud.example.com/merlin-reports/",
-      "reportBackendUrlPlaceholder": "https://…/merlin-reports/",
       "checking": "Checking…",
-      "reachable": "Reachable",
-      "notReachable": "Not reachable",
-      "reportBackendUnexpected": "Reachable, but no ping response",
-      "reportBackendLoginRequired": "Login required",
       "paywallSubscriptions": "Paywall subscriptions",
-      "couldNotSaveReportBackend": "Could not save the report backend URL.",
-      "reportBackendLoginHint": "The report backend asks for a login. Check username and password.",
-      "reportBackendUsername": "Username",
-      "reportBackendPassword": "Password",
-      "reportBackendPasswordKeep": "Saved, leave empty to keep it",
-      "reportBackendCredentialsHint": "Only needed if the report backend is protected with a login (HTTP Basic Auth).",
       "resetAllToDefaults": "Reset all to defaults",
       "syncFooter": "Settings sync automatically across your devices.",
       "themeLight": "Light",
@@ -1563,6 +1546,35 @@
         "one": "%n deactivated",
         "other": "%n deactivated"
       }
+    },
+    "reports": {
+      "anonymousIntro": "Reports are anonymous: only the address and the comment are kept. Applies to all users.",
+      "targetMerlin": "Handle reports in Merlin",
+      "targetGitHub": "Create a GitHub issue for each report",
+      "repository": "Repository",
+      "githubToken": "GitHub token",
+      "tokenKeep": "Saved, leave empty to keep it",
+      "tokenHint": "Use a fine-grained token that is limited to this repository and may only read and write issues.",
+      "publicWarning": "This repository is public: everyone can read the reported addresses and comments.",
+      "searchPlaceholder": "Search by number, site or text",
+      "searchLabel": "Search reports",
+      "empty": "No reports.",
+      "filterDone": "Done",
+      "unsent": "Not sent to GitHub",
+      "send": "Send to GitHub",
+      "readToken": "Read token",
+      "readTokenHint": "Lets a script or assistant read the reports listed in Merlin, and nothing else.",
+      "replaceToken": "Replace token",
+      "filterOpen": "Unresolved",
+      "filterAll": "All",
+      "errorRepo": "Repository not found. Enter it as owner/repository and check that the token may access it.",
+      "errorToken": "GitHub did not accept the token.",
+      "errorIssues": "Issues are turned off in this repository.",
+      "errorUnreachable": "GitHub is not reachable right now.",
+      "errorUrl": "The address must start with http:// or https://.",
+      "errorGeneric": "That did not work. Please try again.",
+      "deleteConfirm": "Delete report #{id}?",
+      "publicNotice": "Your report is anonymous. The address and your comment are publicly visible on GitHub."
     }
   },
   "merlinServer": {
