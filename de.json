@@ -531,6 +531,10 @@
     "paywall": {
       "rowTitle": "Zugangsdaten für Websites",
       "footer": "Verwalte Zugangsdaten für Seiten mit Paywall, damit Merlin den vollständigen Artikelinhalt abrufen kann."
+    },
+    "offlineAudio": {
+      "sectionHeader": "Offline-Audio",
+      "retentionLabel": "Aufbewahrung"
     }
   },
   "share": {
@@ -1917,6 +1921,23 @@
       "generatingAudio": "Audio wird generiert …",
       "preparingText": "Reintext wird aufbereitet …",
       "sendingText": "Text wird an Sprachmodell gesendet …"
+    },
+    "offline": {
+      "download": "Zum Offline-Hören laden",
+      "downloading": "Audio wird geladen",
+      "downloaded": "Audio heruntergeladen",
+      "remove": "Offline-Audio entfernen",
+      "failed": "Download fehlgeschlagen: {error}",
+      "unsupported": "Der Server unterstützt den Audio-Download noch nicht.",
+      "askTitle": "Wie lange soll das Audio gespeichert bleiben?",
+      "askMessage": "Gilt für alle Downloads auf diesem Gerät. Beim Archivieren wird das Audio immer gelöscht.",
+      "untilArchived": "Bis zum Archivieren",
+      "days": {
+        "one": "{count} Tag",
+        "other": "{count} Tage"
+      },
+      "custom": "Eigene Anzahl von Tagen",
+      "customTitle": "Anzahl der Tage"
     }
   },
   "youtube": {
