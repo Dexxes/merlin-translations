@@ -453,7 +453,7 @@
     "error": {
       "serverRejected": "The server rejected the report."
     },
-    "forwardNotice": "Your report is anonymous. The address and your comment are sent to the Merlin developers."
+    "forwardNotice": "Your report is anonymous. The URL and your comment are sent to the Merlin developers."
   },
   "settings": {
     "account": {
@@ -765,7 +765,7 @@
       "unsupportedSiteMessage": "Merlin: This site isn't supported ({domain})"
     },
     "flyout": {
-      "savedWithoutContent": "The server rejected the page content (HTTP 413), only the address was saved.",
+      "savedWithoutContent": "The server rejected the page content (HTTP 413), only the URL was saved.",
       "articleAdded": "Article added",
       "articleAddedWithTags": "Article added [{tags}]",
       "authFailed": "Authentication failed — check your app password.",
@@ -847,7 +847,7 @@
       "loggedOutWelcomeStandalone": "Logged out. Enter your server URL and click \"Log in\" to get started.",
       "urlSavedStandalone": "URL saved. Use \"Log in\" to authenticate.",
       "urlChangedLoginAgain": "The URL was changed. Please log in with the new URL first.",
-      "noMerlinServer": "No Merlin server answers at this address. Please check the URL."
+      "noMerlinServer": "No Merlin server answers at this URL. Please check the URL."
     },
     "passphrase": {
       "label": "Encryption passphrase",
@@ -1105,7 +1105,7 @@
       "excludedTagsHint": "Articles with an excluded tag are hidden everywhere except when filtering by that tag directly.",
       "reportingSectionTitle": "Reporting",
       "checking": "Checking…",
-      "paywallSubscriptions": "Paywall subscriptions",
+      "paywallSubscriptions": "Subscriptions",
       "resetAllToDefaults": "Reset all to defaults",
       "syncFooter": "Settings sync automatically across your devices.",
       "themeLight": "Light",
@@ -1508,8 +1508,8 @@
       "copied": "Copied",
       "copyFailed": "Could not copy. Select the text and copy it yourself.",
       "signInDetails": "Sign-in details for the apps",
-      "signInDetailsHint": "Enter these in the app or extension: server address, username and a token instead of your password.",
-      "serverAddress": "Server address",
+      "signInDetailsHint": "Enter these in the app or extension: server URL, username and a token instead of your password.",
+      "serverAddress": "Server URL",
       "username": "Username",
       "sourceCode": "Source code on GitHub",
       "loadFailed": "Could not load your devices",
@@ -1563,7 +1563,7 @@
       "filterOpen": "Unresolved",
       "filterAll": "All",
       "errorUnreachable": "The developers' server is not reachable right now.",
-      "errorUrl": "The address must start with http:// or https://.",
+      "errorUrl": "The URL must start with http:// or https://.",
       "errorGeneric": "That did not work. Please try again.",
       "deleteConfirm": "Delete report #{id}?",
       "instance": "Instance {id}",
@@ -1574,14 +1574,14 @@
       "deleteInstanceConfirm": "Delete all reports from instance {id}?",
       "errorLimit": "The limit of 10 reports per hour is reached. The report waits and is sent later.",
       "recipientDevelopers": "Goes to: the Merlin developers (merlin.dexxes.de)",
-      "dataDevelopers": "Sent: the address of the article, your comment and a random ID of this server. Your name and account are not sent.",
+      "dataDevelopers": "Sent: the URL of the article, your comment and a random ID of this server. Your name and account are not sent.",
       "recipientAdmin": "Goes to: the administrator of this server",
-      "dataAdmin": "Stored: the address of the article and your comment. Your name and account are not stored with it.",
+      "dataAdmin": "Stored: the URL of the article and your comment. Your name and account are not stored with it.",
       "intro": "Faulty rendered articles. Reports are anonymous.",
       "inboxHint": "Only available on merlin.dexxes.de. Changes are saved immediately.",
       "reopen": "Reopen",
       "toDevelopers": "Send to the developers",
-      "toDevelopersHint": "Goes to merlin.dexxes.de: address, comment and a random ID of this server",
+      "toDevelopersHint": "Goes to merlin.dexxes.de: URL, comment and a random ID of this server",
       "handleSelf": "Handle myself",
       "handleSelfHint": "Reports stay on this server",
       "readTokenScripts": "Read token for scripts"
