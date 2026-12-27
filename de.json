@@ -1111,6 +1111,7 @@
       "notReachable": "Nicht erreichbar",
       "reportBackendUnexpected": "Erreichbar, aber keine Ping-Antwort",
       "reportBackendLoginRequired": "Anmeldung erforderlich",
+      "paywallSubscriptions": "Paywall-Abos",
       "couldNotSaveReportBackend": "Die Meldungs-Backend-URL konnte nicht gespeichert werden.",
       "reportBackendLoginHint": "Das Meldungs-Backend verlangt eine Anmeldung (HTTP Basic Auth). Trage die Zugangsdaten in die URL ein, z.B. https://nutzer:passwort@example.com/merlin-reports/",
       "resetAllToDefaults": "Alles auf Standard zurücksetzen",
