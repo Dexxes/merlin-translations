@@ -1514,7 +1514,22 @@
       "sourceCode": "Quellcode auf GitHub",
       "loadFailed": "Deine Geräte konnten nicht geladen werden",
       "createFailed": "Das Token konnte nicht erzeugt werden",
-      "revokeFailed": "Das Token konnte nicht widerrufen werden"
+      "revokeFailed": "Das Token konnte nicht widerrufen werden",
+      "password": "Passwort",
+      "passwordHint": "Beim Ändern wirst du in allen anderen Browsern abgemeldet.",
+      "currentPassword": "Aktuelles Passwort",
+      "newPassword": "Neues Passwort (mindestens 8 Zeichen)",
+      "revokeApps": "Auch alle Apps und Erweiterungen abmelden",
+      "changePassword": "Passwort ändern",
+      "passwordChanged": "Passwort geändert",
+      "passwordChangeFailed": "Passwort konnte nicht geändert werden",
+      "wrongPassword": "Das aktuelle Passwort ist falsch",
+      "tooManyAttempts": "Zu viele Versuche. Bitte später erneut versuchen.",
+      "deleteAccount": "Konto löschen",
+      "deleteAccountHint": "Entfernt dein Konto mit allen Artikeln, Markierungen, Kommentaren, Freigabelinks und Dateien. Das lässt sich nicht rückgängig machen.",
+      "confirmDeleteAccount": "Dein Konto „{name}“ mit allen Inhalten wirklich löschen?",
+      "deleteFailed": "Konto konnte nicht gelöscht werden",
+      "onlyAdmin": "Du bist der einzige Administrator. Mach zuerst jemand anderen zum Administrator."
     },
     "adminUsers": {
       "subtitle": "Benutzer und Regeln für diesen Server.",
@@ -1549,7 +1564,8 @@
       "deactivatedCount": {
         "one": "%n deaktiviert",
         "other": "%n deaktiviert"
-      }
+      },
+      "invalidUsername": "Benutzernamen dürfen bis zu 64 Buchstaben, Ziffern, Leerzeichen und . _ - @ enthalten"
     },
     "reports": {
       "inbox": "Meldungen anderer Merlin-Instanzen annehmen",
@@ -1642,7 +1658,8 @@
       "invalidEmail": "Bitte eine gültige E-Mail-Adresse angeben.",
       "mailFailed": "Die Bestätigungsmail konnte nicht verschickt werden. Bitte wende dich an den Administrator.",
       "invitePassword": "Einladungspasswort",
-      "invalidInvite": "Das Einladungspasswort ist falsch."
+      "invalidInvite": "Das Einladungspasswort ist falsch.",
+      "invalidUsername": "Der Benutzername darf bis zu 64 Buchstaben, Ziffern, Leerzeichen und . _ - @ enthalten und beginnt mit einem Buchstaben oder einer Ziffer."
     },
     "passwordForgot": {
       "pageTitle": "Passwort vergessen – Merlin",
