@@ -1902,6 +1902,7 @@
     "offline": {
       "download": "Zum Offline-Hören laden",
       "downloading": "Audio wird geladen",
+      "downloaded": "Audio heruntergeladen",
       "remove": "Offline-Audio entfernen",
       "failed": "Download fehlgeschlagen: {error}",
       "unsupported": "Der Server unterstützt den Audio-Download noch nicht.",
