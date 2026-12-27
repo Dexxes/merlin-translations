@@ -532,6 +532,10 @@
     "paywall": {
       "rowTitle": "Site Credentials",
       "footer": "Manage login credentials for paywalled sites so Merlin can fetch the full article content."
+    },
+    "offlineAudio": {
+      "sectionHeader": "Offline audio",
+      "retentionLabel": "Keep audio"
     }
   },
   "share": {
@@ -1894,6 +1898,22 @@
       "generatingAudio": "Generating audio …",
       "preparingText": "Preparing text …",
       "sendingText": "Sending text to the voice model …"
+    },
+    "offline": {
+      "download": "Download for offline listening",
+      "downloading": "Downloading audio",
+      "remove": "Remove offline audio",
+      "failed": "Download failed: {error}",
+      "unsupported": "The server does not support audio downloads yet.",
+      "askTitle": "How long should the audio be kept?",
+      "askMessage": "Applies to all downloads on this device. Archiving always deletes the audio.",
+      "untilArchived": "Until archived",
+      "days": {
+        "one": "{count} day",
+        "other": "{count} days"
+      },
+      "custom": "Custom number of days",
+      "customTitle": "Number of days"
     }
   },
   "youtube": {
