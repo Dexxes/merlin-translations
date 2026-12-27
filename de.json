@@ -453,7 +453,7 @@
     "error": {
       "serverRejected": "Der Server hat die Meldung abgelehnt."
     },
-    "publicNotice": "Deine Meldung ist anonym. Adresse und Kommentar sind aber öffentlich auf GitHub einsehbar."
+    "forwardNotice": "Deine Meldung ist anonym. Adresse und Kommentar gehen an die Merlin-Entwickler."
   },
   "settings": {
     "account": {
@@ -1549,32 +1549,25 @@
     },
     "reports": {
       "anonymousIntro": "Meldungen sind anonym: Gespeichert werden nur Adresse und Kommentar. Gilt für alle Nutzer.",
-      "targetMerlin": "Meldungen in Merlin bearbeiten",
-      "targetGitHub": "Für jede Meldung ein GitHub-Issue anlegen",
-      "repository": "Repository",
-      "githubToken": "GitHub-Token",
-      "tokenKeep": "Gespeichert, leer lassen zum Behalten",
-      "tokenHint": "Nutze ein Fine-grained-Token, das auf dieses Repository beschränkt ist und nur Issues lesen und schreiben darf.",
-      "publicWarning": "Dieses Repository ist öffentlich: Jeder kann die gemeldeten Adressen und Kommentare lesen.",
+      "targetDevelopers": "Meldungen an die Merlin-Entwickler senden",
+      "targetSelf": "Meldungen selbst bearbeiten",
+      "inbox": "Meldungen anderer Merlin-Instanzen annehmen",
       "searchPlaceholder": "Nach Nummer, Seite oder Text suchen",
       "searchLabel": "Meldungen durchsuchen",
       "empty": "Keine Meldungen.",
       "filterDone": "Erledigt",
-      "unsent": "Nicht an GitHub gesendet",
-      "send": "An GitHub senden",
+      "unsent": "Noch nicht gesendet",
+      "send": "Jetzt senden",
       "readToken": "Lese-Token",
       "readTokenHint": "Damit kann ein Skript oder Assistent die in Merlin gelisteten Meldungen lesen, sonst nichts.",
       "replaceToken": "Token ersetzen",
       "filterOpen": "Offen",
       "filterAll": "Alle",
-      "errorRepo": "Repository nicht gefunden. Gib es als besitzer/repository an und prüfe, ob das Token darauf zugreifen darf.",
-      "errorToken": "GitHub hat das Token nicht akzeptiert.",
-      "errorIssues": "In diesem Repository sind Issues ausgeschaltet.",
-      "errorUnreachable": "GitHub ist gerade nicht erreichbar.",
+      "errorUnreachable": "Der Server der Entwickler ist gerade nicht erreichbar.",
       "errorUrl": "Die Adresse muss mit http:// oder https:// beginnen.",
       "errorGeneric": "Das hat nicht geklappt. Bitte versuche es noch einmal.",
       "deleteConfirm": "Meldung #{id} löschen?",
-      "publicNotice": "Deine Meldung ist anonym. Adresse und Kommentar sind aber öffentlich auf GitHub einsehbar."
+      "forwardNotice": "Deine Meldung ist anonym. Adresse und Kommentar gehen an die Merlin-Entwickler."
     }
   },
   "merlinServer": {
