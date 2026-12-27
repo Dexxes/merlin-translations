@@ -453,7 +453,7 @@
     "error": {
       "serverRejected": "Der Server hat die Meldung abgelehnt."
     },
-    "forwardNotice": "Deine Meldung ist anonym. Adresse und Kommentar gehen an die Merlin-Entwickler."
+    "forwardNotice": "Deine Meldung ist anonym. URL und Kommentar gehen an die Merlin-Entwickler."
   },
   "settings": {
     "account": {
@@ -591,7 +591,7 @@
       "errorServerCode": "Serverfehler (HTTP {code}).",
       "errorNetwork": "Netzwerkfehler: {error}",
       "errorEncode": "Die Anfrage konnte nicht erstellt werden.",
-      "errorInvalidUrl": "Ungültige Nextcloud-Adresse.",
+      "errorInvalidUrl": "Ungültige Nextcloud-URL.",
       "tapToClose": "Tippen zum Schließen"
     },
     "rateLimited": {
@@ -765,7 +765,7 @@
       "unsupportedSiteMessage": "Merlin: Diese Seite wird nicht unterstützt ({domain})"
     },
     "flyout": {
-      "savedWithoutContent": "Der Server hat den Seiteninhalt abgelehnt (HTTP 413), nur die Adresse wurde gespeichert.",
+      "savedWithoutContent": "Der Server hat den Seiteninhalt abgelehnt (HTTP 413), nur die URL wurde gespeichert.",
       "articleAdded": "Artikel gespeichert",
       "articleAddedWithTags": "Artikel gespeichert mit [{tags}]",
       "authFailed": "Authentifizierung fehlgeschlagen — App-Passwort prüfen.",
@@ -847,7 +847,7 @@
       "loggedOutWelcomeStandalone": "Abgemeldet. Gib deine Server-URL ein und klicke auf „Anmelden“, um loszulegen.",
       "urlSavedStandalone": "URL gespeichert. Nutze „Anmelden“, um dich zu authentifizieren.",
       "urlChangedLoginAgain": "Die URL wurde geändert. Bitte erst mit der neuen URL anmelden.",
-      "noMerlinServer": "Unter dieser Adresse antwortet kein Merlin-Server. Bitte die URL prüfen."
+      "noMerlinServer": "Unter dieser URL antwortet kein Merlin-Server. Bitte die URL prüfen."
     },
     "passphrase": {
       "label": "Verschlüsselungs-Passphrase",
@@ -1105,7 +1105,7 @@
       "excludedTagsHint": "Artikel mit einem ausgeschlossenen Tag werden überall ausgeblendet, außer wenn direkt nach diesem Tag gefiltert wird.",
       "reportingSectionTitle": "Meldungen",
       "checking": "Wird geprüft…",
-      "paywallSubscriptions": "Paywall-Abos",
+      "paywallSubscriptions": "Abonnements",
       "resetAllToDefaults": "Alles auf Standard zurücksetzen",
       "syncFooter": "Einstellungen werden automatisch zwischen deinen Geräten synchronisiert.",
       "themeLight": "Hell",
@@ -1508,8 +1508,8 @@
       "copied": "Kopiert",
       "copyFailed": "Kopieren nicht möglich. Markiere den Text und kopiere ihn selbst.",
       "signInDetails": "Zugangsdaten für die Apps",
-      "signInDetailsHint": "In der App oder Erweiterung eintragen: Serveradresse, Benutzername und Token statt Passwort.",
-      "serverAddress": "Serveradresse",
+      "signInDetailsHint": "In der App oder Erweiterung eintragen: Server-URL, Benutzername und Token statt Passwort.",
+      "serverAddress": "Server-URL",
       "username": "Benutzername",
       "sourceCode": "Quellcode auf GitHub",
       "loadFailed": "Deine Geräte konnten nicht geladen werden",
@@ -1563,7 +1563,7 @@
       "filterOpen": "Offen",
       "filterAll": "Alle",
       "errorUnreachable": "Der Server der Entwickler ist gerade nicht erreichbar.",
-      "errorUrl": "Die Adresse muss mit http:// oder https:// beginnen.",
+      "errorUrl": "Die URL muss mit http:// oder https:// beginnen.",
       "errorGeneric": "Das hat nicht geklappt. Bitte versuche es noch einmal.",
       "deleteConfirm": "Meldung #{id} löschen?",
       "instance": "Instanz {id}",
@@ -1574,14 +1574,14 @@
       "deleteInstanceConfirm": "Alle Meldungen der Instanz {id} löschen?",
       "errorLimit": "Die Grenze von 10 Meldungen je Stunde ist erreicht. Die Meldung wartet und geht später raus.",
       "recipientDevelopers": "Geht an: die Merlin-Entwickler (merlin.dexxes.de)",
-      "dataDevelopers": "Übertragen werden: die Adresse des Artikels, dein Kommentar und eine zufällige Kennung dieses Servers. Dein Name und dein Konto werden nicht übertragen.",
+      "dataDevelopers": "Übertragen werden: die URL des Artikels, dein Kommentar und eine zufällige Kennung dieses Servers. Dein Name und dein Konto werden nicht übertragen.",
       "recipientAdmin": "Geht an: den Administrator dieses Servers",
-      "dataAdmin": "Gespeichert werden: die Adresse des Artikels und dein Kommentar. Dein Name und dein Konto werden nicht mitgespeichert.",
+      "dataAdmin": "Gespeichert werden: die URL des Artikels und dein Kommentar. Dein Name und dein Konto werden nicht mitgespeichert.",
       "intro": "Fehlerhaft dargestellte Artikel. Meldungen sind anonym.",
       "inboxHint": "Nur auf merlin.dexxes.de verfügbar. Änderungen werden sofort gespeichert.",
       "reopen": "Wieder öffnen",
       "toDevelopers": "An die Entwickler senden",
-      "toDevelopersHint": "Geht an merlin.dexxes.de: Adresse, Kommentar und eine zufällige Kennung dieses Servers",
+      "toDevelopersHint": "Geht an merlin.dexxes.de: URL, Kommentar und eine zufällige Kennung dieses Servers",
       "handleSelf": "Selbst bearbeiten",
       "handleSelfHint": "Meldungen bleiben auf diesem Server",
       "readTokenScripts": "Lese-Token für Skripte"
