@@ -1514,7 +1514,22 @@
       "sourceCode": "Source code on GitHub",
       "loadFailed": "Could not load your devices",
       "createFailed": "Could not create the token",
-      "revokeFailed": "Could not revoke the token"
+      "revokeFailed": "Could not revoke the token",
+      "password": "Password",
+      "passwordHint": "Changing it signs you out in all other browsers.",
+      "currentPassword": "Current password",
+      "newPassword": "New password (at least 8 characters)",
+      "revokeApps": "Also sign out all apps and extensions",
+      "changePassword": "Change password",
+      "passwordChanged": "Password changed",
+      "passwordChangeFailed": "Could not change the password",
+      "wrongPassword": "The current password is wrong",
+      "tooManyAttempts": "Too many attempts. Try again later.",
+      "deleteAccount": "Delete account",
+      "deleteAccountHint": "Removes your account with all articles, highlights, comments, share links and files. This cannot be undone.",
+      "confirmDeleteAccount": "Really delete your account “{name}” and everything in it?",
+      "deleteFailed": "Could not delete the account",
+      "onlyAdmin": "You are the only administrator. Make someone else an administrator first."
     },
     "adminUsers": {
       "subtitle": "Users and rules for this server.",
@@ -1549,7 +1564,8 @@
       "deactivatedCount": {
         "one": "%n deactivated",
         "other": "%n deactivated"
-      }
+      },
+      "invalidUsername": "Usernames can have up to 64 letters, digits, spaces and . _ - @"
     },
     "reports": {
       "inbox": "Accept reports from other Merlin instances",
@@ -1642,7 +1658,8 @@
       "invalidEmail": "Please enter a valid email address.",
       "mailFailed": "The confirmation email could not be sent. Please contact the administrator.",
       "invitePassword": "Invitation password",
-      "invalidInvite": "The invitation password is wrong."
+      "invalidInvite": "The invitation password is wrong.",
+      "invalidUsername": "Please use up to 64 letters, digits, spaces and . _ - @ for the username, starting with a letter or digit."
     },
     "passwordForgot": {
       "pageTitle": "Forgot password – Merlin",
