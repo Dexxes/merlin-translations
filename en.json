@@ -762,6 +762,7 @@
       "unsupportedSiteMessage": "Merlin: This site isn't supported ({domain})"
     },
     "flyout": {
+      "savedWithoutContent": "The server rejected the page content (HTTP 413), only the address was saved.",
       "articleAdded": "Article added",
       "articleAddedWithTags": "Article added [{tags}]",
       "authFailed": "Authentication failed — check your app password.",

@@ -762,6 +762,7 @@
       "unsupportedSiteMessage": "Merlin: Diese Seite wird nicht unterstützt ({domain})"
     },
     "flyout": {
+      "savedWithoutContent": "Der Server hat den Seiteninhalt abgelehnt (HTTP 413), nur die Adresse wurde gespeichert.",
       "articleAdded": "Artikel gespeichert",
       "articleAddedWithTags": "Artikel gespeichert mit [{tags}]",
       "authFailed": "Authentifizierung fehlgeschlagen — App-Passwort prüfen.",
