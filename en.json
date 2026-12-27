@@ -1548,17 +1548,12 @@
       }
     },
     "reports": {
-      "anonymousIntro": "Reports are anonymous: besides the address and the comment, only a random ID of the sending instance is kept. Applies to all users.",
-      "targetDevelopers": "Send reports to the Merlin developers",
-      "targetSelf": "Handle reports myself",
       "inbox": "Accept reports from other Merlin instances",
-      "searchPlaceholder": "Search by number, site or text",
       "searchLabel": "Search reports",
       "empty": "No reports.",
       "filterDone": "Done",
       "unsent": "Not sent yet",
       "send": "Send now",
-      "readToken": "Read token",
       "readTokenHint": "Lets a script or assistant read the reports listed in Merlin, and nothing else.",
       "replaceToken": "Replace token",
       "filterOpen": "Unresolved",
@@ -1578,7 +1573,14 @@
       "dataDevelopers": "Sent: the address of the article, your comment and a random ID of this server. Your name and account are not sent.",
       "recipientAdmin": "Goes to: the administrator of this server",
       "dataAdmin": "Stored: the address of the article and your comment. Your name and account are not stored with it.",
-      "developersHint": "Sent to merlin.dexxes.de: the address of the article, the comment and a random ID of this server. Users are told this before they report."
+      "intro": "Faulty rendered articles. Reports are anonymous.",
+      "inboxHint": "Only available on merlin.dexxes.de. Changes are saved immediately.",
+      "reopen": "Reopen",
+      "toDevelopers": "Send to the developers",
+      "toDevelopersHint": "Goes to merlin.dexxes.de: address, comment and a random ID of this server",
+      "handleSelf": "Handle myself",
+      "handleSelfHint": "Reports stay on this server",
+      "readTokenScripts": "Read token for scripts"
     }
   },
   "merlinServer": {

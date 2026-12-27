@@ -1548,17 +1548,12 @@
       }
     },
     "reports": {
-      "anonymousIntro": "Meldungen sind anonym: Neben Adresse und Kommentar wird nur eine zufällige Kennung der sendenden Instanz gespeichert. Gilt für alle Nutzer.",
-      "targetDevelopers": "Meldungen an die Merlin-Entwickler senden",
-      "targetSelf": "Meldungen selbst bearbeiten",
       "inbox": "Meldungen anderer Merlin-Instanzen annehmen",
-      "searchPlaceholder": "Nach Nummer, Seite oder Text suchen",
       "searchLabel": "Meldungen durchsuchen",
       "empty": "Keine Meldungen.",
       "filterDone": "Erledigt",
       "unsent": "Noch nicht gesendet",
       "send": "Jetzt senden",
-      "readToken": "Lese-Token",
       "readTokenHint": "Damit kann ein Skript oder Assistent die in Merlin gelisteten Meldungen lesen, sonst nichts.",
       "replaceToken": "Token ersetzen",
       "filterOpen": "Offen",
@@ -1578,7 +1573,14 @@
       "dataDevelopers": "Übertragen werden: die Adresse des Artikels, dein Kommentar und eine zufällige Kennung dieses Servers. Dein Name und dein Konto werden nicht übertragen.",
       "recipientAdmin": "Geht an: den Administrator dieses Servers",
       "dataAdmin": "Gespeichert werden: die Adresse des Artikels und dein Kommentar. Dein Name und dein Konto werden nicht mitgespeichert.",
-      "developersHint": "An merlin.dexxes.de gehen: die Adresse des Artikels, der Kommentar und eine zufällige Kennung dieses Servers. Nutzer sehen das vor dem Melden."
+      "intro": "Fehlerhaft dargestellte Artikel. Meldungen sind anonym.",
+      "inboxHint": "Nur auf merlin.dexxes.de verfügbar. Änderungen werden sofort gespeichert.",
+      "reopen": "Wieder öffnen",
+      "toDevelopers": "An die Entwickler senden",
+      "toDevelopersHint": "Geht an merlin.dexxes.de: Adresse, Kommentar und eine zufällige Kennung dieses Servers",
+      "handleSelf": "Selbst bearbeiten",
+      "handleSelfHint": "Meldungen bleiben auf diesem Server",
+      "readTokenScripts": "Lese-Token für Skripte"
     }
   },
   "merlinServer": {
