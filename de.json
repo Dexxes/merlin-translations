@@ -1494,6 +1494,33 @@
       "pause": "Pause",
       "resume": "Fortsetzen",
       "unavailable": "Vorlesen ist gerade nicht verfügbar"
+    },
+    "account": {
+      "subtitle": "Dein Profil und die Apps, die auf deine Leseliste zugreifen.",
+      "administrator": "Administrator",
+      "manageUsers": "Nutzer verwalten",
+      "appsDevices": "Apps & Geräte",
+      "appsDevicesHint": "Jede App bekommt ein eigenes Token, das du einzeln widerrufen kannst.",
+      "createdOn": "Erstellt am {date}",
+      "neverUsed": "nie benutzt",
+      "lastUsed": "zuletzt benutzt {date}",
+      "revoke": "Widerrufen",
+      "connectDevice": "Neues Gerät verbinden",
+      "deviceNamePlaceholder": "Gerätename, z. B. Pixel 9",
+      "createToken": "Token erzeugen",
+      "tokenCreated": "Token für „{name}“ erzeugt",
+      "copyNow": "Kopiere es jetzt. Es wird nur dieses eine Mal angezeigt.",
+      "copy": "Kopieren",
+      "copied": "Kopiert",
+      "copyFailed": "Kopieren nicht möglich. Markiere den Text und kopiere ihn selbst.",
+      "signInDetails": "Zugangsdaten für die Apps",
+      "signInDetailsHint": "In der App oder Erweiterung eintragen: Serveradresse, Benutzername und Token statt Passwort.",
+      "serverAddress": "Serveradresse",
+      "username": "Benutzername",
+      "sourceCode": "Quellcode auf GitHub",
+      "loadFailed": "Deine Geräte konnten nicht geladen werden",
+      "createFailed": "Das Token konnte nicht erzeugt werden",
+      "revokeFailed": "Das Token konnte nicht widerrufen werden"
     }
   },
   "merlinServer": {
@@ -1563,20 +1590,8 @@
       "warning": "Melde dich nur an, wenn du diese Verbindung gerade selbst in einer App oder Erweiterung gestartet hast. Sonst bekommt jemand anderes Zugriff auf dein Konto."
     },
     "account": {
-      "pageTitle": "Konto – Merlin",
-      "heading": "Konto: {username}",
       "navLibrary": "Meine Leseliste",
       "navContentFilters": "Content-Filter",
-      "navLogout": "Abmelden",
-      "navAdmin": "Admin-Bereich",
-      "apiTokensHeading": "API-Tokens",
-      "apiTokensHint": "Für iOS/Android/Browser-Erweiterungen: Benutzername + Token statt Passwort verwenden.",
-      "deviceNameLabel": "Gerätename",
-      "deviceNamePlaceholder": "z.B. iPhone von Julian",
-      "createTokenSubmit": "Token erzeugen",
-      "newTokenPrefix": "Neues Token (nur jetzt sichtbar): {token}",
-      "neverUsed": "nie benutzt",
-      "revoke": "Widerrufen",
       "paywallHeading": "Abos",
       "paywallHint": "Für Websites mit Paywall (z. B. Tagesspiegel Plus): eigene Zugangsdaten hinterlegen, damit Merlin auch bezahlpflichtige Artikel vollständig speichern kann. Das Passwort wird verschlüsselt gespeichert und nur zum Einloggen verwendet.",
       "cipherNotConfigured": "Der Server ist für Abo-Logins noch nicht eingerichtet (<code>credential_cipher_key</code> fehlt in <code>config.php</code>). Bitte den Administrator kontaktieren.",
@@ -1594,8 +1609,7 @@
       "connect": "Verbinden",
       "remove": "Entfernen",
       "connectedNotice": "Verbunden. Merlin verwendet diesen Login ab jetzt für {domain}.",
-      "loginFailedGeneric": "Login fehlgeschlagen.",
-      "sourceCodeLink": "Quellcode auf GitHub"
+      "loginFailedGeneric": "Login fehlgeschlagen."
     },
     "adminUsers": {
       "pageTitle": "Admin – Merlin",

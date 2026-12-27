@@ -1494,6 +1494,33 @@
       "pause": "Pause",
       "resume": "Resume",
       "unavailable": "Reading aloud is not available right now"
+    },
+    "account": {
+      "subtitle": "Your profile and the apps that access your reading list.",
+      "administrator": "Administrator",
+      "manageUsers": "Manage users",
+      "appsDevices": "Apps & devices",
+      "appsDevicesHint": "Every app gets its own token that you can revoke separately.",
+      "createdOn": "Created on {date}",
+      "neverUsed": "never used",
+      "lastUsed": "last used {date}",
+      "revoke": "Revoke",
+      "connectDevice": "Connect a new device",
+      "deviceNamePlaceholder": "Device name, e.g. Pixel 9",
+      "createToken": "Create token",
+      "tokenCreated": "Token for “{name}” created",
+      "copyNow": "Copy it now. It is shown only this once.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyFailed": "Could not copy. Select the text and copy it yourself.",
+      "signInDetails": "Sign-in details for the apps",
+      "signInDetailsHint": "Enter these in the app or extension: server address, username and a token instead of your password.",
+      "serverAddress": "Server address",
+      "username": "Username",
+      "sourceCode": "Source code on GitHub",
+      "loadFailed": "Could not load your devices",
+      "createFailed": "Could not create the token",
+      "revokeFailed": "Could not revoke the token"
     }
   },
   "merlinServer": {
@@ -1563,20 +1590,8 @@
       "warning": "Only log in if you just started this connection yourself in an app or extension. Otherwise someone else gets access to your account."
     },
     "account": {
-      "pageTitle": "Account – Merlin",
-      "heading": "Account: {username}",
       "navLibrary": "My reading list",
       "navContentFilters": "Content filters",
-      "navLogout": "Log out",
-      "navAdmin": "Admin area",
-      "apiTokensHeading": "API tokens",
-      "apiTokensHint": "For iOS/Android/browser extensions: use username + token instead of a password.",
-      "deviceNameLabel": "Device name",
-      "deviceNamePlaceholder": "e.g. Julian's iPhone",
-      "createTokenSubmit": "Generate token",
-      "newTokenPrefix": "New token (visible only now): {token}",
-      "neverUsed": "never used",
-      "revoke": "Revoke",
       "paywallHeading": "Subscriptions",
       "paywallHint": "For websites with a paywall (e.g. Tagesspiegel Plus): store your own credentials so Merlin can save the full paywalled article too. The password is stored encrypted and only used to log in.",
       "cipherNotConfigured": "The server is not yet set up for subscription logins (<code>credential_cipher_key</code> is missing in <code>config.php</code>). Please contact the administrator.",
@@ -1594,8 +1609,7 @@
       "connect": "Connect",
       "remove": "Remove",
       "connectedNotice": "Connected. Merlin will use this login for {domain} from now on.",
-      "loginFailedGeneric": "Login failed.",
-      "sourceCodeLink": "Source code on GitHub"
+      "loginFailedGeneric": "Login failed."
     },
     "adminUsers": {
       "pageTitle": "Admin – Merlin",
