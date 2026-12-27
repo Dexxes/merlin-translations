@@ -1588,6 +1588,20 @@
     }
   },
   "merlinServer": {
+    "mail": {
+      "alreadyRegistered": {
+        "subject": "Merlin – Registrierung mit deiner E-Mail-Adresse",
+        "body": "Hallo {name},\n\njemand wollte mit deiner E-Mail-Adresse ein neues Merlin-Konto anlegen. Du hast schon ein Konto. Falls du dein Passwort vergessen hast:\n{link}\n\nFalls du das nicht warst, ignoriere diese E-Mail.\n"
+      },
+      "confirm": {
+        "subject": "Merlin – E-Mail-Adresse bestätigen",
+        "body": "Hallo {name},\n\nbitte bestätige dein neues Merlin-Konto über diesen Link:\n{link}\n\nDer Link ist 24 Stunden gültig. Falls du dich nicht registriert hast, ignoriere diese E-Mail.\n"
+      },
+      "passwordReset": {
+        "subject": "Merlin – Passwort zurücksetzen",
+        "body": "Hallo {name},\n\nüber folgenden Link kannst du dein Passwort zurücksetzen:\n{link}\n\nDer Link ist {minutes} Minuten gültig. Falls du das nicht angefordert hast, ignoriere diese E-Mail.\n"
+      }
+    },
     "common": {
       "username": "Benutzername",
       "password": "Passwort",
