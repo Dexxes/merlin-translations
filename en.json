@@ -1521,6 +1521,41 @@
       "loadFailed": "Could not load your devices",
       "createFailed": "Could not create the token",
       "revokeFailed": "Could not revoke the token"
+    },
+    "adminUsers": {
+      "subtitle": "Users and rules for this server.",
+      "users": "Users",
+      "openRegistration": "Open registration",
+      "registrationHint": "New accounts only become active after the confirmation link sent by email.",
+      "inviteOnly": "Invitation passwords are set: only people who know one of them can register. This switch has no effect then.",
+      "needsMail": "Open registration needs outgoing email for the confirmation link. Set up SMTP (mail.smtp in config.php, MERLIN_SMTP_HOST in the Docker image).",
+      "addUser": "Add user",
+      "email": "Email",
+      "initialPassword": "Initial password (at least 8 characters)",
+      "role": "Role",
+      "user": "User",
+      "create": "Create",
+      "cancel": "Cancel",
+      "active": "active",
+      "deactivated": "deactivated",
+      "thisIsYou": "This is you",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "delete": "Delete",
+      "loadFailed": "Could not load the users",
+      "saveFailed": "Could not save the change",
+      "usernameTaken": "This username is already taken",
+      "emailTaken": "This email address is already in use",
+      "lastAdmin": "The last administrator cannot be deactivated or deleted",
+      "confirmDelete": "Really delete “{name}”? All their articles will be lost.",
+      "accounts": {
+        "one": "%n account",
+        "other": "%n accounts"
+      },
+      "deactivatedCount": {
+        "one": "%n deactivated",
+        "other": "%n deactivated"
+      }
     }
   },
   "merlinServer": {
@@ -1528,7 +1563,9 @@
       "username": "Username",
       "password": "Password",
       "email": "Email",
-      "backToLogin": "Back to login"
+      "backToLogin": "Back to login",
+      "showPassword": "Show password",
+      "sourceCode": "Source code on GitHub"
     },
     "supportBox": {
       "title": "Enjoying this article from {site}?",
@@ -1546,7 +1583,9 @@
       "createAccount": "Create account",
       "invalidCredentials": "Username or password is incorrect.",
       "accountDisabled": "This account is disabled.",
-      "throttled": "Too many failed attempts. Please try again in {seconds} seconds."
+      "throttled": "Too many failed attempts. Please try again in {seconds} seconds.",
+      "tagline": "Your reading list, on your server.",
+      "noAccount": "No account yet?"
     },
     "register": {
       "pageTitle": "Register – Merlin",
@@ -1610,28 +1649,6 @@
       "remove": "Remove",
       "connectedNotice": "Connected. Merlin will use this login for {domain} from now on.",
       "loginFailedGeneric": "Login failed."
-    },
-    "adminUsers": {
-      "pageTitle": "Admin – Merlin",
-      "heading": "User management",
-      "navLibrary": "Reading list",
-      "navMyAccount": "My account",
-      "navContentFilters": "Content filters",
-      "allowSelfRegistration": "Allow open self-registration",
-      "createUserHeading": "Create new user",
-      "initialPassword": "Initial password",
-      "role": "Role",
-      "roleUser": "Regular user",
-      "roleAdmin": "Admin",
-      "createSubmit": "Create",
-      "statusActive": "active",
-      "statusDisabled": "disabled",
-      "disable": "Disable",
-      "enable": "Enable",
-      "delete": "Delete",
-      "confirmDeleteUser": "Really delete this user? All their articles will be lost.",
-      "registrationNeedsMail": "Open registration needs outgoing mail for the confirmation link. Please set up SMTP (mail.smtp in config.php, MERLIN_SMTP_HOST in the Docker image).",
-      "registrationInviteOnly": "Invitation passwords are set: only people who know one of them can register. This checkbox then has no effect."
     },
     "contentFilters": {
       "pageTitle": "Content filters – Merlin",
