@@ -1548,7 +1548,7 @@
       }
     },
     "reports": {
-      "anonymousIntro": "Reports are anonymous: only the address and the comment are kept. Applies to all users.",
+      "anonymousIntro": "Reports are anonymous: besides the address and the comment, only a random ID of the sending instance is kept. Applies to all users.",
       "targetDevelopers": "Send reports to the Merlin developers",
       "targetSelf": "Handle reports myself",
       "inbox": "Accept reports from other Merlin instances",
@@ -1567,7 +1567,14 @@
       "errorUrl": "The address must start with http:// or https://.",
       "errorGeneric": "That did not work. Please try again.",
       "deleteConfirm": "Delete report #{id}?",
-      "forwardNotice": "Your report is anonymous. The address and your comment are sent to the Merlin developers."
+      "forwardNotice": "Your report is anonymous. The address and your comment are sent to the Merlin developers.",
+      "instance": "Instance {id}",
+      "deleteInstance": "Delete all from this instance",
+      "blockInstance": "Block instance",
+      "blockedInstances": "Blocked instances",
+      "unblock": "Unblock",
+      "deleteInstanceConfirm": "Delete all reports from instance {id}?",
+      "errorLimit": "The limit of 10 reports per hour is reached. The report waits and is sent later."
     }
   },
   "merlinServer": {
