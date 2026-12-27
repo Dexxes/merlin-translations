@@ -1521,6 +1521,41 @@
       "loadFailed": "Deine Geräte konnten nicht geladen werden",
       "createFailed": "Das Token konnte nicht erzeugt werden",
       "revokeFailed": "Das Token konnte nicht widerrufen werden"
+    },
+    "adminUsers": {
+      "subtitle": "Benutzer und Regeln für diesen Server.",
+      "users": "Benutzer",
+      "openRegistration": "Offene Registrierung",
+      "registrationHint": "Neue Konten werden erst nach dem Bestätigungslink per E-Mail aktiv.",
+      "inviteOnly": "Einladungspasswörter sind gesetzt: Registrieren kann sich nur, wer eines davon kennt. Dieser Schalter wirkt dann nicht.",
+      "needsMail": "Offene Registrierung braucht einen Mailversand für den Bestätigungslink. Bitte SMTP einrichten (mail.smtp in config.php, im Docker-Image MERLIN_SMTP_HOST).",
+      "addUser": "Benutzer anlegen",
+      "email": "E-Mail",
+      "initialPassword": "Initialpasswort (mindestens 8 Zeichen)",
+      "role": "Rolle",
+      "user": "Benutzer",
+      "create": "Anlegen",
+      "cancel": "Abbrechen",
+      "active": "aktiv",
+      "deactivated": "deaktiviert",
+      "thisIsYou": "Das bist du",
+      "activate": "Aktivieren",
+      "deactivate": "Deaktivieren",
+      "delete": "Löschen",
+      "loadFailed": "Die Benutzer konnten nicht geladen werden",
+      "saveFailed": "Die Änderung konnte nicht gespeichert werden",
+      "usernameTaken": "Dieser Benutzername ist bereits vergeben",
+      "emailTaken": "Diese E-Mail-Adresse wird bereits verwendet",
+      "lastAdmin": "Der letzte Administrator kann nicht deaktiviert oder gelöscht werden",
+      "confirmDelete": "„{name}“ wirklich löschen? Alle Artikel dieses Kontos gehen verloren.",
+      "accounts": {
+        "one": "%n Konto",
+        "other": "%n Konten"
+      },
+      "deactivatedCount": {
+        "one": "%n deaktiviert",
+        "other": "%n deaktiviert"
+      }
     }
   },
   "merlinServer": {
@@ -1528,7 +1563,9 @@
       "username": "Benutzername",
       "password": "Passwort",
       "email": "E-Mail",
-      "backToLogin": "Zurück zur Anmeldung"
+      "backToLogin": "Zurück zur Anmeldung",
+      "showPassword": "Passwort anzeigen",
+      "sourceCode": "Quellcode auf GitHub"
     },
     "supportBox": {
       "title": "Dir gefällt der Artikel von {site}?",
@@ -1546,7 +1583,9 @@
       "createAccount": "Konto erstellen",
       "invalidCredentials": "Benutzername oder Passwort ist falsch.",
       "accountDisabled": "Dieses Konto ist deaktiviert.",
-      "throttled": "Zu viele Fehlversuche. Bitte in {seconds} Sekunden erneut versuchen."
+      "throttled": "Zu viele Fehlversuche. Bitte in {seconds} Sekunden erneut versuchen.",
+      "tagline": "Deine Leseliste, auf deinem Server.",
+      "noAccount": "Noch kein Konto?"
     },
     "register": {
       "pageTitle": "Registrieren – Merlin",
@@ -1610,28 +1649,6 @@
       "remove": "Entfernen",
       "connectedNotice": "Verbunden. Merlin verwendet diesen Login ab jetzt für {domain}.",
       "loginFailedGeneric": "Login fehlgeschlagen."
-    },
-    "adminUsers": {
-      "pageTitle": "Admin – Merlin",
-      "heading": "Benutzerverwaltung",
-      "navLibrary": "Leseliste",
-      "navMyAccount": "Mein Konto",
-      "navContentFilters": "Content-Filter",
-      "allowSelfRegistration": "Offene Self-Registrierung erlauben",
-      "createUserHeading": "Neuen Benutzer anlegen",
-      "initialPassword": "Initialpasswort",
-      "role": "Rolle",
-      "roleUser": "Normaler Benutzer",
-      "roleAdmin": "Admin",
-      "createSubmit": "Anlegen",
-      "statusActive": "aktiv",
-      "statusDisabled": "deaktiviert",
-      "disable": "Deaktivieren",
-      "enable": "Aktivieren",
-      "delete": "Löschen",
-      "confirmDeleteUser": "Benutzer wirklich löschen? Alle Artikel gehen verloren.",
-      "registrationNeedsMail": "Offene Registrierung braucht einen Mailversand für den Bestätigungslink. Bitte SMTP einrichten (mail.smtp in config.php, im Docker-Image MERLIN_SMTP_HOST).",
-      "registrationInviteOnly": "Einladungspasswörter sind gesetzt: Registrieren kann sich nur, wer eines davon kennt. Dieses Häkchen wirkt dann nicht."
     },
     "contentFilters": {
       "pageTitle": "Content-Filter – Merlin",
