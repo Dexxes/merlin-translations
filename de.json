@@ -1567,14 +1567,18 @@
       "errorUrl": "Die Adresse muss mit http:// oder https:// beginnen.",
       "errorGeneric": "Das hat nicht geklappt. Bitte versuche es noch einmal.",
       "deleteConfirm": "Meldung #{id} löschen?",
-      "forwardNotice": "Deine Meldung ist anonym. Adresse und Kommentar gehen an die Merlin-Entwickler.",
       "instance": "Instanz {id}",
       "deleteInstance": "Alle dieser Instanz löschen",
       "blockInstance": "Instanz sperren",
       "blockedInstances": "Gesperrte Instanzen",
       "unblock": "Entsperren",
       "deleteInstanceConfirm": "Alle Meldungen der Instanz {id} löschen?",
-      "errorLimit": "Die Grenze von 10 Meldungen je Stunde ist erreicht. Die Meldung wartet und geht später raus."
+      "errorLimit": "Die Grenze von 10 Meldungen je Stunde ist erreicht. Die Meldung wartet und geht später raus.",
+      "recipientDevelopers": "Geht an: die Merlin-Entwickler (merlin.dexxes.de)",
+      "dataDevelopers": "Übertragen werden: die Adresse des Artikels, dein Kommentar und eine zufällige Kennung dieses Servers. Dein Name und dein Konto werden nicht übertragen.",
+      "recipientAdmin": "Geht an: den Administrator dieses Servers",
+      "dataAdmin": "Gespeichert werden: die Adresse des Artikels und dein Kommentar. Dein Name und dein Konto werden nicht mitgespeichert.",
+      "developersHint": "An merlin.dexxes.de gehen: die Adresse des Artikels, der Kommentar und eine zufällige Kennung dieses Servers. Nutzer sehen das vor dem Melden."
     }
   },
   "merlinServer": {
