@@ -1686,7 +1686,9 @@
       "submit": "Connect",
       "client": "Requesting access:",
       "unknownClient": "unknown app",
-      "warning": "Only log in if you just started this connection yourself in an app or extension. Otherwise someone else gets access to your account."
+      "warning": "Only log in if you just started this connection yourself in an app or extension. Otherwise someone else gets access to your account.",
+      "started": "Started from address {address}, {minutes} min ago.",
+      "yourAddress": "Your address: {address}"
     },
     "account": {
       "navLibrary": "My reading list",
