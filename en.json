@@ -982,7 +982,8 @@
       "default": "Default",
       "addToFavorites": "Add to favorites",
       "removeFromFavorites": "Remove from favorites",
-      "articleDeleted": "Article deleted"
+      "articleDeleted": "Article deleted",
+      "searchResultsTitle": "Merlin articles"
     },
     "addArticle": {
       "enterUrl": "Enter the URL of the article you want to save:",
@@ -1053,7 +1054,9 @@
       "paywallNotice": "This article is behind a paywall and could not be fetched in full.",
       "subscribe": "Subscribe",
       "storeSubscriptionLogin": "Store subscription login",
-      "searchOnGenios": "Search on Genios"
+      "searchOnGenios": "Search on Genios",
+      "publicLinkEllipsis": "Public link…",
+      "adjustFontSize": "Adjust font size"
     },
     "settingsPreview": {
       "livePreview": "Live preview",
@@ -1286,7 +1289,12 @@
       "ruleFaulty": {
         "one": "%n faulty",
         "other": "%n faulty"
-      }
+      },
+      "paywallDetected": "Paywall detected",
+      "yes": "Yes",
+      "no": "No",
+      "subscribeUrl": "Subscribe URL",
+      "sitePlaceholder": "example.com or *.example.com"
     },
     "mediaPlayer": {
       "play": "Play",
@@ -1601,6 +1609,45 @@
       "handleSelf": "Handle them myself",
       "handleSelfHint": "Reports stay on this server",
       "readTokenScripts": "Read token for scripts"
+    },
+    "shareLink": {
+      "title": "Public link",
+      "protectWithPassword": "Protect with a password",
+      "expiresOnDate": "Link expires on a specific date",
+      "create": "Create public link",
+      "newPassword": "New password",
+      "expiresOn": "Expires on {date}",
+      "regenerate": "Regenerate link",
+      "revoke": "Revoke link",
+      "loadFailed": "Failed to load share status",
+      "created": "Public link created",
+      "createFailed": "Failed to create public link",
+      "passwordRemoved": "Password protection removed",
+      "passwordUpdated": "Password updated",
+      "expiryRemoved": "Expiry date removed",
+      "expiryUpdated": "Expiry date updated",
+      "updateFailed": "Failed to update public link",
+      "confirmRegenerate": "The old link will stop working immediately. Continue?",
+      "regenerated": "Link regenerated",
+      "regenerateFailed": "Failed to regenerate link",
+      "confirmRevoke": "Anyone with the old link will lose access. Continue?",
+      "revoked": "Public link revoked",
+      "revokeFailed": "Failed to revoke public link",
+      "copyFailed": "Could not copy link"
+    },
+    "publicView": {
+      "passwordRequired": "Password required",
+      "passwordProtected": "This article is protected with a password.",
+      "unlock": "Unlock",
+      "notFound": "Link not found",
+      "notFoundHint": "This share link does not exist or has been revoked.",
+      "expired": "Link expired",
+      "expiredHint": "This share link is no longer valid.",
+      "error": "Something went wrong",
+      "tryLater": "Please try again later.",
+      "hidePlayer": "Hide audio player",
+      "listen": "Listen",
+      "wrongPassword": "Incorrect password"
     }
   },
   "merlinServer": {
