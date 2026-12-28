@@ -1016,7 +1016,7 @@
       "reported": "Article reported",
       "couldNotSendReport": "Could not send report — please try again.",
       "minutesShort": "{minutes} min",
-      "paywallBadge": "Paywall"
+      "paywallBadge": "Subscription"
     },
     "articleReader": {
       "pdf": {
@@ -1108,6 +1108,7 @@
       "excludedTagsHint": "Articles with an excluded tag are hidden everywhere except when filtering by that tag directly.",
       "reportingSectionTitle": "Reporting",
       "checking": "Checking…",
+      "paywallTab": "Paywall",
       "paywallSubscriptions": "Subscriptions",
       "resetAllToDefaults": "Reset all to defaults",
       "syncFooter": "Settings sync automatically across your devices.",

@@ -1016,7 +1016,7 @@
       "reported": "Artikel gemeldet",
       "couldNotSendReport": "Meldung konnte nicht gesendet werden – bitte versuche es erneut.",
       "minutesShort": "{minutes} Min.",
-      "paywallBadge": "Paywall"
+      "paywallBadge": "Abo"
     },
     "articleReader": {
       "pdf": {
@@ -1108,6 +1108,7 @@
       "excludedTagsHint": "Artikel mit einem ausgeschlossenen Tag werden überall ausgeblendet, außer wenn direkt nach diesem Tag gefiltert wird.",
       "reportingSectionTitle": "Meldungen",
       "checking": "Wird geprüft…",
+      "paywallTab": "Paywall",
       "paywallSubscriptions": "Abonnements",
       "resetAllToDefaults": "Alles auf Standard zurücksetzen",
       "syncFooter": "Einstellungen werden automatisch zwischen deinen Geräten synchronisiert.",
