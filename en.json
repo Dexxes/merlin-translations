@@ -15,7 +15,7 @@
     "liveTextDone": "Done"
   },
   "fileShare": {
-    "loading": "Loading file …",
+    "loading": "Loading file…",
     "failed": "The file could not be loaded."
   },
   "fileText": {
@@ -38,8 +38,8 @@
     "add": "Add",
     "share": "Share",
     "refresh": "Refresh",
-    "login": "Login",
-    "logout": "Logout",
+    "login": "Log in",
+    "logout": "Log out",
     "settings": "Settings"
   },
   "navigationMenu": {
@@ -85,7 +85,7 @@
       "continueWatching": "Continue watching",
       "audio": "Audio",
       "continueListening": "Continue listening",
-      "unheard": "Not listened"
+      "unheard": "Unheard"
     },
     "emptyState": {
       "filesMessage": "No files yet. Share images, PDFs or other files from your phone to Merlin to find them here.",
@@ -96,7 +96,7 @@
       "videosMessage": "No videos saved yet. Add a YouTube or video link to see it here.",
       "unseenMessage": "No unwatched videos yet. Add a YouTube or video link to see it here.",
       "refreshButton": "Refresh",
-      "taggedMessage": "No articles tagged \"{tag}\".",
+      "taggedMessage": "No articles tagged “{tag}”.",
       "continueReadingMessage": "Nothing to continue reading. Articles you've started appear here.",
       "continueWatchingMessage": "Nothing to continue watching. Videos you've started appear here.",
       "continueListeningMessage": "Nothing to continue listening. Audio you've started appears here.",
@@ -104,17 +104,17 @@
     },
     "unconfigured": {
       "title": "Not connected",
-      "message": "Open Settings and enter your Nextcloud URL, username, and app password.",
+      "message": "Open Settings, enter your server URL, and log in.",
       "openSettingsButton": "Open Settings"
     },
     "miniPlayer": {
       "fallbackTitle": "Reading aloud"
     },
     "undo": {
-      "unfavorite": "Undo remove from favorites",
-      "favorite": "Undo add to favorites",
-      "unarchive": "Undo remove from archive",
-      "archive": "Undo archive"
+      "unfavorite": "Added back to favorites",
+      "favorite": "Removed from favorites",
+      "unarchive": "Archived again",
+      "archive": "Restored from archive"
     },
     "archiveToast": {
       "archived": "Archived",
@@ -146,10 +146,10 @@
   },
   "articleReader": {
     "labels": {
-      "author": "BY",
-      "readingTime": "READING TIME",
-      "published": "PUBLISHED",
-      "saved": "SAVED"
+      "author": "By",
+      "readingTime": "Reading time",
+      "published": "Published",
+      "saved": "Saved"
     },
     "supportBox": {
       "title": "Enjoying this article from {site}?",
@@ -195,7 +195,7 @@
       "accentColor": "Accent color",
       "progressAndHighlights": "Progress bar & highlights",
       "quoteMode": "Quote card",
-      "quoteModeFooter": "Selecting text shows a \"Quote card\" button: it puts the text on its own on glass, ready to save or share as an image.",
+      "quoteModeFooter": "Selecting text shows a “Quote card” button: it puts the text on its own on glass, ready to save or share as an image.",
       "installedFont": "Installed font",
       "installedFontNone": "None – use preset",
       "paperTexture": "Paper texture",
@@ -285,9 +285,9 @@
       "badge": "PDF",
       "loading": "Loading PDF…",
       "failed": "The PDF could not be loaded.",
-      "retry": "Try again",
+      "retry": "Try Again",
       "encrypted": "This PDF is password-protected and can’t be displayed here.",
-      "openBrowser": "Open in browser",
+      "openBrowser": "Open in Browser",
       "highlight": {
         "menu": "Highlight",
         "yellow": "Yellow",
@@ -394,7 +394,7 @@
     "list": {
       "title": "Reminders",
       "emptyTitle": "No Reminders",
-      "emptyMessage": "Tap \"Set Reminder\" in the article menu to create one."
+      "emptyMessage": "Tap “Set Reminder” in the article menu to create one."
     },
     "sheet": {
       "dateTimeLabel": "Date & Time",
@@ -404,9 +404,9 @@
     },
     "error": {
       "permissionDenied": "Please allow notifications in Settings to set reminders.",
-      "notSynced": "Saved on this device only, the server did not get it:",
+      "notSynced": "Saved on this device only; the server did not get it:",
       "syncFailed": "Sync with the server failed:",
-      "unsupported": "The server does not know reminders (404)."
+      "unsupported": "The server does not support reminders (404)."
     },
     "notification": {
       "body": "You asked me to remind you of this:"
@@ -423,7 +423,7 @@
     "syncHint": "That is less than 30 minutes from now. Your other devices may not sync in time and then will not remind you.",
     "settings": {
       "title": "Reminders",
-      "footer": "Times of the quick choices. They apply on all your devices."
+      "footer": "Times for the quick choices. They apply on all your devices."
     },
     "share": {
       "failed": "The article is saved, but the reminder could not be set."
@@ -457,15 +457,15 @@
   },
   "settings": {
     "account": {
-      "sectionHeader": "Nextcloud Account",
-      "footer": "Tap \"Login with Nextcloud\" to authenticate via your browser.",
+      "sectionHeader": "Account",
+      "footer": "You log in through your browser.",
       "urlLabel": "URL",
       "urlPlaceholder": "https://cloud.example.com",
-      "loginButton": "Login with Nextcloud",
+      "loginButton": "Log in with Nextcloud",
       "loginButtonStandalone": "Log in",
       "waitingForBrowser": "Waiting for browser login…",
       "loggedInSuccess": "Logged in successfully!",
-      "logoutDialogTitle": "Logout?",
+      "logoutDialogTitle": "Log out?",
       "logoutDialogMessage": "Your login credentials will be removed from this device, together with cached articles, images, highlights, reading positions, reminders and changes not yet synced.",
       "backendStandalone": "Standalone server"
     },
@@ -474,7 +474,7 @@
     },
     "preferences": {
       "sectionHeader": "Preferences",
-      "footer": "Settings sync automatically with your Nextcloud account.",
+      "footer": "Settings sync automatically with your account.",
       "defaultViewLabel": "Default view",
       "progressBarLabel": "Reading progress bar",
       "saveProgressLabel": "Save reading position",
@@ -482,16 +482,16 @@
     },
     "cache": {
       "sectionHeader": "Cache",
-      "footer": "Removes all cached articles, cached images, saved reading positions, the reader's web cache, your Nextcloud login credentials, and all MerlinShare data.",
+      "footer": "Removes all cached articles and images, reading positions, reminders, changes not yet synced, the reader’s web cache and your login credentials. You will be logged out.",
       "wifiOnlyToggle": "Prefetch images on Wi-Fi only",
       "clearButton": "Clear Cache",
       "clearDialogTitle": "Clear Cache?",
-      "clearDialogMessage": "All cached articles, cached images, reading positions, the reader's web cache, and your Nextcloud credentials will be deleted. MerlinShare data will also be cleared. You will be logged out.",
+      "clearDialogMessage": "All cached articles and images, reading positions, reminders, changes not yet synced, the reader’s web cache and your login credentials will be deleted. You will be logged out.",
       "clearDialogConfirm": "Clear",
       "clearedSuccess": "Cache cleared successfully.",
       "retentionLabel": "Cache Retention",
       "retentionOff": "Keep forever",
-      "retentionDaysFormat": "Keep for {count} days"
+      "retentionDaysFormat": "Days to keep: {count}"
     },
     "storage": {
       "sectionHeader": "Storage",
@@ -591,11 +591,11 @@
       "errorServerCode": "Server error (HTTP {code}).",
       "errorNetwork": "Network error: {error}",
       "errorEncode": "Could not create the request.",
-      "errorInvalidUrl": "Invalid Nextcloud URL.",
+      "errorInvalidUrl": "Invalid server URL.",
       "tapToClose": "Tap to close"
     },
     "rateLimited": {
-      "subtitle": "Rate limited"
+      "subtitle": "Too many requests"
     }
   },
   "readInMerlin": {
@@ -603,7 +603,7 @@
     "errorNoUrl": "No link was found in this content.",
     "errorOpenApp": "Merlin could not be opened. Open Merlin and add the link there.",
     "tapToClose": "Tap to close.",
-    "errorNotLoggedIn": "Please sign in to Merlin first, then try the link again.",
+    "errorNotLoggedIn": "Please log in to Merlin first, then try the link again.",
     "errorSave": "The article could not be saved: {error}"
   },
   "onboarding": {
@@ -669,11 +669,11 @@
       },
       "articlesKept": "Archived articles are not deleted automatically.",
       "favorites": {
-        "one": "Archived favorites after {count} day.",
-        "other": "Archived favorites after {count} days."
+        "one": "Archived favorites are deleted after {count} day.",
+        "other": "Archived favorites are deleted after {count} days."
       },
       "favoritesKept": "Archived favorites are kept.",
-      "settingsHint": "You can choose a shorter period in Settings.",
+      "settingsHint": "You can adjust these periods in Settings.",
       "openSettings": "Open Settings",
       "gotIt": "Got it"
     },
@@ -740,7 +740,7 @@
     "actionTitle": "Merlin Settings",
     "contextMenu": {
       "save": "Save",
-      "saveWithOptions": "+ Save with tags/reminder",
+      "saveWithOptions": "Save with tags/reminder…",
       "saveLink": "Save link",
       "saveLinkWithTags": "Save link with tags/reminder…",
       "sendLink": "Send link to Merlin",
@@ -761,14 +761,14 @@
       "authFailedTitle": "Merlin: Login failed",
       "authFailedMessage": "Merlin: Login failed – please log in again",
       "configureCredentials": "Please configure your credentials first.",
-      "needsPermission": "Merlin needs permission for this server — please log in again in the settings.",
+      "needsPermission": "Merlin needs permission for this server – please log in again in the settings.",
       "unsupportedSiteMessage": "Merlin: This site isn't supported ({domain})"
     },
     "flyout": {
-      "savedWithoutContent": "The server rejected the page content (HTTP 413), only the URL was saved.",
+      "savedWithoutContent": "The server rejected the page content (HTTP 413); only the URL was saved.",
       "articleAdded": "Article added",
       "articleAddedWithTags": "Article added [{tags}]",
-      "authFailed": "Authentication failed — check your app password.",
+      "authFailed": "Login failed – you have been logged out. Please log in again in the settings.",
       "connectionFailed": "Connection failed: {error}",
       "serverError": "Server error: HTTP {code}",
       "saving": "Saving to Merlin…",
@@ -793,10 +793,10 @@
       "httpWarning": "Warning: this URL uses http:// — your app password will be sent unencrypted. Use https:// if possible.",
       "pageTitle": "Merlin",
       "headerSubtitle": "Extension Settings",
-      "urlLabel": "URL to your Merlin instance",
+      "urlLabel": "URL of your Merlin instance",
       "urlPlaceholder": "cloud.example.com",
-      "urlHint": "The base URL of your Merlin instance - either a Nextcloud or a standalone server",
-      "loginButton": "Login with Nextcloud",
+      "urlHint": "The base URL of your Merlin instance – either a Nextcloud or a standalone server",
+      "loginButton": "Log in with Nextcloud",
       "loginButtonStandalone": "Log in",
       "cancelLogin": "Cancel login…",
       "testButton": "Test connection",
@@ -813,13 +813,13 @@
       "loginTimeout": "Login timed out after 5 minutes. Please try again.",
       "loggedInAs": "Logged in as {name}. Settings saved.",
       "disconnected": "Disconnected. Please log in again.",
-      "welcome": "Welcome! Enter your URL and click \"Login with Nextcloud\" to get started.",
+      "welcome": "Welcome! Enter your URL and click “Log in with Nextcloud” to get started.",
       "loginFirst": "Please log in first.",
       "testing": "Testing…",
       "connectingShort": "Connecting…",
       "testSuccess": "Connection successful! Merlin app is reachable.",
-      "testAuthFailed": "Authentication failed. Please log in again via \"Login with Nextcloud\".",
-      "testAuthFailedStandalone": "Authentication failed. Please log in again via \"Log in\".",
+      "testAuthFailed": "Authentication failed. Please log in again via “Log in with Nextcloud”.",
+      "testAuthFailedStandalone": "Authentication failed. Please log in again via “Log in”.",
       "testNotFound": "Merlin app not found. Is it installed and the URL correct?",
       "testServerError": "Server returned HTTP {code}.",
       "testTimeout": "Connection timed out. Check the URL and your network.",
@@ -828,13 +828,13 @@
       "headerSubtitleExtension": "Merlin Extension Settings",
       "logoutButtonShort": "Log out",
       "loggedOut": "Logged out. Credentials removed from this device.",
-      "loggedOutWelcome": "Logged out. Enter your URL and click \"Login with Nextcloud\" to get started.",
-      "securityHint": "Manage app passwords in Nextcloud →",
-      "securityLink": "Settings → Security → App passwords",
+      "loggedOutWelcome": "Logged out. Enter your URL and click “Log in with Nextcloud” to get started.",
+      "securityHint": "Manage app access →",
+      "securityLink": "Open security settings",
       "securityEnterUrl": "Enter your URL first.",
       "saveSettingsButton": "Save settings",
       "enterUrlPlain": "Please enter your URL.",
-      "urlSaved": "URL saved. Use \"Login with Nextcloud\" to authenticate.",
+      "urlSaved": "URL saved. Use “Log in with Nextcloud” to authenticate.",
       "couldNotSave": "Could not save: {error}",
       "urlPlaceholderFull": "https://cloud.example.com",
       "urlHintShort": "The base URL of your Nextcloud instance (no trailing slash needed)",
@@ -843,9 +843,9 @@
       "loginInvalidResponse": "The server sent an invalid login response.",
       "backendNextcloud": "Nextcloud",
       "backendStandalone": "Standalone server",
-      "welcomeStandalone": "Welcome! Enter your server URL and click \"Log in\" to get started.",
-      "loggedOutWelcomeStandalone": "Logged out. Enter your server URL and click \"Log in\" to get started.",
-      "urlSavedStandalone": "URL saved. Use \"Log in\" to authenticate.",
+      "welcomeStandalone": "Welcome! Enter your server URL and click “Log in” to get started.",
+      "loggedOutWelcomeStandalone": "Logged out. Enter your server URL and click “Log in” to get started.",
+      "urlSavedStandalone": "URL saved. Use “Log in” to authenticate.",
       "urlChangedLoginAgain": "The URL was changed. Please log in with the new URL first.",
       "noMerlinServer": "No Merlin server answers at this URL. Please check the URL."
     },
@@ -969,7 +969,7 @@
       "shareToBluesky": "Share to Bluesky",
       "shareToMastodon": "Share to Mastodon",
       "report": "Report",
-      "reportFaultyRenderedArticle": "Report faulty rendered article",
+      "reportFaultyRenderedArticle": "Report incorrectly displayed article",
       "newTagPlaceholder": "New tag…",
       "noTagsDefinedYet": "No tags defined yet",
       "linkCopiedToClipboard": "Link copied to clipboard",
@@ -982,7 +982,8 @@
       "default": "Default",
       "addToFavorites": "Add to favorites",
       "removeFromFavorites": "Remove from favorites",
-      "articleDeleted": "Article deleted"
+      "articleDeleted": "Article deleted",
+      "searchResultsTitle": "Merlin articles"
     },
     "addArticle": {
       "enterUrl": "Enter the URL of the article you want to save:",
@@ -992,7 +993,7 @@
     },
     "articleList": {
       "searchPlaceholder": "Search articles…",
-      "noResults": "No results for \"{query}\"",
+      "noResults": "No results for “{query}”",
       "tryDifferentSearch": "Try a different search term",
       "noVideosYet": "No videos yet",
       "noArticlesYet": "No articles yet",
@@ -1003,7 +1004,7 @@
       "audio": "Audio",
       "sourceHint": "Audio or video source of the page (player in the reader); several sources act as a fallback chain",
       "noAudioYet": "No audio yet",
-      "notListened": "Not listened",
+      "notListened": "Unplayed",
       "openViaArchive": "Open via archive.ph",
       "saveAudioLinksHint": "Save podcast and radio links to listen to them here"
     },
@@ -1054,7 +1055,9 @@
       "paywallNotice": "This article is behind a paywall and could not be fetched in full.",
       "subscribe": "Subscribe",
       "storeSubscriptionLogin": "Store subscription login",
-      "searchOnGenios": "Search on Genios"
+      "searchOnGenios": "Search on Genios",
+      "publicLinkEllipsis": "Public link…",
+      "adjustFontSize": "Adjust font size"
     },
     "settingsPreview": {
       "livePreview": "Live preview",
@@ -1092,7 +1095,7 @@
       "resumeWhenOpening": "Resume when opening",
       "resumeWhenOpeningHint": "When you reopen an article, jump back to where you stopped.",
       "progressBarPosition": "Progress bar position",
-      "progressBarPositionHint": "Where the reading-progress bar appears. \"Off\" hides it entirely.",
+      "progressBarPositionHint": "Where the reading-progress bar appears. “Off” hides it entirely.",
       "accentColor": "Accent color",
       "accentColorHint": "Color of the reading-progress bar, shared with iOS and Android.",
       "custom": "Custom",
@@ -1128,7 +1131,7 @@
       "colorBlue": "Blue",
       "colorPurple": "Purple",
       "paywall": {
-        "sectionTitle": "Subscriptions",
+        "sectionTitle": "Paywall subscriptions",
         "sectionDesc": "Store your own subscription login for supported paywalled websites (like Tagesspiegel Plus) so Merlin can save the full article instead of the paywalled excerpt. Your password is stored encrypted and only used to log in on your behalf.",
         "updateLogin": "Update login",
         "connect": "Connect",
@@ -1167,7 +1170,7 @@
       "hideTag": "Hide tag",
       "showTag": "Show tag",
       "showLess": "Show less",
-      "noTagsMatching": "No tags matching \"{query}\"",
+      "noTagsMatching": "No tags matching “{query}”",
       "showAllTags": {
         "one": "Show all {count} tag",
         "other": "Show all {count} tags"
@@ -1192,7 +1195,7 @@
       "builtinAdminRulesPresent": "Built-in/admin rules present",
       "noBuiltinOrAdminRules": "No built-in or admin rules",
       "yourOwnRulesPresent": "your own rules present",
-      "noOwnRulesYet": "no own rules yet",
+      "noOwnRulesYet": "no custom rules yet",
       "save": "Save",
       "discard": "Discard",
       "deleteMyRules": "Delete my rules",
@@ -1287,7 +1290,12 @@
       "ruleFaulty": {
         "one": "%n faulty",
         "other": "%n faulty"
-      }
+      },
+      "paywallDetected": "Paywall detected",
+      "yes": "Yes",
+      "no": "No",
+      "subscribeUrl": "Subscribe URL",
+      "sitePlaceholder": "example.com or *.example.com"
     },
     "mediaPlayer": {
       "play": "Play",
@@ -1304,7 +1312,7 @@
       "resumeAt": "Resume at {time}"
     },
     "retention": {
-      "title": "Retention",
+      "title": "Retention period",
       "adminIntro": "Archived articles are deleted automatically once they have been in the archive longer than the period set here. Articles that are not archived are never deleted. Users can choose a shorter period for themselves. 0 means no limit.",
       "adminArticlesDays": "Delete archived articles after (days)",
       "adminFavoritesDays": "Delete archived favorites after (days)",
@@ -1314,7 +1322,7 @@
       },
       "saveAnyway": "Save anyway",
       "previewFailed": "Could not check how many articles are affected.",
-      "saved": "Retention saved",
+      "saved": "Retention period saved",
       "saveFailed": "Could not save the retention period.",
       "settingsIntro": "Archived articles can be deleted automatically. The period counts from the day you archive an article; articles that are not archived are kept.",
       "articlesAfter": "Delete archived articles after",
@@ -1429,19 +1437,19 @@
       "title": "Move tag",
       "move": "Move",
       "below": "Below",
-      "moveBelow": "Move \"{name}\" below:",
-      "moveWithSubTagsBelow": "Move \"{name}\" with its sub-tags below:",
+      "moveBelow": "Move “{name}” below:",
+      "moveWithSubTagsBelow": "Move “{name}” with its sub-tags below:",
       "newParent": "New parent tag",
       "topLevel": "Top level",
       "failed": "Could not move the tag"
     },
     "tagDelete": {
-      "question": "Delete the tag \"{name}\"?",
+      "question": "Delete the tag “{name}”?",
       "questionWithSubTags": {
-        "one": "Delete the tag \"{name}\" and its {count} sub-tag?",
-        "other": "Delete the tag \"{name}\" and its {count} sub-tags?"
+        "one": "Delete the tag “{name}” and its {count} sub-tag?",
+        "other": "Delete the tag “{name}” and its {count} sub-tags?"
       },
-      "keepArticles": "The articles are kept, only the tags are removed from them.",
+      "keepArticles": "The articles are kept; only the tags are removed from them.",
       "deleteAll": "Delete all"
     },
     "genios": {
@@ -1485,7 +1493,7 @@
     "readAloud": {
       "start": "Read aloud",
       "stop": "Stop reading aloud",
-      "preparing": "Preparing audio …",
+      "preparing": "Preparing audio…",
       "pause": "Pause",
       "resume": "Resume",
       "unavailable": "Reading aloud is not available right now"
@@ -1566,7 +1574,7 @@
         "one": "%n deactivated",
         "other": "%n deactivated"
       },
-      "invalidUsername": "Usernames can have up to 64 letters, digits, spaces and . _ - @"
+      "invalidUsername": "Usernames can have up to 64 characters: letters, digits, spaces and . _ - @"
     },
     "reports": {
       "inbox": "Accept reports from other Merlin instances",
@@ -1594,29 +1602,68 @@
       "dataDevelopers": "Sent: the URL of the article, your comment and a random ID of this server. Your name and account are not sent.",
       "recipientAdmin": "Goes to: the administrator of this server",
       "dataAdmin": "Stored: the URL of the article and your comment. Your name and account are not stored with it.",
-      "intro": "Faulty rendered articles. Reports are anonymous.",
+      "intro": "Incorrectly displayed articles. Reports are anonymous.",
       "inboxHint": "Only available on merlin.dexxes.de. Changes are saved immediately.",
       "reopen": "Reopen",
       "toDevelopers": "Send to the developers",
       "toDevelopersHint": "Goes to merlin.dexxes.de: URL, comment and a random ID of this server",
-      "handleSelf": "Handle myself",
+      "handleSelf": "Handle them myself",
       "handleSelfHint": "Reports stay on this server",
       "readTokenScripts": "Read token for scripts"
+    },
+    "shareLink": {
+      "title": "Public link",
+      "protectWithPassword": "Protect with a password",
+      "expiresOnDate": "Link expires on a specific date",
+      "create": "Create public link",
+      "newPassword": "New password",
+      "expiresOn": "Expires on {date}",
+      "regenerate": "Regenerate link",
+      "revoke": "Revoke link",
+      "loadFailed": "Failed to load share status",
+      "created": "Public link created",
+      "createFailed": "Failed to create public link",
+      "passwordRemoved": "Password protection removed",
+      "passwordUpdated": "Password updated",
+      "expiryRemoved": "Expiry date removed",
+      "expiryUpdated": "Expiry date updated",
+      "updateFailed": "Failed to update public link",
+      "confirmRegenerate": "The old link will stop working immediately. Continue?",
+      "regenerated": "Link regenerated",
+      "regenerateFailed": "Failed to regenerate link",
+      "confirmRevoke": "Anyone with the old link will lose access. Continue?",
+      "revoked": "Public link revoked",
+      "revokeFailed": "Failed to revoke public link",
+      "copyFailed": "Could not copy link"
+    },
+    "publicView": {
+      "passwordRequired": "Password required",
+      "passwordProtected": "This article is protected with a password.",
+      "unlock": "Unlock",
+      "notFound": "Link not found",
+      "notFoundHint": "This share link does not exist or has been revoked.",
+      "expired": "Link expired",
+      "expiredHint": "This share link is no longer valid.",
+      "error": "Something went wrong",
+      "tryLater": "Please try again later.",
+      "hidePlayer": "Hide audio player",
+      "listen": "Listen",
+      "wrongPassword": "Incorrect password"
     }
   },
   "merlinServer": {
     "mail": {
       "alreadyRegistered": {
         "subject": "Merlin – Sign-up with your email address",
-        "body": "Hello {name},\n\nsomeone tried to create a new Merlin account with your email address. You already have an account. If you forgot your password:\n{link}\n\nIf this was not you, ignore this email.\n"
+        "body": "Hello {name},\n\nSomeone tried to create a new Merlin account with your email address. You already have an account. If you forgot your password:\n{link}\n\nIf this was not you, ignore this email.\n"
       },
       "confirm": {
         "subject": "Merlin – Confirm your email address",
-        "body": "Hello {name},\n\nplease confirm your new Merlin account with this link:\n{link}\n\nThe link is valid for 24 hours. If you did not sign up, ignore this email.\n"
+        "body": "Hello {name},\n\nPlease confirm your new Merlin account with this link:\n{link}\n\nThe link is valid for 24 hours. If you did not sign up, ignore this email.\n"
       },
       "passwordReset": {
         "subject": "Merlin – Reset your password",
-        "body": "Hello {name},\n\nyou can reset your password with this link:\n{link}\n\nThe link is valid for {minutes} minutes. If you did not request this, ignore this email.\n"
+        "body": "Hello {name},\n\nYou can reset your password with this link:\n{link}\n\nThe link is valid for {minutes} minutes. If you did not request this, ignore this email.\n"
       }
     },
     "common": {
@@ -1667,7 +1714,7 @@
       "heading": "Forgot password",
       "submit": "Send link",
       "sentIfKnown": "If this email address is known to us, a reset link has been sent.",
-      "noMail": "This server cannot send e-mail. Please ask the admin to reset your password."
+      "noMail": "This server cannot send email. Please ask the admin to reset your password."
     },
     "passwordReset": {
       "pageTitle": "Reset password – Merlin",
@@ -1681,13 +1728,13 @@
       "invalidHeading": "Link invalid",
       "invalidBody": "This login link has expired or was already used. Please restart the login process in the app or extension.",
       "doneHeading": "Successfully connected",
-      "doneBody": "Merlin is now connected to your account. You can close this window now.",
+      "doneBody": "Merlin is now connected to your account. You can close this window.",
       "heading": "Log in to Merlin",
       "hint": "This login connects an app or extension to your Merlin account.",
       "submit": "Connect",
-      "client": "Requesting access:",
+      "client": "Access requested by:",
       "unknownClient": "unknown app",
-      "warning": "Only log in if you just started this connection yourself in an app or extension. Otherwise someone else gets access to your account.",
+      "warning": "Only log in if you just started this connection yourself in an app or extension. Otherwise someone else may get access to your account.",
       "started": "Started from address {address}, {minutes} min ago.",
       "yourAddress": "Your address: {address}"
     },
@@ -1738,25 +1785,25 @@
       "heading": "Content filters (personal)",
       "navMyAccount": "My account",
       "navLibrary": "Reading list",
-      "intro": "Your own private rules on top of the bundle and (if present) instance-wide admin rules, per domain. These overrides only apply to your own account.",
+      "intro": "Your own private rules per domain, in addition to the bundled rules and (if present) the instance-wide admin rules. They only apply to your account.",
       "badgeOwnOverride": "Own override",
       "referenceLabel": "Reference (bundle + instance-wide admin rules, read-only)",
       "noReference": "(no bundle/admin filter for this domain)",
       "ownRulesLabel": "Your own rules (only for you, overrides/extends the reference)",
-      "confirmDeleteOwn": "Really delete your own override for \"{domain}\"?"
+      "confirmDeleteOwn": "Really delete your own override for “{domain}”?"
     },
     "adminCf": {
       "heading": "Content filters (admin)",
       "navUserManagement": "User management",
       "navLibrary": "Reading list",
-      "intro": "Instance-wide custom rules on top of the bundled filter, per domain. Personal overrides per user are managed under “My account”.",
+      "intro": "Instance-wide custom rules per domain, in addition to the bundled filter. Users manage their personal rules under “My account”.",
       "bundleLabel": "Bundle (read-only, shipped with the app)",
       "noBundle": "(no bundle filter for this domain)",
       "customRulesLabel": "Your own rules (admin custom, overrides/extends the bundle)",
       "exportLink": "Export",
       "badgeCustom": "Custom",
       "userOverrideBadge": "{count} users",
-      "confirmDeleteCustom": "Really delete the admin custom filter for \"{domain}\"?"
+      "confirmDeleteCustom": "Really delete the admin custom filter for “{domain}”?"
     },
     "publicShare": {
       "pageTitle": "Shared article – Merlin",
@@ -1798,8 +1845,8 @@
       "sortStarted": "Started",
       "emptyState": "No articles in this view.",
       "loadMore": "Load more",
-      "removeFavorite": "Remove favorite",
-      "addFavorite": "Add favorite",
+      "removeFavorite": "Remove from favorites",
+      "addFavorite": "Add to favorites",
       "restore": "Restore",
       "archive": "Archive",
       "delete": "Delete",
@@ -1830,7 +1877,7 @@
       "copy": "Copy",
       "passwordNoProtectionPlaceholder": "Password (empty = no protection)",
       "set": "Set",
-      "regenerate": "Regenerate",
+      "regenerate": "Regenerate link",
       "revoke": "Revoke",
       "createLink": "Create link",
       "more": "More",
@@ -1860,7 +1907,7 @@
       "filterInvalid": "The filter is invalid.",
       "noTestUrl": "No test URL was provided.",
       "urlNoHostname": "The URL does not contain a hostname.",
-      "urlDomainMismatch": "The URL belongs to \"{urlDomain}\", but the filter being tested is for \"{domain}\".",
+      "urlDomainMismatch": "The URL belongs to “{urlDomain}”, but the filter being tested is for “{domain}”.",
       "testFilterInvalid": "The filter being tested is invalid."
     },
     "siteCredentialsApi": {
@@ -1888,16 +1935,16 @@
     "savedHint": "Saved successfully.",
     "status": {
       "ok": "Connected",
-      "pending": "Pending",
+      "pending": "Not checked yet",
       "invalidCredentials": "Invalid Credentials",
-      "loginFlowBroken": "Login Broken"
+      "loginFlowBroken": "Login unavailable"
     }
   },
   "api": {
     "error": {
       "decodingFailed": "Could not parse server response: {error}\nResponse: {body}",
       "decoding": {
-        "atPath": "{problem} at '{path}' – {detail}",
+        "atPath": "{problem} at “{path}” – {detail}",
         "dataCorrupted": "Data unreadable",
         "keyNotFound": "Key missing: {key}",
         "typeMismatch": "Type mismatch (expected {type})",
@@ -1907,7 +1954,7 @@
       "notConfigured": "No server connected. Please open Settings.",
       "notFound": "Resource not found.",
       "server": "Server error (HTTP {code}).",
-      "unauthorized": "Authentication failed. Check username and app password.",
+      "unauthorized": "Authentication failed. Please log in again in Settings.",
       "unknown": "An unknown error occurred."
     }
   },
@@ -1926,8 +1973,8 @@
     "variant": "Version"
   },
   "moveTagSheet": {
-    "intro": "Move “{name}” below:",
-    "introWithSubTags": "Move “{name}” with its sub-tags below:",
+    "intro": "Move “{name}” under:",
+    "introWithSubTags": "Move “{name}” with its sub-tags under:",
     "move": "Move",
     "title": "Move Tag",
     "topLevel": "Top level"
@@ -1939,7 +1986,7 @@
     }
   },
   "tagParentPicker": {
-    "label": "Below",
+    "label": "Under",
     "topLevel": "Top level"
   },
   "tts": {
@@ -1952,9 +1999,9 @@
       "tempFile": "Could not open the temporary file."
     },
     "step": {
-      "generatingAudio": "Generating audio …",
-      "preparingText": "Preparing text …",
-      "sendingText": "Sending text to the voice model …"
+      "generatingAudio": "Generating audio…",
+      "preparingText": "Preparing text…",
+      "sendingText": "Sending text to the voice model…"
     },
     "offline": {
       "download": "Download for offline listening",
@@ -2034,7 +2081,7 @@
     },
     "highlights": {
       "error": {
-        "deleteFailed": "The highlight could not be deleted",
+        "deleteFailed": "The highlight could not be deleted.",
         "saveFailed": "The highlight could not be saved.",
         "updateFailed": "The highlight could not be changed."
       }
@@ -2133,7 +2180,7 @@
         "body": "Use the dock at the bottom to switch between text, video, audio and files, choose a view and open your tags. Filters, reminders, settings and search are at the top."
       },
       "readerMenu": {
-        "body": "Under “…” in the dock: add to favorites, find in the article, read hands-free, edit tags, set reminders, and more. Next to it are back, archive and share."
+        "body": "Under “…” in the dock: add to favorites, find in the article, read aloud, read hands-free, edit tags, set reminders, and more. Next to it are back, archive and share."
       },
       "undo": {
         "title": "Undo",
@@ -2171,7 +2218,11 @@
       },
       "settings": {
         "account": {
-          "logoutDialogMessage": "Your Nextcloud credentials will be removed from this device. Cached articles and reading positions are kept."
+          "logoutDialogMessage": "Your login credentials, reminders and offline audio will be removed from this device. Cached articles and reading positions are kept."
+        },
+        "cache": {
+          "footer": "Removes all cached articles and images, reading positions, reminders and your login credentials. You will be logged out.",
+          "clearDialogMessage": "All cached articles and images, reading positions, reminders and your login credentials will be deleted. You will be logged out."
         }
       },
       "articleReader": {
@@ -2189,7 +2240,7 @@
   },
   "genios": {
     "title": "Library card (Genios)",
-    "hint": "With the Genios database, libraries give access to press articles that are otherwise restricted by a paywall.",
+    "hint": "With the Genios database, libraries give access to press articles that are otherwise behind a paywall.",
     "searchPrompt": "Search library or city",
     "noLibraryFound": "No library found."
   }
