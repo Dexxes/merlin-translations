@@ -1015,7 +1015,8 @@
       "reported": "Artikel gemeldet",
       "couldNotSendReport": "Meldung konnte nicht gesendet werden — bitte versuche es erneut.",
       "minutesShort": "{minutes} Min.",
-      "paywallBadge": "Paywall"
+      "paywallBadge": "Paywall",
+      "subscriptionBadge": "Abo"
     },
     "articleReader": {
       "pdf": {

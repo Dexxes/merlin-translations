@@ -1015,7 +1015,8 @@
       "reported": "Article reported",
       "couldNotSendReport": "Could not send report — please try again.",
       "minutesShort": "{minutes} min",
-      "paywallBadge": "Paywall"
+      "paywallBadge": "Paywall",
+      "subscriptionBadge": "Subscription"
     },
     "articleReader": {
       "pdf": {
