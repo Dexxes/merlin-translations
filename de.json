@@ -47,7 +47,7 @@
     "clearTagFilter": "Tag-Filter aufheben",
     "listView": "Listenansicht",
     "cardView": "Kartenansicht",
-    "appTour": "App Tour",
+    "appTour": "App-Tour",
     "filterWithCount": "{label} ({count})",
     "mediaTypePicker": "Medienart",
     "tab": {
@@ -96,7 +96,7 @@
       "videosMessage": "Noch keine Videos gespeichert. Füge einen YouTube- oder Video-Link hinzu, um ihn hier zu sehen.",
       "unseenMessage": "Noch keine ungesehenen Videos. Füge einen YouTube- oder Video-Link hinzu, um ihn hier zu sehen.",
       "refreshButton": "Aktualisieren",
-      "taggedMessage": "Keine Artikel mit Tag \"{tag}\".",
+      "taggedMessage": "Keine Artikel mit Tag „{tag}“.",
       "continueReadingMessage": "Nichts zum Weiterlesen. Angefangene Artikel erscheinen hier.",
       "continueWatchingMessage": "Nichts zum Weiterschauen. Angefangene Videos erscheinen hier.",
       "continueListeningMessage": "Nichts zum Weiterhören. Angefangene Audios erscheinen hier.",
@@ -104,17 +104,17 @@
     },
     "unconfigured": {
       "title": "Nicht verbunden",
-      "message": "Öffne die Einstellungen und gib deine Nextcloud-URL, deinen Benutzernamen und dein App-Passwort ein.",
+      "message": "Öffne die Einstellungen, gib deine Server-URL ein und melde dich an.",
       "openSettingsButton": "Einstellungen öffnen"
     },
     "miniPlayer": {
       "fallbackTitle": "Vorlesen"
     },
     "undo": {
-      "unfavorite": "Favorit entfernen rückgängig",
-      "favorite": "Zu Favoriten hinzufügen rückgängig",
-      "unarchive": "Aus Archiv entfernen rückgängig",
-      "archive": "Archivieren rückgängig"
+      "unfavorite": "Wieder als Favorit markiert",
+      "favorite": "Aus Favoriten entfernt",
+      "unarchive": "Wieder archiviert",
+      "archive": "Aus dem Archiv zurückgeholt"
     },
     "archiveToast": {
       "archived": "Archiviert",
@@ -132,8 +132,8 @@
     "shareEllipsis": "Teilen…",
     "favoriteAdd": "Favorit",
     "favoriteRemove": "Entfernen",
-    "archiveAdd": "Archiv",
-    "archiveRemove": "Unarchiv",
+    "archiveAdd": "Archivieren",
+    "archiveRemove": "Dearchivieren",
     "menu": {
       "addToFavorites": "Zu Favoriten hinzufügen",
       "removeFromFavorites": "Aus Favoriten entfernen",
@@ -188,7 +188,7 @@
       "font": "Schriftart",
       "lineSpacing": "Zeilenabstand",
       "accentColor": "Akzentfarbe",
-      "progressAndHighlights": "Fortschrittsbalken & Hervorhebungen",
+      "progressAndHighlights": "Fortschrittsbalken & Markierungen",
       "quoteMode": "Zitat-Tafel",
       "quoteModeFooter": "Bei markiertem Text erscheint der Knopf „Zitat-Tafel“: Er legt den Text allein auf Glas, zum Speichern oder Teilen als Bild.",
       "installedFont": "Installierte Schrift",
@@ -279,7 +279,7 @@
       }
     },
     "unsupportedSiteBanner": {
-      "message": "Diese Seite ({domain}) kann von Merlin nicht gespeichert werden: sie liefert keinen lesbaren Artikeltext, den Merlin abrufen könnte."
+      "message": "Diese Seite ({domain}) kann von Merlin nicht gespeichert werden, denn sie liefert keinen lesbaren Artikeltext, den Merlin abrufen könnte."
     },
     "pdf": {
       "badge": "PDF",
@@ -394,7 +394,7 @@
     "list": {
       "title": "Erinnerungen",
       "emptyTitle": "Keine Erinnerungen",
-      "emptyMessage": "Tippe im Artikelmenü auf \"Erinnern\", um eine Erinnerung zu setzen."
+      "emptyMessage": "Tippe im Artikelmenü auf „Erinnern“, um eine Erinnerung zu setzen."
     },
     "sheet": {
       "dateTimeLabel": "Datum & Uhrzeit",
@@ -406,7 +406,7 @@
       "permissionDenied": "Bitte erlaube Benachrichtigungen in den Einstellungen, um Erinnerungen zu setzen.",
       "notSynced": "Nur auf diesem Gerät gespeichert, beim Server nicht angekommen:",
       "syncFailed": "Abgleich mit dem Server fehlgeschlagen:",
-      "unsupported": "Der Server kennt keine Erinnerungen (404)."
+      "unsupported": "Der Server unterstützt keine Erinnerungen (404)."
     },
     "notification": {
       "body": "Du hast mich gebeten, dich hieran zu erinnern:"
@@ -430,7 +430,7 @@
     },
     "action": {
       "open": "Öffnen",
-      "dismiss": "Ignorieren"
+      "dismiss": "Verwerfen"
     }
   },
   "tagFilterSheet": {
@@ -448,7 +448,7 @@
     "articleLabel": "Artikel",
     "commentLabel": "Kommentar (optional)",
     "commentPlaceholder": "Was stimmt nicht?",
-    "successMessage": "Danke – Artikel wurde gemeldet.",
+    "successMessage": "Danke – der Artikel wurde gemeldet.",
     "submitButton": "Melden",
     "error": {
       "serverRejected": "Der Server hat die Meldung abgelehnt."
@@ -457,8 +457,8 @@
   },
   "settings": {
     "account": {
-      "sectionHeader": "Nextcloud-Konto",
-      "footer": "Tippe auf \"Mit Nextcloud anmelden\", um dich über deinen Browser zu authentifizieren.",
+      "sectionHeader": "Konto",
+      "footer": "Die Anmeldung erfolgt über deinen Browser.",
       "urlLabel": "URL",
       "urlPlaceholder": "https://cloud.example.com",
       "loginButton": "Mit Nextcloud anmelden",
@@ -474,30 +474,30 @@
     },
     "preferences": {
       "sectionHeader": "Einstellungen",
-      "footer": "Einstellungen werden automatisch mit deinem Nextcloud-Konto synchronisiert.",
+      "footer": "Einstellungen werden automatisch mit deinem Konto synchronisiert.",
       "defaultViewLabel": "Standardansicht",
       "progressBarLabel": "Fortschrittsanzeige",
       "saveProgressLabel": "Leseposition speichern",
       "resumeOnOpenLabel": "Beim Öffnen fortsetzen"
     },
     "cache": {
-      "sectionHeader": "Zwischenspeicher",
-      "footer": "Entfernt alle zwischengespeicherten Artikel, Bilder, Lesepositionen, den Web-Cache des Readers, deine Zugangsdaten und alle MerlinShare-Daten.",
+      "sectionHeader": "Cache",
+      "footer": "Entfernt alle zwischengespeicherten Artikel und Bilder, Lesepositionen, Erinnerungen, noch nicht übertragene Änderungen, den Web-Cache des Readers und deine Zugangsdaten. Du wirst abgemeldet.",
       "wifiOnlyToggle": "Bilder nur im WLAN vorab laden",
       "clearButton": "Cache leeren",
       "clearDialogTitle": "Cache leeren?",
-      "clearDialogMessage": "Alle zwischengespeicherten Artikel, Bilder, Lesepositionen, der Web-Cache des Readers und deine Zugangsdaten werden gelöscht. MerlinShare-Daten werden ebenfalls gelöscht. Du wirst abgemeldet.",
+      "clearDialogMessage": "Alle zwischengespeicherten Artikel und Bilder, Lesepositionen, Erinnerungen, noch nicht übertragene Änderungen, der Web-Cache des Readers und deine Zugangsdaten werden gelöscht. Du wirst abgemeldet.",
       "clearDialogConfirm": "Leeren",
       "clearedSuccess": "Cache erfolgreich geleert.",
       "retentionLabel": "Aufbewahrungsdauer",
       "retentionOff": "Unbegrenzt aufbewahren",
-      "retentionDaysFormat": "{count} Tage aufbewahren"
+      "retentionDaysFormat": "Aufbewahren (Tage): {count}"
     },
     "storage": {
       "sectionHeader": "Speicher",
-      "footer": "Zeigt, wie viel Speicherplatz deine Artikel und Highlights auf dem Server sowie im lokalen Zwischenspeicher belegen.",
+      "footer": "Zeigt, wie viel Speicherplatz deine Artikel und Markierungen auf dem Server sowie im lokalen Cache belegen.",
       "serverLabel": "Server",
-      "localLabel": "Lokaler Zwischenspeicher",
+      "localLabel": "Lokaler Cache",
       "loadError": "Konnte nicht geladen werden"
     },
     "about": {
@@ -541,7 +541,7 @@
     "files": {
       "compression": {
         "strong": "Stark komprimieren",
-        "light": "Schwach komprimieren",
+        "light": "Leicht komprimieren",
         "original": "Unkomprimiert"
       },
       "subtitle": "Dateien in Merlin speichern",
@@ -565,7 +565,7 @@
       "urlPlaceholder": "https://cloud.example.com",
       "usernamePlaceholder": "Benutzername",
       "passwordPlaceholder": "App-Passwort",
-      "saveButton": "Speichern & Weiter",
+      "saveButton": "Speichern & weiter",
       "missingFieldsTitle": "Fehlende Angaben",
       "missingFieldsMessage": "Bitte fülle alle Felder aus."
     },
@@ -591,15 +591,15 @@
       "errorServerCode": "Serverfehler (HTTP {code}).",
       "errorNetwork": "Netzwerkfehler: {error}",
       "errorEncode": "Die Anfrage konnte nicht erstellt werden.",
-      "errorInvalidUrl": "Ungültige Nextcloud-URL.",
+      "errorInvalidUrl": "Ungültige Server-URL.",
       "tapToClose": "Tippen zum Schließen"
     },
     "rateLimited": {
-      "subtitle": "Rate-Limit erreicht"
+      "subtitle": "Zu viele Anfragen"
     }
   },
   "readInMerlin": {
-    "menuTitle": "Jetzt in Merlin lesen",
+    "menuTitle": "In Merlin lesen",
     "errorNoUrl": "In diesem Inhalt wurde kein Link gefunden.",
     "errorOpenApp": "Merlin konnte nicht geöffnet werden. Öffne Merlin und füge den Link dort hinzu.",
     "tapToClose": "Tippe, um zu schließen.",
@@ -653,8 +653,8 @@
       "bodyShare": "Fehlerhafte Formatierung gefunden? Tippe unten auf Teilen und melde den Artikel, damit wir das beheben können."
     },
     "step12": {
-      "title": "Hervorhebungen",
-      "body": "Markiere beim Lesen Text: In der Leiste am Bildschirmrand hebst du ihn in einer von fünf Farben hervor oder kommentierst ihn. Tippe eine Hervorhebung an, um Farbe oder Länge zu ändern. Hervorhebungen werden mit deinem Konto synchronisiert."
+      "title": "Markierungen",
+      "body": "Markiere beim Lesen Text: In der Leiste am Bildschirmrand markierst du ihn in einer von fünf Farben oder kommentierst ihn. Tippe eine Markierung an, um Farbe oder Länge zu ändern. Markierungen werden mit deinem Konto synchronisiert."
     },
     "step13": {
       "title": "Schütteln zum Rückgängigmachen",
@@ -669,17 +669,17 @@
       },
       "articlesKept": "Archivierte Artikel werden nicht automatisch gelöscht.",
       "favorites": {
-        "one": "Archivierte Favoriten nach {count} Tag.",
-        "other": "Archivierte Favoriten nach {count} Tagen."
+        "one": "Archivierte Favoriten werden nach {count} Tag gelöscht.",
+        "other": "Archivierte Favoriten werden nach {count} Tagen gelöscht."
       },
       "favoritesKept": "Archivierte Favoriten bleiben erhalten.",
-      "settingsHint": "Eine kürzere Frist kannst du in den Einstellungen wählen.",
+      "settingsHint": "Die Fristen kannst du in den Einstellungen anpassen.",
       "openSettings": "Einstellungen öffnen",
       "gotIt": "Verstanden"
     },
     "crossPromo": {
       "title": "Merlin entfaltet sich im Zusammenspiel",
-      "body": "Speichere unterwegs über das Teilen-Menü, am Rechner im Browser und aus E-Mails in Thunderbird. Lies dann auf jedem Gerät weiter, wo du aufgehört hast, mit denselben Markierungen und Schlagworten.",
+      "body": "Speichere unterwegs über das Teilen-Menü, am Rechner im Browser und aus E-Mails in Thunderbird. Lies dann auf jedem Gerät weiter, wo du aufgehört hast, mit denselben Markierungen und Tags.",
       "web": "Im Browser: deine Leseliste auf deinem Server, mit Kommentaren und Freigaben",
       "webAction": "Öffnen",
       "edge": "Edge: Seiten und Links speichern",
@@ -708,8 +708,8 @@
       "sampleArticle": {
         "title": "Fischotter könnte in Berlin wieder heimisch werden",
         "meta": "rbb|24 · 8 Min.",
-        "byline": "Von Julian von Bülow · 8 min · 12.05.26",
-        "body": "Schlechte Wasserqualität und dicht bebaute Ufer: Lange galten Fischotter in Berlin als ausgerottet, seit den 60ern stehen sie unter strengem Schutz, in den 90er Jahren nehmen die Bestände wieder zu. Ebenso wurden die Tiere im 18. und 19. Jahrhundert intensiv bejagt, da sie als Nahrungskonkurrent zum Menschen gesehen wurden und ihr Fell begehrt war. In den vergangenen Jahren konnte sich ihre Population dank Tier- und Naturschutz wieder erholen und wurde vor allem im Ostteil Berlins gesichtet. Der moderne urbane Raum birgt allerdings für Fischotter auch viele Gefahren.",
+        "byline": "Von Julian von Bülow · 8 Min. · 12.05.26",
+        "body": "Schlechte Wasserqualität und dicht bebaute Ufer: Lange galten Fischotter in Berlin als ausgerottet, seit den 60ern stehen sie unter strengem Schutz, seit den 90er-Jahren nehmen die Bestände wieder zu. Ebenso wurden die Tiere im 18. und 19. Jahrhundert intensiv bejagt, da sie als Nahrungskonkurrenten des Menschen gesehen wurden und ihr Fell begehrt war. In den vergangenen Jahren konnte sich ihre Population dank Tier- und Naturschutz wieder erholen und wurde vor allem im Ostteil Berlins gesichtet. Der moderne urbane Raum birgt allerdings für Fischotter auch viele Gefahren.",
         "tag": "Natur",
         "teaser": "Lange galten sie als ausgerottet, jetzt werden sie vor allem im Osten der Stadt wieder gesichtet."
       },
@@ -740,7 +740,7 @@
     "actionTitle": "Merlin-Einstellungen",
     "contextMenu": {
       "save": "Speichern",
-      "saveWithOptions": "+ Tags/Erinnerung speichern",
+      "saveWithOptions": "Speichern mit Tags/Erinnerung…",
       "saveLink": "Link speichern",
       "saveLinkWithTags": "Link mit Tags/Erinnerung speichern…",
       "sendLink": "Link an Merlin senden",
@@ -759,16 +759,16 @@
       "errorTitle": "Merlin: Fehler",
       "loadingTitle": "Merlin…",
       "authFailedTitle": "Merlin: Anmeldung fehlgeschlagen",
-      "authFailedMessage": "Merlin: Anmeldung fehlgeschlagen – bitte erneut einloggen",
+      "authFailedMessage": "Merlin: Anmeldung fehlgeschlagen – bitte erneut anmelden",
       "configureCredentials": "Bitte zuerst Zugangsdaten konfigurieren.",
-      "needsPermission": "Merlin braucht eine Berechtigung für diesen Server — bitte in den Einstellungen erneut einloggen.",
+      "needsPermission": "Merlin braucht eine Berechtigung für diesen Server – bitte in den Einstellungen erneut anmelden.",
       "unsupportedSiteMessage": "Merlin: Diese Seite wird nicht unterstützt ({domain})"
     },
     "flyout": {
       "savedWithoutContent": "Der Server hat den Seiteninhalt abgelehnt (HTTP 413), nur die URL wurde gespeichert.",
       "articleAdded": "Artikel gespeichert",
       "articleAddedWithTags": "Artikel gespeichert mit [{tags}]",
-      "authFailed": "Authentifizierung fehlgeschlagen — App-Passwort prüfen.",
+      "authFailed": "Anmeldung fehlgeschlagen – du wurdest abgemeldet. Bitte in den Einstellungen neu anmelden.",
       "connectionFailed": "Verbindung fehlgeschlagen: {error}",
       "serverError": "Serverfehler: HTTP {code}",
       "saving": "Wird an Merlin geschickt…",
@@ -790,12 +790,12 @@
       "urlSavedTagsFailed": "URL gespeichert, aber diese Tags konnten nicht gesetzt werden: {tags}"
     },
     "options": {
-      "httpWarning": "Achtung: Diese URL nutzt http:// — dein App-Passwort wird unverschlüsselt übertragen. Nutze wenn möglich https://.",
+      "httpWarning": "Achtung: Diese URL nutzt http:// – dein App-Passwort wird unverschlüsselt übertragen. Nutze wenn möglich https://.",
       "pageTitle": "Merlin",
       "headerSubtitle": "Add-on-Einstellungen",
       "urlLabel": "URL deiner Merlin-Instanz",
       "urlPlaceholder": "cloud.beispiel.de",
-      "urlHint": "Die Basis-URL deiner Merlin-Instanz – entweder eine Nextcloud oder ein Standalone-Server",
+      "urlHint": "Die Basis-URL deiner Merlin-Instanz – eine Nextcloud oder ein Standalone-Server",
       "loginButton": "Mit Nextcloud anmelden",
       "loginButtonStandalone": "Anmelden",
       "cancelLogin": "Anmeldung abbrechen…",
@@ -812,25 +812,25 @@
       "cannotStartPolling": "Hintergrund-Abfrage konnte nicht gestartet werden: {error}",
       "loginTimeout": "Anmeldung nach 5 Minuten abgelaufen. Bitte erneut versuchen.",
       "loggedInAs": "Angemeldet als {name}. Einstellungen gespeichert.",
-      "disconnected": "Verbindung getrennt. Bitte erneut einloggen.",
+      "disconnected": "Verbindung getrennt. Bitte erneut anmelden.",
       "welcome": "Willkommen! Gib deine URL ein und klicke auf „Mit Nextcloud anmelden“, um loszulegen.",
       "loginFirst": "Bitte zuerst anmelden.",
       "testing": "Teste…",
       "connectingShort": "Verbinde…",
       "testSuccess": "Verbindung erfolgreich! Die Merlin-App ist erreichbar.",
-      "testAuthFailed": "Authentifizierung fehlgeschlagen. Bitte erneut über „Mit Nextcloud anmelden“ einloggen.",
-      "testAuthFailedStandalone": "Authentifizierung fehlgeschlagen. Bitte erneut über „Anmelden“ einloggen.",
+      "testAuthFailed": "Authentifizierung fehlgeschlagen. Bitte erneut über „Mit Nextcloud anmelden“ anmelden.",
+      "testAuthFailedStandalone": "Authentifizierung fehlgeschlagen. Bitte erneut über „Anmelden“ anmelden.",
       "testNotFound": "Merlin-App nicht gefunden. Ist sie installiert und die URL korrekt?",
       "testServerError": "Server hat HTTP {code} zurückgegeben.",
       "testTimeout": "Zeitüberschreitung der Verbindung. Prüfe die URL und dein Netzwerk.",
       "testFailed": "Verbindung fehlgeschlagen: {error}",
-      "pageTitleExtension": "Merlin — Erweiterungs-Einstellungen",
-      "headerSubtitleExtension": "Nextcloud-Erweiterungs-Einstellungen",
+      "pageTitleExtension": "Merlin – Erweiterungseinstellungen",
+      "headerSubtitleExtension": "Merlin-Erweiterungseinstellungen",
       "logoutButtonShort": "Abmelden",
       "loggedOut": "Abgemeldet. Zugangsdaten von diesem Gerät entfernt.",
       "loggedOutWelcome": "Abgemeldet. Gib deine Nextcloud-URL ein und klicke auf „Mit Nextcloud anmelden“, um loszulegen.",
-      "securityHint": "App-Passwörter in Nextcloud verwalten →",
-      "securityLink": "Einstellungen → Sicherheit → App-Passwörter",
+      "securityHint": "App-Zugänge verwalten →",
+      "securityLink": "Sicherheitseinstellungen öffnen",
       "securityEnterUrl": "Gib zuerst deine Nextcloud-URL ein.",
       "saveSettingsButton": "Einstellungen speichern",
       "enterUrlPlain": "Bitte gib deine URL ein.",
@@ -854,10 +854,10 @@
       "placeholder": "Passphrase",
       "applyButton": "Anwenden",
       "unlockButton": "Entsperren",
-      "unlockHint": "Über Sync wurde ein verschlüsselter Login gefunden. Gib die Passphrase ein, um ihn auf diesem Gerät zu nutzen.",
+      "unlockHint": "Über Sync wurden verschlüsselte Zugangsdaten gefunden. Gib die Passphrase ein, um sie auf diesem Gerät zu nutzen.",
       "enableButton": "Verschlüsselten Sync aktivieren",
-      "enableHint": "Lege eine Passphrase fest, damit dein Login (verschlüsselt) zwischen deinen Geräten synchronisiert wird.",
-      "setPlaceholder": "•••••••• (gesetzt — neue eingeben zum Ändern)",
+      "enableHint": "Lege eine Passphrase fest, damit deine Zugangsdaten (verschlüsselt) zwischen deinen Geräten synchronisiert werden.",
+      "setPlaceholder": "•••••••• (gesetzt – neue eingeben zum Ändern)",
       "changeButton": "Passphrase ändern",
       "activeHint": "Verschlüsselter Sync ist aktiv.",
       "tooShort": "Bitte gib eine Passphrase mit mindestens 8 Zeichen ein.",
@@ -866,22 +866,22 @@
       "enableError": "Sync konnte nicht aktiviert werden: {error}",
       "enterPassphrase": "Bitte gib die Passphrase ein.",
       "syncUnavailable": "Sync nicht verfügbar: {error}",
-      "noSyncedLogin": "Kein synchronisierter Login gefunden.",
+      "noSyncedLogin": "Keine synchronisierten Zugangsdaten gefunden.",
       "unlockedAs": "Entsperrt als {name}.",
       "wrongPassphrase": "Falsche Passphrase oder die synchronisierten Daten sind beschädigt."
     },
     "saveDialog": {
-      "pageTitle": "Merlin — Artikel speichern",
+      "pageTitle": "Merlin – Artikel speichern",
       "subtitle": "Artikel zur Leseliste hinzufügen",
       "tagsLabel": "Tags",
       "optional": "(optional)",
-      "tagsPlaceholder": "z.B. tech, news, lesen",
+      "tagsPlaceholder": "z. B. tech, news, lesen",
       "tagsHint": "Mehrere Tags mit Komma trennen",
       "existingTags": "Vorhandene Tags",
       "cancel": "Abbrechen",
       "save": "Speichern",
       "noCredentials": "Keine Zugangsdaten verfügbar",
-      "authFailed": "Anmeldung fehlgeschlagen — bitte erneut einloggen",
+      "authFailed": "Anmeldung fehlgeschlagen – bitte erneut anmelden",
       "tagsLoadError": "Tags konnten nicht geladen werden (HTTP {code})",
       "noTags": "Noch keine Tags vorhanden",
       "tagsTimeout": "Zeitüberschreitung beim Laden der Tags",
@@ -912,7 +912,7 @@
       "addedWithReminder": "Erinnerung: {date}",
       "unsupported": "Dein Merlin-Server unterstützt noch keine Erinnerungen.",
       "open": "Öffnen",
-      "dismiss": "Ignorieren"
+      "dismiss": "Verwerfen"
     }
   },
   "nextcloudWeb": {
@@ -974,7 +974,7 @@
       "noTagsDefinedYet": "Noch keine Tags vorhanden",
       "linkCopiedToClipboard": "Link in Zwischenablage kopiert",
       "confirmDeleteArticle": "Diesen Artikel wirklich löschen?",
-      "mastodonInstancePrompt": "Deine Mastodon-Instanz (z.B. mastodon.social):",
+      "mastodonInstancePrompt": "Deine Mastodon-Instanz (z. B. mastodon.social):",
       "favorites": "Favoriten",
       "unread": "Ungelesen",
       "pages": "Seiten",
@@ -982,7 +982,8 @@
       "default": "Standard",
       "addToFavorites": "Zu Favoriten hinzufügen",
       "removeFromFavorites": "Aus Favoriten entfernen",
-      "articleDeleted": "Artikel gelöscht"
+      "articleDeleted": "Artikel gelöscht",
+      "searchResultsTitle": "Merlin-Artikel"
     },
     "addArticle": {
       "enterUrl": "Gib die URL des Artikels ein, den du speichern möchtest:",
@@ -1013,7 +1014,7 @@
       "open": "Öffnen",
       "whatIsWrongPlaceholder": "Was stimmt nicht? (optional)",
       "reported": "Artikel gemeldet",
-      "couldNotSendReport": "Meldung konnte nicht gesendet werden — bitte versuche es erneut.",
+      "couldNotSendReport": "Meldung konnte nicht gesendet werden – bitte versuche es erneut.",
       "minutesShort": "{minutes} Min.",
       "paywallBadge": "Paywall"
     },
@@ -1048,12 +1049,14 @@
       "failedToExportHtml": "HTML-Export fehlgeschlagen",
       "dayArticleAdded": "Der Tag, an dem der Artikel zu deiner Liste hinzugefügt wurde",
       "unsupportedSiteMessage": "Diese Seite ({domain}) wird von Merlin nicht unterstützt: sie liefert keinen lesbaren Artikeltext, den Merlin abrufen könnte.",
-      "paywallLoginNotice": "Dieser Artikel könnte auf {domain} hinter einer Paywall liegen. Der Text unten ist möglicherweise unvollständig — hinterlege deine Zugangsdaten für diese Seite, damit Merlin den vollständigen Artikel abrufen kann.",
+      "paywallLoginNotice": "Dieser Artikel könnte auf {domain} hinter einer Paywall liegen. Der Text unten ist möglicherweise unvollständig – hinterlege deine Zugangsdaten für diese Seite, damit Merlin den vollständigen Artikel abrufen kann.",
       "manageSubscriptions": "Abos verwalten",
       "paywallNotice": "Dieser Artikel steht hinter einer Paywall und konnte nicht vollständig abgerufen werden.",
       "subscribe": "Abo abschließen",
       "storeSubscriptionLogin": "Abodaten hinterlegen",
-      "searchOnGenios": "Bei Genios suchen"
+      "searchOnGenios": "Bei Genios suchen",
+      "publicLinkEllipsis": "Öffentlicher Link…",
+      "adjustFontSize": "Schriftgröße anpassen"
     },
     "settingsPreview": {
       "livePreview": "Live-Vorschau",
@@ -1063,7 +1066,7 @@
       "demoByline": "von Anya Mehra",
       "demoParagraph1": "In einer Zeit endloser Feeds ist es fast ein kleiner Akt der Rebellion geworden, einen Artikel zu Ende zu lesen. Etwas für später zu speichern ist eine Wette darauf, dass die ruhigere Version von dir zurückkehrt, um es zu lesen.",
       "demoParagraph2": "Die meisten tun es nie. Die Liste wächst, das schlechte Gewissen wächst mit. Der Trick ist nicht Disziplin, sondern Gestaltung: ein Ort, der nicht schreit, eine Schrift, die atmet, ein Rand, der breit genug zum Nachdenken ist.",
-      "demoParagraph3": "Stelle deine Spalte auf ein angenehmes Maß ein — irgendwo zwischen sechzig und fünfundsiebzig Zeichen. Wähle eine Schrift, der du vertraust. Der Rest ist einfach stillsitzen.",
+      "demoParagraph3": "Stelle deine Spalte auf ein angenehmes Maß ein – irgendwo zwischen sechzig und fünfundsiebzig Zeichen. Wähle eine Schrift, der du vertraust. Der Rest ist einfach Stillsitzen.",
       "demoProgressLegend": "38 % · noch etwa 4 Min."
     },
     "settings": {
@@ -1075,7 +1078,7 @@
       "theme": "Design",
       "themeHint": "Hell, dunkel oder dem System folgen.",
       "fontFamily": "Schriftart",
-      "fontFamilyHint": "Standard nutzt Lora — entworfen für längeres Lesen.",
+      "fontFamilyHint": "Standard nutzt Lora – entworfen für längeres Lesen.",
       "fontSize": "Schriftgröße",
       "fontSizeHint": "Größe in Pixeln für den Artikeltext.",
       "small": "Klein",
@@ -1093,12 +1096,12 @@
       "progressBarPosition": "Position des Fortschrittsbalkens",
       "progressBarPositionHint": "Wo der Lesefortschrittsbalken angezeigt wird. „Aus“ blendet ihn vollständig aus.",
       "accentColor": "Akzentfarbe",
-      "accentColorHint": "Farbe des Lesefortschrittsbalkens, geteilt mit iOS und Android.",
+      "accentColorHint": "Farbe des Lesefortschrittsbalkens, gilt auch für iOS und Android.",
       "custom": "Benutzerdefiniert",
       "librarySectionTitle": "Bibliothek",
       "librarySectionDesc": "Was du siehst, wenn du Merlin öffnest.",
       "defaultView": "Standardansicht",
-      "defaultViewHint": "Wo die App landet, wenn du sie öffnest.",
+      "defaultViewHint": "Welche Ansicht die App beim Öffnen zeigt.",
       "tagsSectionTitle": "Tags",
       "tagsSectionDesc": "Blendet Artikel mit diesen Tags aus deiner Leseliste aus.",
       "excludedTags": "Ausgeschlossene Tags",
@@ -1127,7 +1130,7 @@
       "colorBlue": "Blau",
       "colorPurple": "Lila",
       "paywall": {
-        "sectionTitle": "Abos",
+        "sectionTitle": "Paywall-Abos",
         "sectionDesc": "Für Websites mit Paywall (z. B. Tagesspiegel Plus): eigene Zugangsdaten hinterlegen, damit Merlin auch bezahlpflichtige Artikel vollständig speichern kann. Das Passwort wird verschlüsselt gespeichert und nur zum Einloggen verwendet.",
         "updateLogin": "Login aktualisieren",
         "connect": "Verbinden",
@@ -1184,7 +1187,7 @@
     },
     "contentFilters": {
       "myContentFilters": "Meine Content-Filter",
-      "intro": "Content-Filter bereinigen gespeicherte Artikel pro Website. Regeln von der App und deinem Administrator gelten für alle; hier kannst du deine eigenen privaten Regeln hinzufügen — nur du wirst sie sehen und sie haben Vorrang vor allen anderen.",
+      "intro": "Content-Filter bereinigen gespeicherte Artikel pro Website. Regeln von der App und deinem Administrator gelten für alle; hier kannst du deine eigenen privaten Regeln hinzufügen – nur du wirst sie sehen und sie haben Vorrang vor allen anderen.",
       "selectWebsiteHint": "Wähle eine Website auf der linken Seite oder füge eine neue hinzu.",
       "filterSaved": "Dein Filter wurde gespeichert.",
       "rulesDeleted": "Deine Regeln wurden gelöscht.",
@@ -1196,18 +1199,18 @@
       "discard": "Verwerfen",
       "deleteMyRules": "Meine Regeln löschen",
       "mergedFilterError": "Der zusammengeführte Filter konnte nicht erstellt werden:",
-      "rulesHint": "Regeln unten, die als vordefiniert markiert sind, stammen von der App oder deinem Administrator und sind hier schreibgeschützt. Füge deine eigenen Regeln hinzu, um sie zu erweitern oder zu überschreiben — nur du siehst sie.",
-      "noteLabel": "Notiz (für deine eigenen Notizen gespeichert)",
+      "rulesHint": "Regeln unten, die als vordefiniert markiert sind, stammen von der App oder deinem Administrator und sind hier schreibgeschützt. Füge deine eigenen Regeln hinzu, um sie zu erweitern oder zu überschreiben – nur du siehst sie.",
+      "noteLabel": "Notiz (nur zu deiner eigenen Referenz)",
       "fixedCategoryHint": "Feste Kategorie für alle deine Artikel dieser Website",
       "currentValue": "Aktueller Wert:",
       "ignore": "ignorieren",
-      "categoryPlaceholder": "z.B. Nachrichten",
+      "categoryPlaceholder": "z. B. Nachrichten",
       "showXmlSource": "XML-Quelle anzeigen",
       "builtinAdminReference": "Vordefiniert + Admin (Referenz)",
       "yourOwn": "Deine eigenen",
       "mergedForYou": "Zusammengeführt (was der Extraktor für dich sieht)",
       "testRun": "Testlauf",
-      "testRunHint": "Ruft einen Artikel dieser Website mit den aktuell angezeigten Regeln ab — einschließlich deiner ungespeicherten Änderungen — und meldet, wie viele Elemente jede Regel gefunden hat. Nichts wird gespeichert.",
+      "testRunHint": "Ruft einen Artikel dieser Website mit den aktuell angezeigten Regeln ab – einschließlich deiner ungespeicherten Änderungen – und meldet, wie viele Elemente jede Regel gefunden hat. Nichts wird gespeichert.",
       "testing": "Wird getestet…",
       "test": "Test",
       "unsavedState": "ungespeicherter Zustand",
@@ -1215,7 +1218,7 @@
       "rule": "Regel",
       "origin": "Herkunft",
       "matches": "Treffer",
-      "emptyPlaceholder": "— leer —",
+      "emptyPlaceholder": "– leer –",
       "showExtractedArticle": "Extrahierten Artikel anzeigen",
       "title": "Titel",
       "author": "Autor",
@@ -1235,8 +1238,8 @@
       "hasOwnRules": "Hat eigene Regeln",
       "userOverrideHint": "Nutzer mit eigenen privaten Regeln für diese Website (Inhalt für Admins nicht sichtbar)",
       "userOverrideCount": {
-        "one": "%n Nutzer-Override",
-        "other": "%n Nutzer-Overrides"
+        "one": "%n Nutzer mit eigenen Regeln",
+        "other": "%n Nutzer mit eigenen Regeln"
       },
       "noMatch": "Keine Treffer.",
       "addWebsite": "Website hinzufügen",
@@ -1286,10 +1289,15 @@
       "ruleFaulty": {
         "one": "%n fehlerhaft",
         "other": "%n fehlerhaft"
-      }
+      },
+      "paywallDetected": "Paywall erkannt",
+      "yes": "Ja",
+      "no": "Nein",
+      "subscribeUrl": "Abo-URL",
+      "sitePlaceholder": "beispiel.de oder *.beispiel.de"
     },
     "mediaPlayer": {
-      "play": "Wiedergabe",
+      "play": "Abspielen",
       "pause": "Pause",
       "back": "15 Sekunden zurück",
       "forward": "30 Sekunden vor",
@@ -1380,7 +1388,7 @@
       "name": "Name",
       "noneOnPassage": "Zu dieser Stelle gibt es noch keine Kommentare.",
       "none": "Noch keine Kommentare. Markiere eine Textstelle, um sie zu kommentieren.",
-      "onArticle": "Zum Artikel",
+      "onArticle": "Allgemein zum Artikel",
       "nameTooShort": "Bitte gib einen Namen mit mindestens 2 Zeichen ein.",
       "replyTo": "Antwort an {name}",
       "reply": "Antworten",
@@ -1403,8 +1411,8 @@
       "visitorsNowCanComment": "Besucher dürfen jetzt markieren und kommentieren",
       "nameExplainer": "Besucher wählen einen Namen. Wer denselben Namen nutzt, kann alles bearbeiten und löschen, was darunter geschrieben wurde.",
       "askName": "Wie heißt du?",
-      "writeComment": "Kommentar schreiben …",
-      "writeReply": "Antwort schreiben …",
+      "writeComment": "Kommentar schreiben…",
+      "writeReply": "Antwort schreiben…",
       "writingAs": "Du schreibst als {name}.",
       "onlyOwn": "Du kannst nur deine eigenen Kommentare ändern.",
       "you": "Du",
@@ -1440,7 +1448,7 @@
         "one": "Tag „{name}“ und seinen {count} Unter-Tag löschen?",
         "other": "Tag „{name}“ und seine {count} Unter-Tags löschen?"
       },
-      "keepArticles": "Die Artikel bleiben erhalten, nur die Tags werden von ihnen entfernt.",
+      "keepArticles": "Die Artikel bleiben erhalten; nur die Tags werden von ihnen entfernt.",
       "deleteAll": "Alle löschen"
     },
     "genios": {
@@ -1468,9 +1476,9 @@
       "failed": "Die Erinnerung konnte nicht gespeichert werden",
       "past": "Dieser Zeitpunkt ist vorbei",
       "noWebNotification": "Deine Apps und Browser-Erweiterungen erinnern dich. Diese Weboberfläche selbst benachrichtigt nicht.",
-      "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte gleichen vielleicht nicht rechtzeitig ab und erinnern dann nicht.",
+      "syncHint": "Bis dahin sind es weniger als 30 Minuten. Andere Geräte synchronisieren sich vielleicht nicht rechtzeitig und erinnern dann nicht.",
       "sectionTitle": "Erinnerungen",
-      "sectionDesc": "Uhrzeiten der Schnellauswahl, gelten auf allen Geräten.",
+      "sectionDesc": "Uhrzeiten der Schnellauswahl. Sie gelten auf allen Geräten.",
       "timeTonight": "Uhrzeit für „Heute Abend“",
       "timeTomorrow": "Uhrzeit für „Morgen“",
       "timeWeekend": "Uhrzeit für „Wochenende“ (Samstag)",
@@ -1478,13 +1486,13 @@
       "none": "Keine anstehenden Erinnerungen",
       "openFailed": "Der Artikel konnte nicht geöffnet werden",
       "open": "Öffnen",
-      "dismiss": "Ignorieren",
+      "dismiss": "Verwerfen",
       "due": "Fällig"
     },
     "readAloud": {
       "start": "Vorlesen",
       "stop": "Vorlesen stoppen",
-      "preparing": "Audio wird vorbereitet …",
+      "preparing": "Audio wird vorbereitet…",
       "pause": "Pause",
       "resume": "Fortsetzen",
       "unavailable": "Vorlesen ist gerade nicht verfügbar"
@@ -1492,7 +1500,7 @@
     "account": {
       "subtitle": "Dein Profil und die Apps, die auf deine Leseliste zugreifen.",
       "administrator": "Administrator",
-      "manageUsers": "Nutzer verwalten",
+      "manageUsers": "Benutzer verwalten",
       "appsDevices": "Apps & Geräte",
       "appsDevicesHint": "Jede App bekommt ein eigenes Token, das du einzeln widerrufen kannst.",
       "createdOn": "Erstellt am {date}",
@@ -1565,7 +1573,7 @@
         "one": "%n deaktiviert",
         "other": "%n deaktiviert"
       },
-      "invalidUsername": "Benutzernamen dürfen bis zu 64 Buchstaben, Ziffern, Leerzeichen und . _ - @ enthalten"
+      "invalidUsername": "Benutzernamen dürfen höchstens 64 Zeichen lang sein: Buchstaben, Ziffern, Leerzeichen und . _ - @"
     },
     "reports": {
       "inbox": "Meldungen anderer Merlin-Instanzen annehmen",
@@ -1583,12 +1591,12 @@
       "errorGeneric": "Das hat nicht geklappt. Bitte versuche es noch einmal.",
       "deleteConfirm": "Meldung #{id} löschen?",
       "instance": "Instanz {id}",
-      "deleteInstance": "Alle dieser Instanz löschen",
+      "deleteInstance": "Alle von dieser Instanz löschen",
       "blockInstance": "Instanz sperren",
       "blockedInstances": "Gesperrte Instanzen",
       "unblock": "Entsperren",
       "deleteInstanceConfirm": "Alle Meldungen der Instanz {id} löschen?",
-      "errorLimit": "Die Grenze von 10 Meldungen je Stunde ist erreicht. Die Meldung wartet und geht später raus.",
+      "errorLimit": "Die Grenze von 10 Meldungen je Stunde ist erreicht. Die Meldung wartet und wird später gesendet.",
       "recipientDevelopers": "Geht an: die Merlin-Entwickler (merlin.dexxes.de)",
       "dataDevelopers": "Übertragen werden: die URL des Artikels, dein Kommentar und eine zufällige Kennung dieses Servers. Dein Name und dein Konto werden nicht übertragen.",
       "recipientAdmin": "Geht an: den Administrator dieses Servers",
@@ -1601,6 +1609,45 @@
       "handleSelf": "Selbst bearbeiten",
       "handleSelfHint": "Meldungen bleiben auf diesem Server",
       "readTokenScripts": "Lese-Token für Skripte"
+    },
+    "shareLink": {
+      "title": "Öffentlicher Link",
+      "protectWithPassword": "Mit Passwort schützen",
+      "expiresOnDate": "Link läuft an einem bestimmten Datum ab",
+      "create": "Öffentlichen Link erstellen",
+      "newPassword": "Neues Passwort",
+      "expiresOn": "Läuft am {date} ab",
+      "regenerate": "Link erneuern",
+      "revoke": "Link widerrufen",
+      "loadFailed": "Freigabestatus konnte nicht geladen werden",
+      "created": "Öffentlicher Link erstellt",
+      "createFailed": "Öffentlicher Link konnte nicht erstellt werden",
+      "passwordRemoved": "Passwortschutz entfernt",
+      "passwordUpdated": "Passwort aktualisiert",
+      "expiryRemoved": "Ablaufdatum entfernt",
+      "expiryUpdated": "Ablaufdatum aktualisiert",
+      "updateFailed": "Öffentlicher Link konnte nicht geändert werden",
+      "confirmRegenerate": "Der alte Link funktioniert dann sofort nicht mehr. Fortfahren?",
+      "regenerated": "Link erneuert",
+      "regenerateFailed": "Link konnte nicht erneuert werden",
+      "confirmRevoke": "Alle mit dem alten Link verlieren den Zugriff. Fortfahren?",
+      "revoked": "Öffentlicher Link widerrufen",
+      "revokeFailed": "Öffentlicher Link konnte nicht widerrufen werden",
+      "copyFailed": "Link konnte nicht kopiert werden"
+    },
+    "publicView": {
+      "passwordRequired": "Passwort erforderlich",
+      "passwordProtected": "Dieser Artikel ist mit einem Passwort geschützt.",
+      "unlock": "Entsperren",
+      "notFound": "Link nicht gefunden",
+      "notFoundHint": "Diesen Freigabelink gibt es nicht oder er wurde widerrufen.",
+      "expired": "Link abgelaufen",
+      "expiredHint": "Dieser Freigabelink ist nicht mehr gültig.",
+      "error": "Etwas ist schiefgelaufen",
+      "tryLater": "Bitte versuche es später erneut.",
+      "hidePlayer": "Audioplayer ausblenden",
+      "listen": "Anhören",
+      "wrongPassword": "Falsches Passwort"
     }
   },
   "merlinServer": {
@@ -1680,13 +1727,13 @@
       "invalidHeading": "Link ungültig",
       "invalidBody": "Dieser Anmelde-Link ist abgelaufen oder wurde bereits verwendet. Bitte den Anmeldevorgang in der App bzw. Erweiterung erneut starten.",
       "doneHeading": "Erfolgreich verbunden",
-      "doneBody": "Merlin ist jetzt mit deinem Konto verbunden. Du kannst dieses Fenster jetzt schließen.",
+      "doneBody": "Merlin ist jetzt mit deinem Konto verbunden. Du kannst dieses Fenster schließen.",
       "heading": "Bei Merlin anmelden",
       "hint": "Diese Anmeldung verbindet eine App oder Erweiterung mit deinem Merlin-Konto.",
       "submit": "Verbinden",
-      "client": "Zugriff anfordern:",
+      "client": "Zugriff angefragt von:",
       "unknownClient": "unbekannte App",
-      "warning": "Melde dich nur an, wenn du diese Verbindung gerade selbst in einer App oder Erweiterung gestartet hast. Sonst bekommt jemand anderes Zugriff auf dein Konto.",
+      "warning": "Melde dich nur an, wenn du diese Verbindung gerade selbst in einer App oder Erweiterung gestartet hast. Andernfalls könnte jemand anderes Zugriff auf dein Konto bekommen.",
       "started": "Gestartet von der Adresse {address}, vor {minutes} Min.",
       "yourAddress": "Deine Adresse: {address}"
     },
@@ -1699,23 +1746,23 @@
       "noPaywallSites": "Keine Websites mit Abo-Login-Unterstützung verfügbar.",
       "emailOrUsernamePlaceholder": "E-Mail oder Benutzername",
       "emailOrUsernameForLabel": "E-Mail oder Benutzername für {domain}",
-      "saveAndLogin": "Speichern und einloggen",
+      "saveAndLogin": "Speichern und anmelden",
       "cancel": "Abbrechen",
       "statusOk": "Verbunden",
-      "statusInvalidCredentials": "Login fehlgeschlagen – Passwort prüfen",
-      "statusLoginFlowBroken": "Login vorübergehend nicht verfügbar",
+      "statusInvalidCredentials": "Anmeldung fehlgeschlagen – Passwort prüfen",
+      "statusLoginFlowBroken": "Anmeldung vorübergehend nicht verfügbar",
       "statusPending": "Noch nicht geprüft",
       "statusNotConnected": "Nicht verbunden",
-      "updateLogin": "Login aktualisieren",
+      "updateLogin": "Zugangsdaten aktualisieren",
       "connect": "Verbinden",
       "remove": "Entfernen",
       "connectedNotice": "Verbunden. Merlin verwendet diesen Login ab jetzt für {domain}.",
-      "loginFailedGeneric": "Login fehlgeschlagen."
+      "loginFailedGeneric": "Anmeldung fehlgeschlagen."
     },
     "contentFilters": {
       "pageTitle": "Content-Filter – Merlin",
       "editButton": "Bearbeiten",
-      "domainPlaceholder": "z.B. example.com",
+      "domainPlaceholder": "z. B. example.com",
       "save": "Speichern",
       "delete": "Löschen",
       "testRunHeading": "Testlauf",
@@ -1737,25 +1784,25 @@
       "heading": "Content-Filter (persönlich)",
       "navMyAccount": "Mein Konto",
       "navLibrary": "Leseliste",
-      "intro": "Eigene, private Regeln oben auf Bundle- und (falls vorhanden) instanzweiten Admin-Regeln je Domain. Diese Overrides sind nur für dein eigenes Konto wirksam.",
+      "intro": "Deine eigenen, privaten Regeln je Domain, zusätzlich zu den mitgelieferten und (falls vorhanden) den instanzweiten Admin-Regeln. Sie gelten nur für dein Konto.",
       "badgeOwnOverride": "Eigener Override",
-      "referenceLabel": "Referenz (Bundle + instanzweite Admin-Regeln, read-only)",
+      "referenceLabel": "Referenz (Bundle + instanzweite Admin-Regeln, schreibgeschützt)",
       "noReference": "(kein Bundle-/Admin-Filter für diese Domain)",
       "ownRulesLabel": "Eigene Regeln (nur für dich, überschreibt/ergänzt die Referenz)",
-      "confirmDeleteOwn": "Eigenen Override für \"{domain}\" wirklich löschen?"
+      "confirmDeleteOwn": "Eigenen Override für „{domain}“ wirklich löschen?"
     },
     "adminCf": {
       "heading": "Content-Filter (Admin)",
       "navUserManagement": "Benutzerverwaltung",
       "navLibrary": "Leseliste",
-      "intro": "Instanzweite Custom-Regeln oben auf dem mitgelieferten Bundle-Filter je Domain. Persönliche Overrides pro Nutzer werden unter „Mein Konto“ verwaltet.",
-      "bundleLabel": "Bundle (read-only, mitgeliefert)",
+      "intro": "Eigene Regeln für die ganze Instanz je Domain, zusätzlich zum mitgelieferten Filter. Persönliche Regeln verwaltet jeder Nutzer unter „Mein Konto“.",
+      "bundleLabel": "Bundle (schreibgeschützt, mitgeliefert)",
       "noBundle": "(kein Bundle-Filter für diese Domain)",
       "customRulesLabel": "Eigene Regeln (Admin-Custom, überschreibt/ergänzt das Bundle)",
       "exportLink": "Exportieren",
       "badgeCustom": "Custom",
       "userOverrideBadge": "{count} Nutzer",
-      "confirmDeleteCustom": "Admin-Custom-Filter für \"{domain}\" wirklich löschen?"
+      "confirmDeleteCustom": "Admin-Custom-Filter für „{domain}“ wirklich löschen?"
     },
     "publicShare": {
       "pageTitle": "Geteilter Artikel – Merlin",
@@ -1797,14 +1844,14 @@
       "sortStarted": "Angefangen",
       "emptyState": "Keine Artikel in dieser Ansicht.",
       "loadMore": "Mehr laden",
-      "removeFavorite": "Favorit entfernen",
-      "addFavorite": "Als Favorit merken",
+      "removeFavorite": "Aus Favoriten entfernen",
+      "addFavorite": "Zu Favoriten hinzufügen",
       "restore": "Wiederherstellen",
       "archive": "Archivieren",
       "delete": "Löschen",
       "confirmDeleteArticle": "Artikel wirklich löschen?",
-      "minutesShort": "{minutes} min",
-      "remainingMinutes": "noch ca. {minutes} min",
+      "minutesShort": "{minutes} Min.",
+      "remainingMinutes": "noch ca. {minutes} Min.",
       "lastRead": "zuletzt {when}",
       "today": "heute",
       "yesterday": "gestern",
@@ -1829,7 +1876,7 @@
       "copy": "Kopieren",
       "passwordNoProtectionPlaceholder": "Passwort (leer = kein Schutz)",
       "set": "Setzen",
-      "regenerate": "Regenerieren",
+      "regenerate": "Link erneuern",
       "revoke": "Widerrufen",
       "createLink": "Link erstellen",
       "more": "Mehr",
@@ -1839,10 +1886,10 @@
       "export": "Exportieren",
       "delete": "Löschen",
       "newTagPlaceholder": "Neuer Tag…",
-      "highlightHint": "Text markieren, um eine Farbe für die Hervorhebung auszuwählen. Klick auf eine Markierung entfernt sie wieder.",
+      "highlightHint": "Text markieren, um eine Farbe auszuwählen. Ein Klick auf eine Markierung entfernt sie wieder.",
       "removeHighlight": "Markierung entfernen",
       "untitledArticle": "Artikel",
-      "minutesShort": "{minutes} min",
+      "minutesShort": "{minutes} Min.",
       "markAsUnread": "Als ungelesen markieren",
       "markAsRead": "Als gelesen markieren",
       "removeFavorite": "Aus Favoriten entfernen",
@@ -1859,7 +1906,7 @@
       "filterInvalid": "Der Filter ist ungültig.",
       "noTestUrl": "Es wurde keine Test-URL übergeben.",
       "urlNoHostname": "Die URL enthält keinen Hostnamen.",
-      "urlDomainMismatch": "Die URL gehört zu \"{urlDomain}\", getestet wird der Filter für \"{domain}\".",
+      "urlDomainMismatch": "Die URL gehört zu „{urlDomain}“, getestet wird der Filter für „{domain}“.",
       "testFilterInvalid": "Der zu testende Filter ist ungültig."
     },
     "siteCredentialsApi": {
@@ -1887,16 +1934,16 @@
     "savedHint": "Erfolgreich gespeichert.",
     "status": {
       "ok": "Verbunden",
-      "pending": "Ausstehend",
+      "pending": "Noch nicht geprüft",
       "invalidCredentials": "Ungültige Zugangsdaten",
-      "loginFlowBroken": "Login fehlgeschlagen"
+      "loginFlowBroken": "Login derzeit nicht möglich"
     }
   },
   "api": {
     "error": {
-      "decodingFailed": "Server-Antwort konnte nicht gelesen werden: {error}\nAntwort: {body}",
+      "decodingFailed": "Serverantwort konnte nicht gelesen werden: {error}\nAntwort: {body}",
       "decoding": {
-        "atPath": "{problem} bei '{path}' – {detail}",
+        "atPath": "{problem} bei „{path}“ – {detail}",
         "dataCorrupted": "Daten unlesbar",
         "keyNotFound": "Schlüssel fehlt: {key}",
         "typeMismatch": "Typ passt nicht (erwartet {type})",
@@ -1905,8 +1952,8 @@
       "network": "Netzwerkfehler: {error}",
       "notConfigured": "Kein Server verbunden. Bitte die Einstellungen öffnen.",
       "notFound": "Nicht gefunden.",
-      "server": "Server-Fehler (HTTP {code}).",
-      "unauthorized": "Anmeldung fehlgeschlagen. Bitte Benutzername und App-Passwort prüfen.",
+      "server": "Serverfehler (HTTP {code}).",
+      "unauthorized": "Anmeldung fehlgeschlagen. Bitte melde dich in den Einstellungen neu an.",
       "unknown": "Ein unbekannter Fehler ist aufgetreten."
     }
   },
@@ -1933,7 +1980,7 @@
   },
   "splash": {
     "slowConnection": {
-      "message": "Verbindungsaufbau dauert... Im Offlinemodus starten?",
+      "message": "Verbindungsaufbau dauert … Im Offline-Modus starten?",
       "offline": "Offline starten"
     }
   },
@@ -1944,16 +1991,16 @@
   "tts": {
     "error": {
       "audioSession": "Audio-Session-Fehler: {error}",
-      "download": "Download-Fehler: {error}",
-      "missingCredentials": "Anmeldedaten fehlen.",
+      "download": "Downloadfehler: {error}",
+      "missingCredentials": "Zugangsdaten fehlen.",
       "notConfigured": "Kein Server verbunden. Bitte zuerst anmelden.",
-      "server": "Server-Fehler: HTTP {code}",
-      "tempFile": "Temp-Datei konnte nicht geöffnet werden."
+      "server": "Serverfehler: HTTP {code}",
+      "tempFile": "Temporäre Datei konnte nicht geöffnet werden."
     },
     "step": {
       "generatingAudio": "Audio wird generiert …",
-      "preparingText": "Reintext wird aufbereitet …",
-      "sendingText": "Text wird an Sprachmodell gesendet …"
+      "preparingText": "Text wird aufbereitet …",
+      "sendingText": "Text wird an das Sprachmodell gesendet …"
     },
     "offline": {
       "download": "Zum Offline-Hören laden",
@@ -2033,7 +2080,7 @@
     },
     "highlights": {
       "error": {
-        "deleteFailed": "Markierung konnte nicht gelöscht werden",
+        "deleteFailed": "Die Markierung konnte nicht gelöscht werden.",
         "saveFailed": "Die Markierung konnte nicht gespeichert werden.",
         "updateFailed": "Die Markierung konnte nicht geändert werden."
       }
@@ -2042,7 +2089,7 @@
     "login": {
       "error": {
         "failed": "Login fehlgeschlagen",
-        "invalidServerUrl": "Ungültige Server-Adresse",
+        "invalidServerUrl": "Ungültige Server-URL",
         "timeout": "Zeitüberschreitung bei der Anmeldung. Bitte versuche es erneut."
       }
     },
@@ -2132,7 +2179,7 @@
         "body": "Im Dock unten wechselst du zwischen Text, Video, Audio und Dateien, wählst die Ansicht und öffnest deine Tags. Oben findest du Filter, Erinnerungen, Einstellungen und die Suche."
       },
       "readerMenu": {
-        "body": "Unter „…“ im Dock: favorisieren, im Artikel suchen, freihändig lesen, Tags bearbeiten, Erinnerungen setzen und mehr. Daneben liegen Zurück, Archivieren und Teilen."
+        "body": "Unter „…“ im Dock: favorisieren, im Artikel suchen, vorlesen lassen, freihändig lesen, Tags bearbeiten, Erinnerungen setzen und mehr. Daneben liegen Zurück, Archivieren und Teilen."
       },
       "undo": {
         "title": "Rückgängig",
@@ -2142,7 +2189,7 @@
     "override": {
       "onboarding": {
         "accentColor": {
-          "body": "Wähle zum Schluss deine Akzentfarbe für Fortschrittsbalken und Hervorhebungen. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung."
+          "body": "Wähle zum Schluss deine Akzentfarbe für Fortschrittsbalken und Markierungen. Ändern kannst du sie jederzeit im Lesemenü unter Darstellung."
         },
         "demo": {
           "sampleArticle": {
@@ -2150,7 +2197,7 @@
           }
         },
         "step12": {
-          "body": "Markiere beim Lesen Text, um ihn in einer von fünf Farben hervorzuheben. Hervorhebungen werden mit deinem Konto synchronisiert."
+          "body": "Markiere beim Lesen Text, um ihn in einer von fünf Farben hervorzuheben. Markierungen werden mit deinem Konto synchronisiert."
         },
         "step2": {
           "body": "Tippe auf +, um eine beliebige URL zu speichern, oder teile Links aus deinem Browser, Messenger oder anderen Apps über den Teilen-Dialog."
@@ -2170,7 +2217,11 @@
       },
       "settings": {
         "account": {
-          "logoutDialogMessage": "Deine Nextcloud-Zugangsdaten werden von diesem Gerät entfernt. Zwischengespeicherte Artikel und Lesepositionen bleiben erhalten."
+          "logoutDialogMessage": "Deine Zugangsdaten, Erinnerungen und Offline-Audiodateien werden von diesem Gerät entfernt. Zwischengespeicherte Artikel und Lesepositionen bleiben erhalten."
+        },
+        "cache": {
+          "footer": "Entfernt alle zwischengespeicherten Artikel und Bilder, Lesepositionen, Erinnerungen und deine Zugangsdaten. Du wirst abgemeldet.",
+          "clearDialogMessage": "Alle zwischengespeicherten Artikel und Bilder, Lesepositionen, Erinnerungen und deine Zugangsdaten werden gelöscht. Du wirst abgemeldet."
         }
       },
       "articleReader": {
@@ -2188,7 +2239,7 @@
   },
   "genios": {
     "title": "Bibliotheksausweis (Genios)",
-    "hint": "Bibliotheken ermöglichen mit der Genios-Datenbank Zugriff auf Presseartikel, die sonst durch eine Paywall eingeschränkt sind.",
+    "hint": "Bibliotheken ermöglichen mit der Genios-Datenbank Zugriff auf Presseartikel, die sonst hinter einer Paywall liegen.",
     "searchPrompt": "Bibliothek oder Stadt suchen",
     "noLibraryFound": "Keine Bibliothek gefunden."
   }
