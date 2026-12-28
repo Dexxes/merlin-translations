@@ -1686,7 +1686,9 @@
       "submit": "Verbinden",
       "client": "Zugriff angefragt von:",
       "unknownClient": "unbekannte App",
-      "warning": "Melde dich nur an, wenn du diese Verbindung gerade selbst in einer App oder Erweiterung gestartet hast. Andernfalls könnte jemand anderes Zugriff auf dein Konto bekommen."
+      "warning": "Melde dich nur an, wenn du diese Verbindung gerade selbst in einer App oder Erweiterung gestartet hast. Andernfalls könnte jemand anderes Zugriff auf dein Konto bekommen.",
+      "started": "Gestartet von der Adresse {address}, vor {minutes} Min.",
+      "yourAddress": "Deine Adresse: {address}"
     },
     "account": {
       "navLibrary": "Meine Leseliste",
