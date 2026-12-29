@@ -1955,6 +1955,25 @@
       "pending": "Not checked yet",
       "invalidCredentials": "Invalid Credentials",
       "loginFlowBroken": "Login unavailable"
+    },
+    "sharing": {
+      "share": "Share",
+      "sharedWithMeSection": "Shared with you",
+      "sharedBy": "Shared by {name}",
+      "sharedByUnusable": "Shared by {name} – currently not usable",
+      "sharedWith": "Shared with {name}",
+      "stopSharing": "Stop sharing",
+      "remove": "Remove",
+      "recipientPlaceholder": "Username or email address",
+      "hint": "The other account on this server can use the subscription to save articles but never sees your username or password. Publishers often do not allow sharing a subscription.",
+      "error": {
+        "notFound": "No account found with this username or email address.",
+        "self": "This is your own account.",
+        "exists": "You already share this subscription with that account.",
+        "disabled": "Sharing subscriptions is turned off on this server.",
+        "shareFailed": "Could not share the subscription.",
+        "unshareFailed": "Could not remove the share."
+      }
     }
   },
   "api": {
