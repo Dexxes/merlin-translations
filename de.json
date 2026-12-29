@@ -2108,7 +2108,8 @@
       "error": {
         "failed": "Login fehlgeschlagen",
         "invalidServerUrl": "Ungültige Server-URL",
-        "timeout": "Zeitüberschreitung bei der Anmeldung. Bitte versuche es erneut."
+        "timeout": "Zeitüberschreitung bei der Anmeldung. Bitte versuche es erneut.",
+        "noMerlinServer": "Unter dieser Adresse wurde kein Merlin-Server gefunden."
       }
     },
     "progressEdge": {
@@ -2142,6 +2143,20 @@
       "testConnection": {
         "failed": "Verbindung fehlgeschlagen",
         "success": "Verbindung erfolgreich!"
+      },
+      "reading": "Lesen",
+      "library": "Bibliothek",
+      "offline": "Offline & Speicher",
+      "downloads": "Herunterladen",
+      "display": "Darstellung",
+      "readingProgress": "Lesefortschritt",
+      "startSummary": "Start: {view}",
+      "retentionSummary": "Löschfrist: {value}",
+      "paywallSummary": "Abo-Logins und Bibliotheksausweis",
+      "readingFooter": "Darstellung und Fortschrittsanzeige werden mit deinem Konto synchronisiert.",
+      "cache": {
+        "footer": "Entfernt zwischengespeicherte Artikel, Bilder und Lesepositionen von diesem Gerät. Du bleibst angemeldet.",
+        "dialogMessage": "Zwischengespeicherte Artikel, Bilder, heruntergeladene Audios und Lesepositionen werden von diesem Gerät entfernt. Du bleibst angemeldet."
       }
     },
     "share": {
