@@ -1149,7 +1149,7 @@
         "sharingDesc": "You can share a connected subscription with other accounts on this server. They can use it to save articles but never see your username or password. Publishers often do not allow sharing a subscription.",
         "sharedBy": "Shared by {name}",
         "sharedByUnusable": "Shared by {name} – currently not usable",
-        "sharedWith": "Shared with {name}",
+        "sharedWith": "Shared with",
         "stopSharing": "Stop sharing",
         "recipientLabel": "Username or email address of the other account",
         "shareNotFound": "No account found with this username or email address.",
