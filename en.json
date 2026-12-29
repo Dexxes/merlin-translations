@@ -2108,7 +2108,8 @@
       "error": {
         "failed": "Login failed",
         "invalidServerUrl": "Invalid server URL",
-        "timeout": "Login timed out. Please try again."
+        "timeout": "Login timed out. Please try again.",
+        "noMerlinServer": "No Merlin server found at this address."
       }
     },
     "progressEdge": {
@@ -2142,6 +2143,20 @@
       "testConnection": {
         "failed": "Connection failed",
         "success": "Connection successful!"
+      },
+      "reading": "Reading",
+      "library": "Library",
+      "offline": "Offline & storage",
+      "downloads": "Downloads",
+      "display": "Appearance",
+      "readingProgress": "Reading progress",
+      "startSummary": "Start: {view}",
+      "retentionSummary": "Retention period: {value}",
+      "paywallSummary": "Subscription logins and library card",
+      "readingFooter": "Appearance and progress are synced with your account.",
+      "cache": {
+        "footer": "Removes cached articles, images and reading positions from this device. You stay signed in.",
+        "dialogMessage": "Cached articles, images, downloaded audio and reading positions are removed from this device. You stay signed in."
       }
     },
     "share": {
