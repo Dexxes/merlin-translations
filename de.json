@@ -1955,6 +1955,25 @@
       "pending": "Noch nicht geprüft",
       "invalidCredentials": "Ungültige Zugangsdaten",
       "loginFlowBroken": "Login derzeit nicht möglich"
+    },
+    "sharing": {
+      "share": "Teilen",
+      "sharedWithMeSection": "Mit dir geteilt",
+      "sharedBy": "Geteilt von {name}",
+      "sharedByUnusable": "Geteilt von {name} – derzeit nicht nutzbar",
+      "sharedWith": "Geteilt mit {name}",
+      "stopSharing": "Nicht mehr teilen",
+      "remove": "Entfernen",
+      "recipientPlaceholder": "Benutzername oder E-Mail-Adresse",
+      "hint": "Das andere Konto auf diesem Server speichert mit dem Abo Artikel, sieht aber weder deinen Benutzernamen noch dein Passwort. Verlage erlauben das Teilen eines Abos oft nicht.",
+      "error": {
+        "notFound": "Kein Konto mit diesem Benutzernamen oder dieser E-Mail-Adresse gefunden.",
+        "self": "Das ist dein eigenes Konto.",
+        "exists": "Dieses Abo teilst du bereits mit diesem Konto.",
+        "disabled": "Das Teilen von Abos ist auf diesem Server abgeschaltet.",
+        "shareFailed": "Das Abo konnte nicht geteilt werden.",
+        "unshareFailed": "Die Freigabe konnte nicht entfernt werden."
+      }
     }
   },
   "api": {
