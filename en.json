@@ -1145,7 +1145,19 @@
         "loginUnavailable": "Login is temporarily unavailable",
         "notCheckedYet": "Not checked yet",
         "connectedNotice": "Connected. Merlin will use this login for {domain} from now on.",
-        "removedNotice": "Login removed."
+        "removedNotice": "Login removed.",
+        "sharingDesc": "You can share a connected subscription with other accounts on this server. They can use it to save articles but never see your username or password. Publishers often do not allow sharing a subscription.",
+        "sharedBy": "Shared by {name}",
+        "sharedByUnusable": "Shared by {name} – currently not usable",
+        "sharedWith": "Shared with",
+        "stopSharing": "Stop sharing",
+        "recipientLabel": "Username or email address of the other account",
+        "shareNotFound": "No account found with this username or email address.",
+        "shareSelf": "This is your own account.",
+        "shareExists": "You already share this subscription with that account.",
+        "shareDisabled": "Sharing subscriptions is turned off on this server.",
+        "shareFailed": "Could not share the subscription.",
+        "unshareFailed": "Could not remove the share."
       },
       "about": {
         "sectionTitle": "About Merlin",
@@ -1649,6 +1661,11 @@
       "hidePlayer": "Hide audio player",
       "listen": "Listen",
       "wrongPassword": "Incorrect password"
+    },
+    "siteSharing": {
+      "desc": "Users can share their subscription login with other accounts on this server. Turning this off also pauses existing shares.",
+      "allow": "Allow sharing subscriptions",
+      "loadFailed": "Could not load the setting."
     }
   },
   "merlinServer": {

@@ -1145,7 +1145,19 @@
         "loginUnavailable": "Login ist vorübergehend nicht verfügbar",
         "notCheckedYet": "Noch nicht geprüft",
         "connectedNotice": "Verbunden. Merlin nutzt diesen Login ab jetzt für {domain}.",
-        "removedNotice": "Login entfernt."
+        "removedNotice": "Login entfernt.",
+        "sharingDesc": "Ein verbundenes Abo kannst du mit anderen Konten auf diesem Server teilen. Sie speichern damit Artikel, sehen aber weder deinen Benutzernamen noch dein Passwort. Verlage erlauben das Teilen eines Abos oft nicht.",
+        "sharedBy": "Geteilt von {name}",
+        "sharedByUnusable": "Geteilt von {name} – derzeit nicht nutzbar",
+        "sharedWith": "Geteilt mit",
+        "stopSharing": "Nicht mehr teilen",
+        "recipientLabel": "Benutzername oder E-Mail-Adresse des anderen Kontos",
+        "shareNotFound": "Kein Konto mit diesem Benutzernamen oder dieser E-Mail-Adresse gefunden.",
+        "shareSelf": "Das ist dein eigenes Konto.",
+        "shareExists": "Dieses Abo teilst du bereits mit diesem Konto.",
+        "shareDisabled": "Das Teilen von Abos ist auf diesem Server abgeschaltet.",
+        "shareFailed": "Das Abo konnte nicht geteilt werden.",
+        "unshareFailed": "Die Freigabe konnte nicht entfernt werden."
       },
       "about": {
         "sectionTitle": "Über Merlin",
@@ -1649,6 +1661,11 @@
       "hidePlayer": "Audioplayer ausblenden",
       "listen": "Anhören",
       "wrongPassword": "Falsches Passwort"
+    },
+    "siteSharing": {
+      "desc": "Nutzer können ihr Abo-Login mit anderen Konten auf diesem Server teilen. Ist das ausgeschaltet, ruhen auch bestehende Freigaben.",
+      "allow": "Teilen von Abos erlauben",
+      "loadFailed": "Die Einstellung konnte nicht geladen werden."
     }
   },
   "merlinServer": {
