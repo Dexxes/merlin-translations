@@ -482,11 +482,11 @@
     },
     "cache": {
       "sectionHeader": "Cache",
-      "footer": "Removes all cached articles and images, reading positions, reminders, changes not yet synced, the reader’s web cache and your login credentials. You will be logged out.",
+      "footer": "Removes cached articles, images, reading positions and the reader’s web cache from this device. You stay signed in.",
       "wifiOnlyToggle": "Prefetch images on Wi-Fi only",
       "clearButton": "Clear Cache",
       "clearDialogTitle": "Clear Cache?",
-      "clearDialogMessage": "All cached articles and images, reading positions, reminders, changes not yet synced, the reader’s web cache and your login credentials will be deleted. You will be logged out.",
+      "clearDialogMessage": "Cached articles, images, downloaded audio, reading positions and the reader’s web cache are removed from this device. You stay signed in.",
       "clearDialogConfirm": "Clear",
       "clearedSuccess": "Cache cleared successfully.",
       "retentionLabel": "Cache Retention",

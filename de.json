@@ -482,11 +482,11 @@
     },
     "cache": {
       "sectionHeader": "Cache",
-      "footer": "Entfernt alle zwischengespeicherten Artikel und Bilder, Lesepositionen, Erinnerungen, noch nicht übertragene Änderungen, den Web-Cache des Readers und deine Zugangsdaten. Du wirst abgemeldet.",
+      "footer": "Entfernt zwischengespeicherte Artikel, Bilder, Lesepositionen und den Web-Cache des Readers von diesem Gerät. Du bleibst angemeldet.",
       "wifiOnlyToggle": "Bilder nur im WLAN vorab laden",
       "clearButton": "Cache leeren",
       "clearDialogTitle": "Cache leeren?",
-      "clearDialogMessage": "Alle zwischengespeicherten Artikel und Bilder, Lesepositionen, Erinnerungen, noch nicht übertragene Änderungen, der Web-Cache des Readers und deine Zugangsdaten werden gelöscht. Du wirst abgemeldet.",
+      "clearDialogMessage": "Zwischengespeicherte Artikel, Bilder, heruntergeladene Audios, Lesepositionen und der Web-Cache des Readers werden von diesem Gerät entfernt. Du bleibst angemeldet.",
       "clearDialogConfirm": "Leeren",
       "clearedSuccess": "Cache erfolgreich geleert.",
       "retentionLabel": "Aufbewahrungsdauer",
