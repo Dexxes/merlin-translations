@@ -535,6 +535,10 @@
     "offlineAudio": {
       "sectionHeader": "Offline-Audio",
       "retentionLabel": "Aufbewahrung"
+    },
+    "apps": {
+      "title": "Merlin-Apps und Erweiterungen",
+      "footer": "Erweiterungen installierst du am Rechner. Teile dir dafür den Link."
     }
   },
   "share": {
@@ -1171,7 +1175,14 @@
         "reportBugLink": "Fehler melden",
         "donateLink": "Spenden"
       },
-      "excludeHidesSubTags": "Ein ausgeschlossener Tag blendet auch seine Unter-Tags aus."
+      "excludeHidesSubTags": "Ein ausgeschlossener Tag blendet auch seine Unter-Tags aus.",
+      "appsTitle": "Merlin-Apps und Erweiterungen",
+      "appsDesc": "Speichere in Merlin aus deinem Browser, aus E-Mails und vom Handy.",
+      "appsBrowserHint": "Seiten und Links aus dem Browser speichern.",
+      "appsThunderbirdHint": "Links und ganze E-Mails speichern.",
+      "appsAndroidHint": "Über das Teilen-Menü speichern und unterwegs lesen. APK von GitHub.",
+      "appsGetAddon": "Add-on holen",
+      "appsDownload": "Herunterladen"
     },
     "sidebar": {
       "video": "Videos",

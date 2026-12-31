@@ -535,6 +535,10 @@
     "offlineAudio": {
       "sectionHeader": "Offline audio",
       "retentionLabel": "Keep audio"
+    },
+    "apps": {
+      "title": "Merlin apps and extensions",
+      "footer": "Extensions are installed on your computer. Share the link to get it there."
     }
   },
   "share": {
@@ -1171,7 +1175,14 @@
         "reportBugLink": "Report a bug",
         "donateLink": "Donate"
       },
-      "excludeHidesSubTags": "Excluding a tag also hides its sub-tags."
+      "excludeHidesSubTags": "Excluding a tag also hides its sub-tags.",
+      "appsTitle": "Merlin apps and extensions",
+      "appsDesc": "Save to Merlin from your browser, your emails and your phone.",
+      "appsBrowserHint": "Save pages and links from your browser.",
+      "appsThunderbirdHint": "Save links and entire emails.",
+      "appsAndroidHint": "Save from the share menu and read on the go. APK from GitHub.",
+      "appsGetAddon": "Get add-on",
+      "appsDownload": "Download"
     },
     "sidebar": {
       "video": "Videos",
