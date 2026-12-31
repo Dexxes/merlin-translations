@@ -537,8 +537,7 @@
       "retentionLabel": "Keep audio"
     },
     "apps": {
-      "title": "Merlin apps and extensions",
-      "footer": "Extensions are installed on your computer. Share the link to get it there."
+      "title": "Merlin apps and extensions"
     }
   },
   "share": {

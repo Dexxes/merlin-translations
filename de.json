@@ -537,8 +537,7 @@
       "retentionLabel": "Aufbewahrung"
     },
     "apps": {
-      "title": "Merlin-Apps und Erweiterungen",
-      "footer": "Erweiterungen installierst du am Rechner. Teile dir dafür den Link."
+      "title": "Merlin-Apps und Erweiterungen"
     }
   },
   "share": {
