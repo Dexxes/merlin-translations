@@ -937,7 +937,7 @@
       "notImportedCount": "Nicht importiert: {count}",
       "highlightsNotFoundInThe": "Nicht im Text gefundene Markierungen: {count}",
       "stillWithoutTextUseRetry": "Noch ohne Text („Erneut versuchen“ im Artikel, oder die Datei erneut importieren): {count}",
-      "downloadAllSavedWebArticles": "Lade alle gespeicherten Webartikel mit Schlagworten, Favoriten und Archivstatus herunter. Markierungen und Kommentare sind nicht enthalten, CSV-Dateien enthalten keinen Artikeltext. Die Datei lädst du beim anderen Dienst selbst hoch.",
+      "downloadAllSavedWebArticles": "Lade alle gespeicherten Webartikel mit Schlagworten, Favoriten und Archivstatus herunter. Markierungen und Kommentare sind nicht enthalten, den Artikeltext enthält nur die Wallabag-Datei. Die Datei lädst du beim anderen Dienst selbst hoch.",
       "forNameType": "Für {name} ({type})",
       "service": "Dienst",
       "articles": "Artikel",
