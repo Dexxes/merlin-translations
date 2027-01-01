@@ -655,7 +655,9 @@
       "title": "Quick setup",
       "libraryTitle": "Library card",
       "retentionTitle": "Tidy up the archive",
-      "retentionChange": "Change period"
+      "retentionChange": "Change period",
+      "skip": "Skip",
+      "colorIndigo": "Indigo"
     },
     "article": {
       "title": "Your first article",
@@ -674,7 +676,8 @@
     },
     "pendingShare": {
       "title": "Link kept",
-      "message": "Open Merlin and log in. The link will be saved then."
+      "message": "Open Merlin and log in. The link will be saved then.",
+      "filesMessage": "Open Merlin and log in. Then you can save files."
     },
     "readerHints": {
       "title": "What you can do with this article",
@@ -685,9 +688,9 @@
       "quoteTitle": "Quote board",
       "quoteBody": "Select text and tap \"Quote board\" to save or share it as an image.",
       "shareTitle": "Public link and comments",
-      "shareBody": "Use \"Share\" to create a public link. You can comment on highlighted passages, and so can your guests.",
+      "shareBody": "Under \"Share\", \"Share reading view via link\" creates a public link. You can comment on highlighted passages, and so can your guests.",
       "shareTitleNoComments": "Public link",
-      "shareBodyNoComments": "Use \"Share\" to create a public link to the article.",
+      "shareBodyNoComments": "Under \"Share\", \"Share reading view via link\" creates a public link to the article.",
       "gotIt": "Got it"
     }
   },

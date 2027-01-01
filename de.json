@@ -655,7 +655,9 @@
       "title": "Kurz einrichten",
       "libraryTitle": "Bibliotheksausweis",
       "retentionTitle": "Archiv aufräumen",
-      "retentionChange": "Frist ändern"
+      "retentionChange": "Frist ändern",
+      "skip": "Überspringen",
+      "colorIndigo": "Indigo"
     },
     "article": {
       "title": "Dein erster Artikel",
@@ -674,7 +676,8 @@
     },
     "pendingShare": {
       "title": "Link gemerkt",
-      "message": "Öffne Merlin und melde dich an. Danach wird der Link gespeichert."
+      "message": "Öffne Merlin und melde dich an. Danach wird der Link gespeichert.",
+      "filesMessage": "Öffne Merlin und melde dich an. Danach kannst du Dateien speichern."
     },
     "readerHints": {
       "title": "Das kannst du mit diesem Artikel",
@@ -685,9 +688,9 @@
       "quoteTitle": "Zitat-Tafel",
       "quoteBody": "Markiere Text und tippe auf „Zitat-Tafel“, um ihn als Bild zu speichern oder zu teilen.",
       "shareTitle": "Öffentlicher Link und Kommentare",
-      "shareBody": "Über „Teilen“ erstellst du einen öffentlichen Link. Markierte Stellen kannst du kommentieren, auch deine Gäste.",
+      "shareBody": "Unter „Teilen“ erstellst du mit „Leseansicht per Link teilen“ einen öffentlichen Link. Markierte Stellen kannst du kommentieren, auch deine Gäste.",
       "shareTitleNoComments": "Öffentlicher Link",
-      "shareBodyNoComments": "Über „Teilen“ erstellst du einen öffentlichen Link zum Artikel.",
+      "shareBodyNoComments": "Unter „Teilen“ erstellst du mit „Leseansicht per Link teilen“ einen öffentlichen Link zum Artikel.",
       "gotIt": "Verstanden"
     }
   },
