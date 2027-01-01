@@ -456,6 +456,28 @@
     "forwardNotice": "Your report is anonymous. The URL and your comment are sent to the Merlin developers."
   },
   "settings": {
+    "ios": {
+      "reading": "Reading",
+      "library": "Library",
+      "offline": "Offline & storage",
+      "downloads": "Downloads",
+      "display": "Appearance",
+      "readingProgress": "Reading progress",
+      "startSummary": "Start: {view}",
+      "retentionSummary": "Retention: {value}",
+      "paywallSummary": "Subscription logins and library card",
+      "readingFooter": "Appearance and progress bar are synced with your account.",
+      "loggedInAs": "Signed in as {name}",
+      "serverHint": "Merlin detects whether the address runs the Nextcloud app or the standalone server.",
+      "noMerlinServer": "No Merlin server was found at this address.",
+      "testSuccess": "Connection successful!",
+      "theme": {
+        "auto": "Auto",
+        "light": "Light",
+        "dark": "Dark",
+        "sepia": "Sepia"
+      }
+    },
     "account": {
       "sectionHeader": "Account",
       "footer": "You log in through your browser.",

@@ -456,6 +456,28 @@
     "forwardNotice": "Deine Meldung ist anonym. URL und Kommentar gehen an die Merlin-Entwickler."
   },
   "settings": {
+    "ios": {
+      "reading": "Lesen",
+      "library": "Bibliothek",
+      "offline": "Offline & Speicher",
+      "downloads": "Herunterladen",
+      "display": "Darstellung",
+      "readingProgress": "Lesefortschritt",
+      "startSummary": "Start: {view}",
+      "retentionSummary": "Löschfrist: {value}",
+      "paywallSummary": "Abo-Logins und Bibliotheksausweis",
+      "readingFooter": "Darstellung und Fortschrittsanzeige werden mit deinem Konto synchronisiert.",
+      "loggedInAs": "Angemeldet als {name}",
+      "serverHint": "Merlin erkennt selbst, ob dort die Nextcloud-App oder der eigene Server läuft.",
+      "noMerlinServer": "Unter dieser Adresse wurde kein Merlin-Server gefunden.",
+      "testSuccess": "Verbindung erfolgreich!",
+      "theme": {
+        "auto": "Auto",
+        "light": "Hell",
+        "dark": "Dunkel",
+        "sepia": "Sepia"
+      }
+    },
     "account": {
       "sectionHeader": "Konto",
       "footer": "Die Anmeldung erfolgt über deinen Browser.",
