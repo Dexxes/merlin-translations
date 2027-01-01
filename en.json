@@ -2403,6 +2403,23 @@
           "saved": "Saved"
         }
       }
+    },
+    "update": {
+      "sectionHeader": "App updates",
+      "toggle": "Updates from GitHub",
+      "footer": "Merlin then looks for a new version on GitHub when you open it, at most once a day, and downloads it only if you agree. The APK comes straight from the Merlin project, without F-Droid's checks. GitHub sees your IP address.",
+      "checkButton": "Check for updates now",
+      "checking": "Checking for updates…",
+      "upToDate": "Merlin is up to date.",
+      "checkFailed": "The update check failed.",
+      "availableTitle": "Update available",
+      "availableMessage": "Merlin {version} is out ({size}). Download and install it now?",
+      "installButton": "Install",
+      "laterButton": "Later",
+      "downloading": "Downloading Merlin {version}…",
+      "downloadFailed": "The update could not be downloaded.",
+      "permissionMessage": "Allow Merlin to install apps in the Android settings, then tap “Install” again.",
+      "installFailed": "The installer could not be opened."
     }
   },
   "cardView": {
