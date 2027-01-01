@@ -612,7 +612,8 @@ ANDROID_OVERRIDE_PREFIX = "android.override."
 
 # Namespaces, die zu anderen Plattformen gehören und nicht in die App-Ressourcen
 # gehören.
-ANDROID_EXCLUDED_PREFIXES = [WEBEXT_PREFIX, NEXTCLOUD_PREFIX, MERLIN_SERVER_PREFIX]
+# `settings.ios.` gibt es nur in der iOS-App (Android hat dafür `android.settings.*`).
+ANDROID_EXCLUDED_PREFIXES = [WEBEXT_PREFIX, NEXTCLOUD_PREFIX, MERLIN_SERVER_PREFIX, "settings.ios."]
 
 # Einzelne Keys, die Android selbst pflegt: `app_name` steht von Hand in
 # res/values/strings.xml (Launcher-Label, nicht übersetzt) - ein zweiter
