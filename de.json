@@ -922,6 +922,7 @@
   "nextcloudWeb": {
     "transfer": {
       "importAndExport": "Import und Export",
+      "nameExperimental": "{name} (experimentell)",
       "importExport": "Import/Export",
       "moveYourReadingListFrom": "Zieh deine Leseliste von oder zu anderen Diensten um.",
       "import": "Import",
