@@ -738,6 +738,11 @@
     }
   },
   "webext": {
+    "stats": {
+      "recordPlace": "Ort beim Speichern erfassen (Lesestatistik)",
+      "recordPlaceHint": "So genau, wie der Browser kann. Der Ort wird nur auf deinem Merlin-Server gespeichert.",
+      "locationDenied": "Der Browser hat den Zugriff auf den Standort nicht erlaubt."
+    },
     "extName": "Merlin",
     "extNameChromium": "Merlin Leseliste",
     "extDescription": "Speichere jeden Link mit einem einzigen Rechtsklick in deiner Merlin-App.",

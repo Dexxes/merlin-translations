@@ -738,6 +738,11 @@
     }
   },
   "webext": {
+    "stats": {
+      "recordPlace": "Record the place when saving (reading statistics)",
+      "recordPlaceHint": "As precisely as the browser can. The place is stored only on your Merlin server.",
+      "locationDenied": "The browser did not allow access to the location."
+    },
     "extName": "Merlin",
     "extNameChromium": "Merlin Reading List",
     "extDescription": "Save any link to your Merlin app with a single right-click.",
