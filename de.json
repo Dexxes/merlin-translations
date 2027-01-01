@@ -631,6 +631,66 @@
     "errorNotLoggedIn": "Bitte melde dich zuerst in Merlin an und versuche es dann noch einmal.",
     "errorSave": "Der Artikel konnte nicht gespeichert werden: {error}"
   },
+  "firstRun": {
+    "welcome": {
+      "title": "Willkommen bei Merlin",
+      "body": "Speichere Artikel, Videos und PDFs und lies sie in Ruhe, auf jedem Gerät.",
+      "serverNote": "Merlin läuft auf deinem eigenen Server: als Nextcloud-App oder eigenständig.",
+      "login": "Anmelden",
+      "setupHelp": "Wie richte ich das ein?"
+    },
+    "connect": {
+      "title": "Mit deinem Server verbinden",
+      "body": "Gib die Adresse ein. Merlin erkennt selbst, was dort läuft.",
+      "urlLabel": "Serveradresse",
+      "footer": "Die Anmeldung läuft über die Seite deines Servers.",
+      "invalidUrl": "Das ist keine gültige Adresse.",
+      "noServer": "Unter dieser Adresse wurde kein Merlin gefunden. Prüfe die Schreibweise.",
+      "offline": "Der Server ist nicht erreichbar. Prüfe deine Internetverbindung und die Adresse.",
+      "timeout": "Die Anmeldung hat zu lange gedauert. Versuche es noch einmal.",
+      "serverError": "Der Server hat mit einem Fehler geantwortet. Versuche es später noch einmal."
+    },
+    "setup": {
+      "loggedIn": "Angemeldet",
+      "title": "Kurz einrichten",
+      "libraryTitle": "Bibliotheksausweis",
+      "retentionTitle": "Archiv aufräumen",
+      "retentionChange": "Frist ändern"
+    },
+    "article": {
+      "title": "Dein erster Artikel",
+      "shareIos": "Aus jeder App: Teilen-Symbol antippen, dann Merlin.",
+      "shareAndroid": "Aus jeder App: „Teilen“ antippen, dann Merlin.",
+      "orPaste": "Oder füge hier eine Adresse ein",
+      "linkLabel": "Link zum Artikel",
+      "paste": "Einfügen",
+      "save": "Speichern",
+      "later": "Später"
+    },
+    "emptyList": {
+      "body": "Teile eine Seite aus deinem Browser mit Merlin oder füge einen Link ein.",
+      "addLink": "Link hinzufügen",
+      "howToShare": "So funktioniert Teilen"
+    },
+    "pendingShare": {
+      "title": "Link gemerkt",
+      "message": "Öffne Merlin und melde dich an. Danach wird der Link gespeichert."
+    },
+    "readerHints": {
+      "title": "Das kannst du mit diesem Artikel",
+      "highlightTitle": "Markieren",
+      "highlightBody": "Markiere Text und wähle eine Farbe.",
+      "ttsTitle": "Vorlesen",
+      "ttsBody": "Unter „…“ findest du „Vorlesen“.",
+      "quoteTitle": "Zitat-Tafel",
+      "quoteBody": "Markiere Text und tippe auf „Zitat-Tafel“, um ihn als Bild zu speichern oder zu teilen.",
+      "shareTitle": "Öffentlicher Link und Kommentare",
+      "shareBody": "Über „Teilen“ erstellst du einen öffentlichen Link. Markierte Stellen kannst du kommentieren, auch deine Gäste.",
+      "shareTitleNoComments": "Öffentlicher Link",
+      "shareBodyNoComments": "Über „Teilen“ erstellst du einen öffentlichen Link zum Artikel.",
+      "gotIt": "Verstanden"
+    }
+  },
   "onboarding": {
     "step1": {
       "title": "Willkommen bei Merlin!",

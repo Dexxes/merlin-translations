@@ -631,6 +631,66 @@
     "errorNotLoggedIn": "Please log in to Merlin first, then try the link again.",
     "errorSave": "The article could not be saved: {error}"
   },
+  "firstRun": {
+    "welcome": {
+      "title": "Welcome to Merlin",
+      "body": "Save articles, videos and PDFs and read them in peace, on every device.",
+      "serverNote": "Merlin runs on your own server: as a Nextcloud app or on its own.",
+      "login": "Log in",
+      "setupHelp": "How do I set this up?"
+    },
+    "connect": {
+      "title": "Connect to your server",
+      "body": "Enter the address. Merlin detects what is running there.",
+      "urlLabel": "Server address",
+      "footer": "You log in on your server's own page.",
+      "invalidUrl": "This is not a valid address.",
+      "noServer": "No Merlin was found at this address. Check the spelling.",
+      "offline": "The server can't be reached. Check your internet connection and the address.",
+      "timeout": "Logging in took too long. Please try again.",
+      "serverError": "The server answered with an error. Please try again later."
+    },
+    "setup": {
+      "loggedIn": "Logged in",
+      "title": "Quick setup",
+      "libraryTitle": "Library card",
+      "retentionTitle": "Tidy up the archive",
+      "retentionChange": "Change period"
+    },
+    "article": {
+      "title": "Your first article",
+      "shareIos": "From any app: tap the share icon, then Merlin.",
+      "shareAndroid": "From any app: tap \"Share\", then Merlin.",
+      "orPaste": "Or paste an address here",
+      "linkLabel": "Link to the article",
+      "paste": "Paste",
+      "save": "Save",
+      "later": "Later"
+    },
+    "emptyList": {
+      "body": "Share a page from your browser to Merlin or paste a link.",
+      "addLink": "Add link",
+      "howToShare": "How sharing works"
+    },
+    "pendingShare": {
+      "title": "Link kept",
+      "message": "Open Merlin and log in. The link will be saved then."
+    },
+    "readerHints": {
+      "title": "What you can do with this article",
+      "highlightTitle": "Highlight",
+      "highlightBody": "Select text and pick a color.",
+      "ttsTitle": "Read aloud",
+      "ttsBody": "You'll find \"Read aloud\" under \"…\".",
+      "quoteTitle": "Quote board",
+      "quoteBody": "Select text and tap \"Quote board\" to save or share it as an image.",
+      "shareTitle": "Public link and comments",
+      "shareBody": "Use \"Share\" to create a public link. You can comment on highlighted passages, and so can your guests.",
+      "shareTitleNoComments": "Public link",
+      "shareBodyNoComments": "Use \"Share\" to create a public link to the article.",
+      "gotIt": "Got it"
+    }
+  },
   "onboarding": {
     "step1": {
       "title": "Welcome to Merlin!",
