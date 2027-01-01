@@ -922,6 +922,7 @@
   "nextcloudWeb": {
     "transfer": {
       "importAndExport": "Import and export",
+      "nameExperimental": "{name} (experimental)",
       "importExport": "Import/Export",
       "moveYourReadingListFrom": "Move your reading list from or to other services.",
       "import": "Import",
@@ -937,7 +938,7 @@
       "notImportedCount": "Not imported: {count}",
       "highlightsNotFoundInThe": "Highlights not found in the text: {count}",
       "stillWithoutTextUseRetry": "Still without text (use “Retry” in the article, or import the file again): {count}",
-      "downloadAllSavedWebArticles": "Download all saved web articles with tags, favorites and archive status. Highlights and comments are not included, and CSV files contain no article text. Upload the file in the other service yourself.",
+      "downloadAllSavedWebArticles": "Download all saved web articles with tags, favorites and archive status. Highlights and comments are not included, and only the Wallabag file contains the article text. Upload the file in the other service yourself.",
       "forNameType": "For {name} ({type})",
       "service": "Service",
       "articles": "Articles",
